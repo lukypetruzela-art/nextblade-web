@@ -111,7 +111,7 @@ section { padding: var(--section) 0; position: relative; }
 .site-header .brand, .site-footer .brand { color: var(--d-text); }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--d-text); text-decoration: none; font: 600 19px/1 var(--font-display); letter-spacing: -0.01em; margin-right: auto; min-height: 44px; }
 .brand:hover { color: var(--d-text); }
-.brand img { width: 30px; height: 30px; }
+.brand img { width: 36px; height: 36px; margin: -3px 0; }
 .nav-links { display: flex; align-items: center; gap: 4px; }
 .nav-links a { color: var(--d-muted); text-decoration: none; font: 500 15px/1 var(--font-body); padding: 14px 12px; border-radius: 8px; transition: color .2s; }
 .nav-links a:hover, .nav-links a[aria-current="true"] { color: var(--d-text); }

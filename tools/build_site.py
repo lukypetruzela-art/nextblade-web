@@ -85,7 +85,7 @@ def screen_today(dark=False, evening=True) -> str:
     greet = L("Dobrý večer", "Good evening") if evening else L("Dobrý den", "Good afternoon")
     inner = (
         f'<div class="h1">{GROWTH_SMALL}{status_bar()}'
-        f'<div class="br"><img src="{ASSET}icon.svg" alt="">NextBlade<span class="gear"></span></div>'
+        f'<div class="br"><img src="{ASSET}logo-symbol.svg" alt="">NextBlade<span class="gear"></span></div>'
         f'<div class="dt">{L("Čtvrtek 3. prosince", "Thursday, 3 December")}</div>'
         f'<div class="gr">{greet}, <em>{L("Tomáši", "Tom")}</em></div></div>'
         '<div class="bd">'
@@ -254,8 +254,10 @@ def page() -> str:
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="{ASSET}icon.svg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="64x64" href="{ASSET}favicon.png">
-<link rel="apple-touch-icon" href="{ASSET}icon.png">
+<link rel="apple-touch-icon" href="{ASSET}apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="{ASSET}fonts/space-grotesk-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{ASSET}fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{ASSET}styles.css">
@@ -273,7 +275,7 @@ def page() -> str:
 
 <header class="site-header dark" id="header">
   <div class="wrap nav">
-    <a href="#top" class="brand" aria-label="{L('NextBlade, na začátek stránky', 'NextBlade, back to top')}"><img src="{ASSET}icon.svg" alt="" width="30" height="30">NextBlade</a>
+    <a href="#top" class="brand" aria-label="{L('NextBlade, na začátek stránky', 'NextBlade, back to top')}"><img src="{ASSET}logo-symbol.svg" alt="" width="36" height="36">NextBlade</a>
     <a class="btn btn-mint mobile-cta" href="#pristup">{L("Získat přístup", "Get access")}</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="{L('Otevřít menu', 'Open menu')}"><span></span></button>
     <nav class="site-nav" id="site-nav" aria-label="{L('Hlavní', 'Main')}">
@@ -688,7 +690,7 @@ def page() -> str:
 <footer class="site-footer">
   <div class="wrap">
     <div class="foot-grid">
-      <div><a href="#top" class="brand"><img src="{ASSET}icon.svg" alt="" width="30" height="30">NextBlade</a><p>Every case, a little better.</p></div>
+      <div><a href="#top" class="brand"><img src="{ASSET}logo-symbol.svg" alt="" width="36" height="36">NextBlade</a><p>Every case, a little better.</p></div>
       <div><h2 class="foot-h">{L("Produkt", "Product")}</h2><ul><li><a href="#produkt">{L("Jak funguje", "How it works")}</a></li><li><a href="#playbook">Playbook</a></li><li><a href="#pokrok">{L("Pokrok", "Progress")}</a></li><li><a href="#pristup">{L("Přístup k betě", "Beta access")}</a></li></ul></div>
       <div><h2 class="foot-h">{L("Společnost", "Company")}</h2><ul><li><a href="#kliniky">{L("Pro kliniky", "For clinics")}</a></li><li><a href="#soukromi">{L("Soukromí", "Privacy")}</a></li><li><a href="mailto:hello@nextblade.app">hello@nextblade.app</a></li><li><a href="{other}" hreflang="{L('en', 'cs')}" lang="{L('en', 'cs')}">{L("English", "Česky")}</a></li></ul></div>
     </div>

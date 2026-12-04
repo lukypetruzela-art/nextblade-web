@@ -27,7 +27,7 @@ Space Grotesk 500/600 (display, numerals, titles) and Inter 400/500/600 (body, l
 
 ## Logo
 
-`assets/icon.svg` is the app's `assets/brand/nextblade-icon.svg` geometry (scalpel turning into a growth arrow on a teal rounded square). Wordmark = "NextBlade" set in Space Grotesk 600 next to the mark. Do not redraw, recolour or stretch either.
+Logo v1.0 "Signature Blade" (2026-12-04). Canonical master and generator live in the app repo: `assets/brand/source/nextblade-symbol.svg` and `scripts/brand/build_brand.py --web ../nextblade-web` (rules: app `docs/NEXTBLADE_BRAND_GUIDELINES.md`). Generated here: `assets/logo-symbol.svg` (header, footer, phone mock-ups, dark variant), `assets/icon.svg` + `favicon.ico` + `assets/favicon.png` (favicons), `assets/apple-touch-icon.png`, `assets/icon-192.png`, `assets/icon.png`, `assets/icon-maskable-512.png`, `site.webmanifest`. Wordmark = "NextBlade" in Space Grotesk 600 next to the symbol, unchanged. OG images: `python3 tools/build_og.py` (uses real app screenshots in `tools/og/`). Do not redraw, recolour or stretch.
 
 ## Signature elements
 
