@@ -300,8 +300,7 @@ def page() -> str:
   </svg>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="label" style="color:var(--teal-on-dark)">{L("Osobní pracovní prostor pro chirurgy", "A personal workspace for surgeons")}</p>
-      <h1 id="hero-title">Every case,<br><em>a little better.</em></h1>
+      <h1 id="hero-title"><span class="label hero-kicker">{L("Operační deník a osobní Playbook pro chirurgy", "Surgical logbook and personal Playbook for surgeons")}</span>Every case,<br><em>a little better.</em></h1>
       <p class="lead">{L("<strong>Vaše výkony. Vaše zkušenost. Váš profesní růst.</strong> Zapisujte výkony a svou roli, připravujte se podle vlastního Playbooku a sledujte, jak vaše zaznamenaná zkušenost roste.", "<strong>Your cases. Your experience. Your growth.</strong> Log each case and your role, prepare with your own Playbook and watch your recorded experience build up over time.")}</p>
       <div class="ctas">
         <a class="btn btn-primary" href="#pristup">{L("Získat přístup k betě", "Get beta access")}{ICON_ARROW}</a>
