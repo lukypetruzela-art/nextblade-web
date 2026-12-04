@@ -87,7 +87,7 @@ def screen_today(dark=False, evening=True) -> str:
         f'<div class="h1">{GROWTH_SMALL}{status_bar()}'
         f'<div class="br"><img src="{ASSET}icon.svg" alt="">NextBlade<span class="gear"></span></div>'
         f'<div class="dt">{L("Čtvrtek 3. prosince", "Thursday, 3 December")}</div>'
-        f'<div class="gr">{greet}, <em>{L("Tomáš", "Tom")}</em></div></div>'
+        f'<div class="gr">{greet}, <em>{L("Tomáši", "Tom")}</em></div></div>'
         '<div class="bd">'
         f'<div class="ctx">{L("Čeká 19 kontrol výsledků", "19 outcome checks waiting")}<span class="ch"></span></div>'
         f'<div class="sl">{L("Rychlý zápis", "Quick log")}<em>{L("Vložit přepis", "Paste transcript")}</em></div>'
