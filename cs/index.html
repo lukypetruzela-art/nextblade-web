@@ -2,67 +2,55 @@
 <html lang="cs" class="no-js">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NextBlade – operační deník pro chirurgy</title>
-<meta name="description" content="Zapište výkon a svou roli za pár vteřin, sledujte vlastní zkušenost v čase a připravte se na další operaci s osobním Playbookem. Android beta, data zůstávají v telefonu.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NextBlade · operační deník a osobní Playbook pro chirurgy</title>
+<meta name="description" content="Osobní pracovní prostor pro chirurgy: zapisujte výkony a svou roli, připravujte se podle vlastního Playbooku a sledujte svou zaznamenanou zkušenost v čase. Data zůstávají v telefonu.">
 <link rel="canonical" href="https://nextblade.app/cs/">
 <link rel="alternate" hreflang="en" href="https://nextblade.app/">
 <link rel="alternate" hreflang="cs" href="https://nextblade.app/cs/">
 <link rel="alternate" hreflang="x-default" href="https://nextblade.app/">
 <meta name="theme-color" content="#0C3B35">
-
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NextBlade">
-<meta property="og:url" content="https://nextblade.app/cs/">
 <meta property="og:locale" content="cs_CZ">
-<meta property="og:title" content="NextBlade – operační deník pro chirurgy">
-<meta property="og:description" content="Zapište výkon, sledujte vlastní zkušenost a připravte se na další operaci s osobním Playbookem. Každý výkon o kousek lépe.">
+<meta property="og:url" content="https://nextblade.app/cs/">
+<meta property="og:title" content="NextBlade · operační deník a osobní Playbook pro chirurgy">
+<meta property="og:description" content="Every case, a little better. Osobní operační deník, Playbook a přehled vaší zaznamenané zkušenosti.">
 <meta property="og:image" content="https://nextblade.app/assets/og-image-cs.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Logo NextBlade, nadpis Operační deník pro chirurgy a domovská obrazovka aplikace s ukázkovými daty">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="NextBlade – operační deník pro chirurgy">
-<meta name="twitter:description" content="Zapište výkon, sledujte vlastní zkušenost a připravte se na další operaci s osobním Playbookem.">
-<meta name="twitter:image" content="https://nextblade.app/assets/og-image-cs.png">
-
 <link rel="icon" type="image/svg+xml" href="../assets/icon.svg">
 <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
 <link rel="apple-touch-icon" href="../assets/icon.png">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="../assets/fonts/space-grotesk-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/styles.css">
-<link rel="preload" as="image" href="../assets/app/home-cs.webp" type="image/webp">
-
+<script>document.documentElement.className='js'</script>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    { "@type": "Organization", "name": "NextBlade", "url": "https://nextblade.app/", "logo": "https://nextblade.app/assets/icon.png", "slogan": "Every case, a little better." },
-    { "@type": "WebSite", "name": "NextBlade", "url": "https://nextblade.app/", "inLanguage": "cs" },
-    { "@type": "SoftwareApplication", "name": "NextBlade", "operatingSystem": "Android", "applicationCategory": "BusinessApplication", "description": "Osobní operační deník pro chirurgy: záznam výkonů a role, přehled zkušenosti v čase a vlastní Playbook.", "inLanguage": "cs" }
-  ]
-}
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","name":"NextBlade","url":"https://nextblade.app/","logo":"https://nextblade.app/assets/icon.png","slogan":"Every case, a little better.","email":"hello@nextblade.app"},
+ {"@type":"WebSite","name":"NextBlade","url":"https://nextblade.app/cs/","inLanguage":"cs"},
+ {"@type":"SoftwareApplication","name":"NextBlade","operatingSystem":"Android","applicationCategory":"BusinessApplication","description":"Osobní operační deník a Playbook pro chirurgy. Uzavřená beta pro Android.","inLanguage":"cs"}
+]}
 </script>
 </head>
 <body>
-<a class="skip" href="#main">Přejít na obsah</a>
+<a class="skip" href="#main">Přeskočit na obsah</a>
 
-<header class="site-header on-dark" id="header">
+<header class="site-header dark" id="header">
   <div class="wrap nav">
-    <a href="#top" class="brand" aria-label="NextBlade, zpět nahoru"><img src="../assets/icon.svg" alt="" width="34" height="34"><span>NextBlade</span></a>
-    <a class="btn btn-mint mobile-cta" href="#beta">Android beta</a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Otevřít menu"><span></span></button>
-    <nav aria-label="Hlavní menu">
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#how">Jak to funguje</a></li>
-        <li><a href="#features">Funkce</a></li>
-        <li><a href="#privacy">Soukromí</a></li>
-        <li><a href="#faq">Otázky</a></li>
-        <li><a class="lang" href="../" hreflang="en" lang="en" aria-label="English">EN</a></li>
-        <li><a class="btn btn-mint" href="#beta">Android beta</a></li>
+    <a href="#top" class="brand" aria-label="NextBlade, na začátek stránky"><img src="../assets/icon.svg" alt="" width="30" height="30">NextBlade</a>
+    <a class="btn btn-mint mobile-cta" href="#pristup">Získat přístup</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Otevřít menu"><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Hlavní">
+      <ul class="nav-links">
+        <li><a href="#produkt">Produkt</a></li>
+        <li><a href="#pokrok">Pokrok</a></li>
+        <li><a href="#kliniky">Pro kliniky</a></li>
+        <li><a href="#soukromi">Soukromí</a></li>
+        <li><a class="lang" href="../" hreflang="en" lang="en"><span aria-hidden="true">EN</span><span class="sr">English</span></a></li>
+        <li><a class="btn btn-mint" href="#pristup">Získat přístup<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
       </ul>
     </nav>
   </div>
@@ -71,149 +59,345 @@
 <main id="main">
 <div id="top"></div>
 
-<!-- 1 HERO -->
-<section class="hero on-dark" aria-labelledby="hero-title">
-  <svg class="hero-line" viewBox="0 0 210 110" aria-hidden="true" focusable="false">
-    <defs><linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8EF2CC" stop-opacity="0"/><stop offset=".55" stop-color="#8EF2CC" stop-opacity=".3"/><stop offset="1" stop-color="#8EF2CC" stop-opacity=".85"/></linearGradient></defs>
-    <path d="M0 100 C 72 92, 136 58, 216 8" stroke="url(#glow)" stroke-width="10" opacity=".12" fill="none" stroke-linecap="round"/>
-    <path d="M0 100 C 72 92, 136 58, 216 8" stroke="url(#glow)" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-    <path d="M16 108 C 88 104, 152 76, 216 30" stroke="url(#glow)" stroke-width=".9" opacity=".45" fill="none" stroke-linecap="round"/>
+<!-- HERO -->
+<section class="hero dark" aria-labelledby="hero-title">
+  <svg class="growth" viewBox="0 0 1100 520" aria-hidden="true" focusable="false">
+    <path class="g1 draw" style="--len:1300" d="M0 500 C 380 470, 700 330, 1120 20"/>
+    <path class="g2 draw" style="--len:1300" d="M120 520 C 480 500, 780 380, 1120 110"/>
   </svg>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">NextBlade · Android beta</p>
-      <p class="hero-tagline">Každý výkon o kousek lépe.</p>
-      <h1 id="hero-title">Operační deník pro chirurgy</h1>
-      <p class="lead">Zapište výkon, sledujte vlastní zkušenost a připravte se na další operaci s osobním Playbookem.</p>
-      <div class="hero-ctas">
-        <a class="btn btn-mint" href="https://beta.nextblade.app/">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
-          Stáhnout Android betu
-        </a>
-        <a class="btn btn-outline-light" href="#how">Prohlédnout aplikaci</a>
+      <p class="label" style="color:var(--teal-on-dark)">Osobní pracovní prostor pro chirurgy</p>
+      <h1 id="hero-title">Every case,<br><em>a little better.</em></h1>
+      <p class="lead"><strong>Vaše výkony. Vaše zkušenost. Váš profesní růst.</strong> Zapisujte výkony a svou roli, připravujte se podle vlastního Playbooku a sledujte, jak vaše zaznamenaná zkušenost roste.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#pristup">Získat přístup k betě<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#produkt">Jak NextBlade funguje</a>
       </div>
-      <p class="hero-note">Pro chirurgy v přípravě i atestované. Stažení je chráněné heslem, které dostávají testeři. <a href="#beta">Jak získat přístup</a></p>
+      <p class="hero-meta"><span>Uzavřená beta pro Android</span><span>iPhone připravujeme</span><span>Data zůstávají v telefonu</span></p>
     </div>
     <figure class="hero-shot">
-      <figcaption>Skutečná obrazovka aplikace · ukázková data</figcaption>
-      <div class="phone"><img src="../assets/app/home-cs.webp" width="720" height="1516" fetchpriority="high" alt="Domovská obrazovka NextBlade: tlačítko Zapsat výkon, Vložit přepis, Playbook a seznam nedávných výkonů s ukázkovými daty"></div>
+      <div class="phone" role="img" aria-label="Obrazovka Dnes: osobní hlavička, rychlý zápis oblíbených výkonů, dnešní záznamy a tlačítko Zapsat výkon. Návrh R+, ukázková data."><div class="scr"><div class="app" aria-hidden="true"><div class="h1"><svg class="gl" viewBox="0 0 280 120" aria-hidden="true"><path d="M0 112 C 90 104, 170 70, 290 6" stroke-width="1.4" opacity=".55"/><path d="M30 120 C 120 116, 200 86, 290 34" stroke-width="1" opacity=".22"/></svg><div class="sb"><span>9:41</span><i></i></div><div class="br"><img src="../assets/icon.svg" alt="">NextBlade<span class="gear"></span></div><div class="dt">Čtvrtek 3. prosince</div><div class="gr">Dobrý večer, <em>Tomáš</em></div></div><div class="bd"><div class="ctx">Čeká 19 kontrol výsledků<span class="ch"></span></div><div class="sl">Rychlý zápis<em>Vložit přepis</em></div><div class="row"><span class="nd"></span><div><b>Cholecystektomie</b><small>Laparoskopicky</small></div><span class="al">LCHE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Apendektomie</b><small>Laparoskopicky</small></div><span class="al">LAPE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Tříselná kýla</b><small>Lichtenstein</small></div><span class="al">TKL</span><span class="ch"></span></div><div class="sl">Dnes · 2<em>Uzavřít den</em></div><div class="row"><span class="dot"></span><div><b>Cholecystektomie</b><small>Hlavní operatér · 62 min</small></div><span></span><span class="ch"></span></div><div class="row"><span class="dot"></span><div><b>Tříselná kýla</b><small>Hlavní operatér · 48 min</small></div><span></span><span class="ch"></span></div><div class="cta">Zapsat výkon<span class="plus"></span></div></div><div class="tabs"><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Dnes</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Deník</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Pokrok</span></div></div></div></div>
+      <figcaption class="proto">Dnes · návrh R+ · ukázková data</figcaption>
     </figure>
   </div>
 </section>
 
-<!-- 2 HOW -->
-<section id="how" aria-labelledby="how-title">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">Jak se NextBlade používá</p>
-      <h2 class="h2" id="how-title">Tři chvíle z běžné praxe.</h2>
+<!-- POSITIONING -->
+<section aria-labelledby="pos-title">
+  <div class="wrap position-grid">
+    <div class="reveal">
+      <p class="label" style="margin-bottom:20px">Co je NextBlade</p>
+      <h2 class="h2" id="pos-title">Váš osobní deník. Ne nemocniční systém.</h2>
     </div>
-    <div class="uses">
-      <article class="use">
-        <div class="use-copy">
-          <p class="step">Po operaci</p>
-          <h3>Zápis výkonu za pár vteřin</h3>
-          <p>Vyberete výkon, potvrdíte datum a svou roli a uložíte. Údaje z posledního stejného výkonu se předvyplní.</p>
-          <ul>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Role, přístup, operační čas a obtížnost</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Žádná pole pro jméno ani rodné číslo pacienta</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Volitelně krátká reflexe: co příště udělat jinak</li>
-          </ul>
-        </div>
-        <figure class="use-shot">
-          <div class="phone"><img src="../assets/app/log-cs.webp" width="720" height="1516" loading="lazy" decoding="async" alt="Obrazovka Zapsat výkon: laparoskopická cholecystektomie předvyplněná z posledního výkonu, volba data, role operatér, laparoskopický přístup a operační čas"></div>
-          <figcaption>Zápis výkonu · ukázková data</figcaption>
-        </figure>
-      </article>
-
-      <article class="use">
-        <div class="use-copy">
-          <p class="step">Při hodnocení vlastní praxe</p>
-          <h3>Přehled výkonů podle období, role a oblasti</h3>
-          <p>Kolik výkonů jste udělali tento měsíc nebo za rok, v jaké roli a v jaké oblasti. Vedle toho vlastní cíle, série a milníky.</p>
-          <ul>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Výkony v čase za 12 týdnů nebo 12 měsíců</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Osobní cíle, třeba podle plánu vzdělávání</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Jen vaše vlastní záznamy, nehodnotí dovednosti</li>
-          </ul>
-        </div>
-        <figure class="use-shot">
-          <div class="phone"><img src="../assets/app/progress-cs.webp" width="720" height="1516" loading="lazy" decoding="async" alt="Obrazovka Pokrok: 78 výkonů letos, z toho 67 jako operatér a 11 jako asistent, a sloupcový graf výkonů za 12 měsíců"></div>
-          <figcaption>Pokrok · ukázková data</figcaption>
-        </figure>
-      </article>
-
-      <article class="use">
-        <div class="use-copy">
-          <p class="step">Před dalším výkonem</p>
-          <h3>Vlastní Playbook a poslední reflexe</h3>
-          <p>Před operací si otevřete svůj postup: klíčové kroky, úskalí a cíl, na který se chcete zaměřit. Pod tím jsou vaše poslední reflexe k tomuto výkonu.</p>
-          <ul>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Píšete ho sami, aplikace nepřidává klinický obsah</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Zkratka na přípravu přímo z domovské obrazovky</li>
-          </ul>
-        </div>
-        <figure class="use-shot">
-          <div class="phone"><img src="../assets/app/playbook-cs.webp" width="720" height="1516" loading="lazy" decoding="async" alt="Obrazovka Příprava pro laparoskopickou cholecystektomii: pět vlastních klíčových kroků, úskalí, můj cíl a tři poslední reflexe"></div>
-          <figcaption>Playbook · ukázková data</figcaption>
-        </figure>
-      </article>
-    </div>
+    <ul class="is-not reveal">
+      <li class="yes"><span>Je</span><span>Soukromý prostor, kde chirurg zaznamenává své výkony, připravuje se a reflektuje vlastní práci.</span></li>
+      <li><span>Není</span><span>Nemocniční informační systém ani zdravotnická dokumentace. Neobsahuje pole pro identifikaci pacientů.</span></li>
+      <li><span>Není</span><span>Nástroj k hodnocení kompetence. Počet výkonů popisuje, co jste zaznamenali, nikoli kvalitu práce.</span></li>
+      <li><span>Není</span><span>Systém klinického rozhodování. Nedává doporučení k péči o pacienty a nenahrazuje odborné postupy.</span></li>
+    </ul>
   </div>
 </section>
 
-<!-- 3 FEATURES -->
-<section class="features" id="features" aria-labelledby="features-title">
+<!-- DAY CYCLE -->
+<section id="produkt" aria-labelledby="cycle-title" style="padding-top:0">
   <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">Funkce a vývoj</p>
-      <h2 class="h2" id="features-title">Co aplikace umí dnes.</h2>
-      <p class="lead">Vše níže je součástí aktuální Android bety. Na konci uvádíme, na čem pracujeme.</p>
+    <div class="sec-head reveal">
+      <p class="label">Produkt</p>
+      <h2 class="h2" id="cycle-title">Jeden den na sále. Celá kariéra v souvislostech.</h2>
+      <p class="lead">NextBlade není jen seznam výkonů. Provází vás před operací, hned po ní, na konci dne i v dlouhodobém pohledu.</p>
     </div>
-    <div class="feat-grid">
-      <article class="feat"><span class="badge badge-live">V betě</span><h3>Deník výkonů</h3><p>Rychlý zápis s předvyplněním, oblíbené výkony, seznam a vyhledávání ve vlastních případech.</p></article>
-      <article class="feat"><span class="badge badge-live">V betě</span><h3>Přehled pokroku</h3><p>Výkony podle období, role a oblasti, vlastní cíle, série týdnů a milníky.</p></article>
-      <article class="feat"><span class="badge badge-live">V betě</span><h3>Playbook</h3><p>Vlastní klíčové kroky, úskalí a cíl pro každý výkon, připravené před další operací.</p></article>
-      <article class="feat"><span class="badge badge-live">V betě</span><h3>Reflexe a kontroly</h3><p>Krátká reflexe po výkonu a připomínka zapsat výsledek 14 a 30 dní po operaci.</p></article>
-      <article class="feat"><span class="badge badge-live">V betě</span><h3>Export portfolia</h3><p>Souhrn zapsaných zkušeností jako dokument k tisku nebo PDF a jako tabulka CSV.</p></article>
-      <article class="feat"><span class="badge badge-live">V betě</span><h3>Voice Lite</h3><p>Vložíte přepis diktátu nebo krátký popis výkonu a aplikace z něj předvyplní záznam. Vše před uložením zkontrolujete.</p></article>
-    </div>
-    <h3 class="subhead">Připravujeme</h3>
-    <div class="feat-grid">
-      <article class="feat feat-plan"><span class="badge badge-plan">Připravujeme</span><h3>Rychlejší zápis častých výkonů</h3><p>Výkony, které děláte opakovaně, půjde zapsat ještě rychleji.</p></article>
-      <article class="feat feat-plan"><span class="badge badge-plan">Připravujeme</span><h3>Verze pro iPhone</h3><p>Testovací verze pro iPhone zatím není k dispozici.</p></article>
-    </div>
+    <nav class="cycle-index" aria-label="Čtyři okamžiky">
+      <span class="progress" aria-hidden="true"></span>
+      <a href="#pred"><span>01</span><strong>Před výkonem</strong></a>
+      <a href="#po"><span>02</span><strong>Po výkonu</strong></a>
+      <a href="#vecer"><span>03</span><strong>Na konci dne</strong></a>
+      <a href="#kariera"><span>04</span><strong>V průběhu kariéry</strong></a>
+    </nav>
 
-    <div class="gallery" role="group" aria-label="Další obrazovky aplikace">
-      <figure><div class="phone"><img src="../assets/app/voice-cs.webp" width="720" height="1516" loading="lazy" decoding="async" alt="Voice Lite: vložený popis výkonu a kontrola rozpoznaného výkonu, data a role"></div><figcaption>Voice Lite</figcaption></figure>
-      <figure><div class="phone"><img src="../assets/app/cases-cs.webp" width="720" height="1516" loading="lazy" decoding="async" alt="Seznam případů s výkonem, rolí, operačním časem a datem"></div><figcaption>Případy</figcaption></figure>
-      <figure><div class="phone"><img src="../assets/app/goals-cs.webp" width="720" height="1516" loading="lazy" decoding="async" alt="Osobní cíle s průběhem, například 40 z 50 laparoskopických cholecystektomií jako operatér"></div><figcaption>Osobní cíle</figcaption></figure>
-      <figure><div class="phone"><img src="../assets/app/portfolio-cs.webp" width="720" height="1516" loading="lazy" decoding="async" alt="Chirurgické portfolio: souhrn výkonů za 12 měsíců podle role a výkonu"></div><figcaption>Portfolio</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- 4 BETA + PRIVACY -->
-<section id="beta" aria-labelledby="beta-title">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">Beta a soukromí</p>
-      <h2 class="h2" id="beta-title">Vyzkoušejte Android betu.</h2>
-      <p class="lead">Betu zatím testuje malá skupina chirurgů. Je zdarma a vaše zpětná vazba přímo ovlivňuje, co vznikne dál.</p>
-    </div>
-    <div class="beta-grid">
-      <div class="panel-dark on-dark">
-        <h3>Jak betu nainstalovat</h3>
-        <ol>
-          <li>Požádejte o přístup formulářem. Heslo ke stažení posíláme testerům.</li>
-          <li>V telefonu s Androidem otevřete <a href="https://beta.nextblade.app/">beta.nextblade.app</a> a zadejte heslo.</li>
-          <li>Stáhněte instalační soubor a nainstalujte ho. Android se může zeptat na povolení instalace z tohoto zdroje.</li>
-        </ol>
-        <a class="btn btn-mint" href="https://beta.nextblade.app/">Stáhnout Android betu</a>
-        <p class="ios-note"><strong>iPhone:</strong> testovací verze pro iPhone zatím není k dispozici. Pokud o ni máte zájem, uveďte to ve formuláři.</p>
+    <article class="stage" id="pred" aria-labelledby="st1">
+      <div class="stage-copy reveal">
+        <p class="k">01</p>
+        <h3 id="st1">Před výkonem: vaše vlastní příprava</h3>
+        <p class="body">Otevřete svůj Playbook k výkonu, projděte si osobní checklist, cíl na dnešek a poslední reflexi. Všechno jste napsali vy, NextBlade nic nedoplňuje.</p>
+        <ul class="facts">
+          <li>Vlastní kroky přípravy a checklist</li>
+          <li>Osobní cíl pro další výkon</li>
+          <li>Předchozí reflexe ke stejnému výkonu</li>
+        </ul>
+        <p class="avail">Playbook je v betě · Příprava s checklistem připravujeme</p>
       </div>
+      <figure class="stage-shot"><div class="phone" role="img" aria-label="Obrazovka Příprava: osobní checklist, můj cíl a poslední reflexe k laparoskopické cholecystektomii. Návrh R+, ukázková data."><div class="scr"><div class="app" aria-hidden="true"><div class="sb"><span>9:41</span><i></i></div><div class="bd"><div class="crumb" style="text-align:center">Příprava · volitelná</div><div class="pt" style="margin-top:calc(10 * var(--u))">Laparoskopická cholecystektomie</div><div class="note">Vaše osobní poznámky. Nejsou klinickým doporučením.</div><div class="sl">Můj checklist<em style="color:#5C6B67">2 z 4</em></div><div class="cb"><i class="on"></i>Nástroje a kamera připraveny</div><div class="cb"><i class="on"></i>Poloha pacienta a stolu</div><div class="cb"><i class=""></i>Zkontrolovat sadu trokarů</div><div class="cb"><i class=""></i>Domluvit asistenci</div><div class="sl" style="border:0;padding-top:calc(18 * var(--u))">Můj cíl<span></span></div><div class="goal">Zkrátit přípravu trokarů, nespěchat s polohou stolu.</div><div class="sl" style="border:0;padding-top:calc(16 * var(--u))">Poslední reflexe · dnes<span></span></div><div class="quote">„Příště dřív upravit polohu stolu a zkontrolovat kameru před incizí.“</div><div class="cta out">Hotovo</div></div></div></div></div><figcaption class="proto">Příprava · návrh R+ · ukázková data</figcaption></figure>
+    </article>
 
-      <form class="card" id="beta-form" novalidate>
+    <article class="stage" id="po" aria-labelledby="st2">
+      <div class="stage-copy reveal">
+        <p class="k">02</p>
+        <h3 id="st2">Po výkonu: rychlý zápis</h3>
+        <p class="body">U oblíbeného výkonu stačí ťuknout na jeho řádek a potvrdit. Role a přístup se předvyplní z vašeho posledního stejného výkonu, datum je dnes. Délku a reflexi doplníte, jen když chcete.</p>
+        <ul class="facts">
+          <li>Hlavní operatér nebo Asistent</li>
+          <li>Datum: dnes, včera nebo jiné</li>
+          <li>Délka výkonu je nepovinná</li>
+          <li>Podrobný zápis a dobrovolná reflexe</li>
+        </ul>
+        <p class="avail">Rychlý zápis je v Android betě</p>
+      </div>
+      <figure class="stage-shot"><div class="phone" role="img" aria-label="Rychlý zápis: list Zkontrolujte a uložte s rolí Hlavní operatér, datem Dnes, nepovinnou délkou a tlačítkem Uložit výkon. Návrh R+, ukázková data."><div class="scr"><div class="app" aria-hidden="true"><div class="h1"><svg class="gl" viewBox="0 0 280 120" aria-hidden="true"><path d="M0 112 C 90 104, 170 70, 290 6" stroke-width="1.4" opacity=".55"/><path d="M30 120 C 120 116, 200 86, 290 34" stroke-width="1" opacity=".22"/></svg><div class="sb"><span>9:41</span><i></i></div><div class="br"><img src="../assets/icon.svg" alt="">NextBlade<span class="gear"></span></div><div class="dt">Čtvrtek 3. prosince</div><div class="gr">Dobrý večer, <em>Tomáš</em></div></div><div class="bd"><div class="ctx">Čeká 19 kontrol výsledků<span class="ch"></span></div><div class="sl">Rychlý zápis<em>Vložit přepis</em></div><div class="row"><span class="nd"></span><div><b>Cholecystektomie</b><small>Laparoskopicky</small></div><span class="al">LCHE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Apendektomie</b><small>Laparoskopicky</small></div><span class="al">LAPE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Tříselná kýla</b><small>Lichtenstein</small></div><span class="al">TKL</span><span class="ch"></span></div><div class="sl">Dnes · 2<em>Uzavřít den</em></div><div class="row"><span class="dot"></span><div><b>Cholecystektomie</b><small>Hlavní operatér · 62 min</small></div><span></span><span class="ch"></span></div><div class="row"><span class="dot"></span><div><b>Tříselná kýla</b><small>Hlavní operatér · 48 min</small></div><span></span><span class="ch"></span></div><div class="cta">Zapsat výkon<span class="plus"></span></div></div><div class="tabs"><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Dnes</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Deník</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Pokrok</span></div><div class="dim"></div><div class="sheet"><div class="grab"></div><div class="per">Zkontrolujte a uložte</div><div class="pt" style="margin-top:calc(6 * var(--u))">Cholecystektomie</div><div class="note" style="margin:calc(2 * var(--u)) 0 calc(8 * var(--u))">Laparoskopicky</div><div class="per">Vaše role</div><div class="seg"><span class="on">Hlavní operatér</span><span>Asistent</span></div><div class="note" style="margin:0">Předvyplněno z posledního výkonu.</div><div class="kv"><span class="per">Datum</span><b>3. 12. 2026</b></div><div class="pills" style="margin-top:calc(8 * var(--u))"><span class="on">Dnes</span><span>Včera</span><span>Jiné</span></div><div class="kv"><span class="per">Délka výkonu (nepovinné)</span><b>— min</b></div><div class="cta">Uložit výkon</div><div class="link">Podrobný zápis</div></div></div></div></div><figcaption class="proto">Rychlý zápis · návrh R+ · ukázková data</figcaption></figure>
+    </article>
+
+    <article class="stage" id="vecer" aria-labelledby="st3">
+      <div class="stage-copy reveal">
+        <p class="k">03</p>
+        <h3 id="st3">Na konci dne: klidné uzavření</h3>
+        <p class="body">Večer uvidíte, co jste dnes zaznamenali, a můžete den dobrovolně uzavřít. Bez připomínání dluhů, bez červených dnů.</p>
+        <ul class="facts">
+          <li>Dnešní záznamy na jednom místě</li>
+          <li>Dobrovolné Uzavřít den</li>
+          <li>Světlý i tmavý vzhled</li>
+        </ul>
+        <p class="avail">Uzavření dne je v betě · obrazovka Dnes v novém vzhledu připravujeme</p>
+      </div>
+      <figure class="stage-shot"><div class="phone" role="img" aria-label="Obrazovka Dnes v tmavém vzhledu se dvěma dnešními výkony a odkazem Uzavřít den. Návrh R+, ukázková data."><div class="scr"><div class="app dk" aria-hidden="true"><div class="h1"><svg class="gl" viewBox="0 0 280 120" aria-hidden="true"><path d="M0 112 C 90 104, 170 70, 290 6" stroke-width="1.4" opacity=".55"/><path d="M30 120 C 120 116, 200 86, 290 34" stroke-width="1" opacity=".22"/></svg><div class="sb"><span>9:41</span><i></i></div><div class="br"><img src="../assets/icon.svg" alt="">NextBlade<span class="gear"></span></div><div class="dt">Čtvrtek 3. prosince</div><div class="gr">Dobrý večer, <em>Tomáš</em></div></div><div class="bd"><div class="ctx">Čeká 19 kontrol výsledků<span class="ch"></span></div><div class="sl">Rychlý zápis<em>Vložit přepis</em></div><div class="row"><span class="nd"></span><div><b>Cholecystektomie</b><small>Laparoskopicky</small></div><span class="al">LCHE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Apendektomie</b><small>Laparoskopicky</small></div><span class="al">LAPE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Tříselná kýla</b><small>Lichtenstein</small></div><span class="al">TKL</span><span class="ch"></span></div><div class="sl">Dnes · 2<em>Uzavřít den</em></div><div class="row"><span class="dot"></span><div><b>Cholecystektomie</b><small>Hlavní operatér · 62 min</small></div><span></span><span class="ch"></span></div><div class="row"><span class="dot"></span><div><b>Tříselná kýla</b><small>Hlavní operatér · 48 min</small></div><span></span><span class="ch"></span></div><div class="cta">Zapsat výkon<span class="plus"></span></div></div><div class="tabs"><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Dnes</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Deník</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Pokrok</span></div></div></div></div><figcaption class="proto">Dnes, tmavý vzhled · návrh R+ · ukázková data</figcaption></figure>
+    </article>
+
+    <article class="stage" id="kariera" aria-labelledby="st4">
+      <div class="stage-copy reveal">
+        <p class="k">04</p>
+        <h3 id="st4">V průběhu kariéry: přehled, který dává smysl</h3>
+        <p class="body">Pokrok ukazuje jasně ohraničené období, počet zaznamenaných výkonů, kolik z nich jako hlavní operatér a rytmus vaší práce v Momentu. Odtud vede cesta k týdenním a měsíčním přehledům, milníkům a Chirurgické cestě.</p>
+        <ul class="facts">
+          <li>Období je vždy uvedené</li>
+          <li>Chybějící délky zůstávají viditelné</li>
+          <li>Žádné skóre, série ani srovnávání</li>
+        </ul>
+        <p class="avail">Pokrok a Momentum jsou v betě · nový vzhled připravujeme</p>
+      </div>
+      <figure class="stage-shot"><div class="phone" role="img" aria-label="Obrazovka Pokrok: 23 zaznamenaných výkonů od 14. 9. 2026, 18 jako hlavní operatér, Momentum za 12 týdnů a odkazy na přehledy, milníky, Chirurgickou cestu a osobní cíle. Návrh R+, ukázková data."><div class="scr"><div class="app" aria-hidden="true"><div class="sb"><span>9:41</span><i></i></div><div class="bd"><div class="ttl">Pokrok</div><div class="per">Od 14. 9. 2026 do dnes</div><div class="bign"><strong class="num">23</strong><span>zaznamenaných výkonů</span></div><div class="prim"><b>18</b> jako hlavní operatér</div><div class="trip"><div><strong class="num">16</strong>dnů s výkony</div><div><strong class="num">11</strong>týdnů s výkony</div><div><strong class="num">16 h 41</strong>známá délka, 21 z 23 výkonů</div></div><div class="sl" style="border:0">Momentum · 12 týdnů<em>Otevřít</em></div><div class="mini"><div class="wk"><i></i><i class="a"></i><i></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i class="b"></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i></i><i class="a"></i><i></i><i class="a"></i><i></i></div><div class="wk"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i class="b"></i><i></i><i></i><i class="a"></i><i></i><i></i></div><div class="wk"><i class="a"></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i class="b"></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i></i><i class="a"></i><i></i><i></i><i class="b"></i></div><div class="wk"><i></i><i class="a"></i><i></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i class="b"></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i></i><i></i><i class="b"></i><i class="a"></i><i></i></div><div class="wk"><i class="b"></i><i class="a"></i><i></i><i class="t"></i><i class="f"></i><i class="f"></i><i class="f"></i></div></div><div style="border-top:1px solid #D9DFDC"></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg><div><b>Přehled týdne a měsíce</b></div><span class="al" style="font-family:var(--font-body);letter-spacing:0;font-size:calc(12 * var(--u))">23.–29. 11.</span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M6 21V4"/><path d="M6 4h11l-2 4 2 4H6"/></svg><div><b>Milníky</b></div><span class="al" style="font-family:var(--font-body);letter-spacing:0;font-size:calc(12 * var(--u))">100 výkonů</span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><div><b>Chirurgická cesta</b></div><span class="al" style="font-family:var(--font-body);letter-spacing:0;font-size:calc(12 * var(--u))"></span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><div><b>Osobní cíle</b></div><span class="al" style="font-family:var(--font-body);letter-spacing:0;font-size:calc(12 * var(--u))">1 aktivní</span><span class="ch"></span></div></div><div class="tabs"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Dnes</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Deník</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Pokrok</span></div></div></div></div><figcaption class="proto">Pokrok · návrh R+ · ukázková data</figcaption></figure>
+    </article>
+  </div>
+</section>
+
+<!-- LOGBOOK -->
+<section aria-labelledby="log-title" style="background:#EDF1EE">
+  <div class="wrap split rev">
+    <div class="split-copy reveal">
+      <p class="label">Deník</p>
+      <h2 class="h2" id="log-title">Vaše profesní historie, přehledně.</h2>
+      <p class="lead">Každý zápis nese výkon, vaši přesnou roli, datum a délku. Najdete ho vyhledáváním nebo filtrem a vrátíte se k reflexi, kterou jste si k němu napsali.</p>
+      <ul class="facts">
+        <li>Přesné role, například Hlavní operatér pod dohledem</li>
+        <li>Vyhledávání a filtry podle role a reflexe</li>
+        <li>Kontroly výsledků po 14 a 30 dnech</li>
+        <li>Export portfolia do PDF a CSV</li>
+      </ul>
+      <p class="avail">Deník je v Android betě</p>
+    </div>
+    <figure class="split-shot"><div class="phone" role="img" aria-label="Obrazovka Deník: vyhledávání, filtry Vše, Hlavní operatér, Asistent a Reflexe, kontroly výsledků a výkony seskupené podle dnů. Návrh R+, ukázková data."><div class="scr"><div class="app" aria-hidden="true"><div class="sb"><span>9:41</span><i></i></div><div class="bd"><div class="ttl">Deník</div><div class="search">Hledat výkon</div><div class="chips"><span class="on">Vše</span><span>Hlavní operatér</span><span>Asistent</span><span>Reflexe</span></div><div class="row"><span class="dot"></span><div><b>Kontroly výsledků</b></div><span class="al">19</span><span class="ch"></span></div><div class="sl">Dnes<em style="color:#5C6B67">čt 3. 12.</em></div><div class="row"><span class="dot"></span><div><b>Cholecystektomie laparoskopicky</b><small>Hlavní operatér · 62 min · Reflexe</small></div><span></span><span class="ch"></span></div><div class="row"><span class="dot"></span><div><b>Tříselná kýla – Lichtenstein</b><small>Hlavní operatér · 48 min</small></div><span></span><span class="ch"></span></div><div class="sl">Včera<em style="color:#5C6B67">st 2. 12.</em></div><div class="row"><span class="dot"></span><div><b>Osteosyntéza hlezna (ORIF)</b><small>Hlavní operatér · 95 min · Reflexe</small></div><span></span><span class="ch"></span></div><div class="row"><span class="dot o"></span><div><b>Apendektomie laparoskopicky</b><small>Asistent · 35 min</small></div><span></span><span class="ch"></span></div><div class="sl">Po<em style="color:#5C6B67">30. 11.</em></div><div class="row"><span class="dot o"></span><div><b>Revize rány</b><small>Asistent · délka neuvedena</small></div><span></span><span class="ch"></span></div></div><div class="tabs"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Dnes</span><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Deník</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Pokrok</span></div></div></div></div><figcaption class="proto">Deník · návrh R+ · ukázková data</figcaption></figure>
+  </div>
+</section>
+
+<!-- PLAYBOOK -->
+<section class="playbook" id="playbook" aria-labelledby="pb-title">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-copy reveal">
+        <p class="label">Playbook</p>
+        <h2 class="h2" id="pb-title">Vaše zkušenost, připravená na další výkon.</h2>
+        <p class="pb-quote">Ne databáze postupů. <span>Váš osobní pracovní prostor</span> ke každému výkonu.</p>
+        <p class="note-line">Playbook obsahuje jen to, co do něj sami napíšete. NextBlade negeneruje operační návody ani klinická doporučení.</p>
+      </div>
+      <div class="shots-col">
+        <div class="two-phones">
+          <div class="phone" role="img" aria-label="Hub výkonu Laparoskopická cholecystektomie: 45 zaznamenaných, 38 jako hlavní operatér, tlačítko Příprava, Můj Playbook, Reflexe, Zdroje a Historie v Deníku. Návrh R+, ukázková data."><div class="scr"><div class="app" aria-hidden="true"><div class="sb"><span>9:41</span><i></i></div><div class="bd"><div class="crumb">Všeobecná chirurgie · LCHE</div><div class="pt">Laparoskopická cholecystektomie</div><div class="trip" style="margin-top:calc(14 * var(--u))"><div><strong class="num">45</strong>zaznamenaných</div><div><strong class="num">38</strong>jako hlavní operatér</div><div><strong>dnes</strong>poslední výkon</div></div><div class="primary">Příprava<span>&rarr;</span></div><div class="note" style="margin-top:0">Soustředěný režim: váš checklist, cíl a poslední reflexe. Dobrovolné.</div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg><div><b>Můj Playbook</b><small>4 body checklistu</small></div><span></span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg><div><b>Reflexe</b><small>3 · poslední dnes</small></div><span></span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1"/><path d="M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg><div><b>Zdroje</b><small>2 osobní odkazy</small></div><span></span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M8 7h12M8 12h12M8 17h12M4 7h.01M4 12h.01M4 17h.01"/></svg><div><b>Historie v Deníku</b><small>45 záznamů</small></div><span></span><span class="ch"></span></div></div><div class="tabs"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Dnes</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Deník</span><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Pokrok</span></div></div></div></div>
+          <div class="phone" role="img" aria-label="Příprava: checklist, cíl a poslední reflexe. Návrh R+, ukázková data."><div class="scr"><div class="app" aria-hidden="true"><div class="sb"><span>9:41</span><i></i></div><div class="bd"><div class="crumb" style="text-align:center">Příprava · volitelná</div><div class="pt" style="margin-top:calc(10 * var(--u))">Laparoskopická cholecystektomie</div><div class="note">Vaše osobní poznámky. Nejsou klinickým doporučením.</div><div class="sl">Můj checklist<em style="color:#5C6B67">2 z 4</em></div><div class="cb"><i class="on"></i>Nástroje a kamera připraveny</div><div class="cb"><i class="on"></i>Poloha pacienta a stolu</div><div class="cb"><i class=""></i>Zkontrolovat sadu trokarů</div><div class="cb"><i class=""></i>Domluvit asistenci</div><div class="sl" style="border:0;padding-top:calc(18 * var(--u))">Můj cíl<span></span></div><div class="goal">Zkrátit přípravu trokarů, nespěchat s polohou stolu.</div><div class="sl" style="border:0;padding-top:calc(16 * var(--u))">Poslední reflexe · dnes<span></span></div><div class="quote">„Příště dřív upravit polohu stolu a zkontrolovat kameru před incizí.“</div><div class="cta out">Hotovo</div></div></div></div></div>
+        </div>
+        <p class="proto">Hub výkonu a Příprava · návrh R+ · ukázková data</p>
+      </div>
+    </div>
+    <div class="pb-cols reveal">
+      <div><h3>Poznámky a kroky</h3><p>Vlastní postup, úskalí a checklist přípravy, jak vyhovují vám.</p></div>
+      <div><h3>Cíle a reflexe</h3><p>Osobní cíl na příští výkon a předchozí reflexe ke stejnému výkonu.</p></div>
+      <div><h3>Osobní zdroje</h3><p>Odkazy na odborné zdroje, které si sami uložíte. Zůstávají jen ve vašem telefonu.</p></div>
+    </div>
+    <p class="avail" style="margin-top:24px">Playbook (kroky, úskalí, zaměření) je v betě · Hub výkonu, checklist a osobní zdroje připravujeme</p>
+  </div>
+</section>
+
+<!-- PROGRESS & MOMENTUM -->
+<section class="dark deep" id="pokrok" aria-labelledby="pk-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">Pokrok a Momentum</p>
+      <h2 class="h2" id="pk-title">Vidět, jak zkušenost roste.</h2>
+      <p class="lead">Přesná čísla s jasně uvedeným obdobím a rytmus vaší práce za posledních dvanáct týdnů. Žádné skóre, žádné srovnávání s ostatními.</p>
+    </div>
+    <div class="pk-grid">
+      <div class="reveal">
+        <p class="pk-period">Od 14. 9. 2026 do dnes · ukázková data</p>
+        <p class="pk-numeral"><strong class="num">23</strong><span>zaznamenaných výkonů</span></p>
+        <p class="pk-primary"><b class="num">18</b> jako hlavní operatér</p>
+        <div class="triplet">
+          <div><strong class="num">16</strong><span>dnů s výkony</span></div>
+          <div><strong class="num">11</strong><span>týdnů s výkony</span></div>
+          <div><strong class="num">16 h 41</strong><span>známá délka, 21 z 23 výkonů</span></div>
+        </div>
+      </div>
+      <div class="mgrid-wrap">
+        <div class="mgrid-head"><p class="label">Momentum · 12 týdnů</p><p class="label">po–ne</p></div>
+        <div class="mgrid" role="img" aria-label="Momentum za 12 týdnů: výkony v 16 dnech, z toho 7 dnů se dvěma a více výkony; jeden týden bez výkonů. Ukázková data."><div class="wk"><i style="--d:0"></i><i class="a" style="--d:1"></i><i style="--d:2"></i><i style="--d:3"></i><i style="--d:4"></i><i style="--d:5"></i><i style="--d:6"></i></div><div class="wk"><i style="--d:7"></i><i style="--d:8"></i><i class="b" style="--d:9"></i><i style="--d:10"></i><i style="--d:11"></i><i style="--d:12"></i><i style="--d:13"></i></div><div class="wk"><i style="--d:14"></i><i style="--d:15"></i><i style="--d:16"></i><i class="a" style="--d:17"></i><i style="--d:18"></i><i class="a" style="--d:19"></i><i style="--d:20"></i></div><div class="wk"><i style="--d:21"></i><i style="--d:22"></i><i style="--d:23"></i><i style="--d:24"></i><i style="--d:25"></i><i style="--d:26"></i><i style="--d:27"></i></div><div class="wk"><i style="--d:28"></i><i class="b" style="--d:29"></i><i style="--d:30"></i><i style="--d:31"></i><i class="a" style="--d:32"></i><i style="--d:33"></i><i style="--d:34"></i></div><div class="wk"><i class="a" style="--d:35"></i><i style="--d:36"></i><i style="--d:37"></i><i style="--d:38"></i><i style="--d:39"></i><i style="--d:40"></i><i style="--d:41"></i></div><div class="wk"><i style="--d:42"></i><i style="--d:43"></i><i class="b" style="--d:44"></i><i style="--d:45"></i><i style="--d:46"></i><i style="--d:47"></i><i style="--d:48"></i></div><div class="wk"><i style="--d:49"></i><i style="--d:50"></i><i style="--d:51"></i><i class="a" style="--d:52"></i><i style="--d:53"></i><i style="--d:54"></i><i class="b" style="--d:55"></i></div><div class="wk"><i style="--d:56"></i><i class="a" style="--d:57"></i><i style="--d:58"></i><i style="--d:59"></i><i style="--d:60"></i><i style="--d:61"></i><i style="--d:62"></i></div><div class="wk"><i style="--d:63"></i><i style="--d:64"></i><i class="b" style="--d:65"></i><i style="--d:66"></i><i style="--d:67"></i><i style="--d:68"></i><i style="--d:69"></i></div><div class="wk"><i style="--d:70"></i><i style="--d:71"></i><i style="--d:72"></i><i style="--d:73"></i><i class="b" style="--d:74"></i><i class="a" style="--d:75"></i><i style="--d:76"></i></div><div class="wk"><i class="b" style="--d:77"></i><i class="a" style="--d:78"></i><i style="--d:79"></i><i class="t" style="--d:80"></i><i class="f" style="--d:81"></i><i class="f" style="--d:82"></i><i class="f" style="--d:83"></i></div></div>
+        <p class="mlegend"><span><i style="background:var(--m0-d)"></i>0</span><span><i style="background:var(--m1-d)"></i>1</span><span><i style="background:var(--m2-d)"></i>2+ výkonů za den</span><span><i style="box-shadow:inset 0 0 0 2px var(--d-text)"></i>dnes</span><span><i style="box-shadow:inset 0 0 0 1.5px var(--d-hairline)"></i>budoucnost</span></p>
+      </div>
+    </div>
+    <ul class="pk-rows reveal">
+      <li><h3>Přehled týdne a měsíce</h3><span class="avail soon">Připravujeme</span><p>Klidné shrnutí uplynulého týdne nebo měsíce: výkony, role, dny s výkony a známá délka.</p></li>
+      <li><h3>Momentum</h3><span class="avail">V betě</span><p>Kalendář rytmu vaší práce. Prázdné dny nejsou chyba ani dluh.</p></li>
+      <li><h3>Osobní cíle</h3><span class="avail">V betě</span><p>Cíle, které si nastavíte sami, například podle vzdělávacího plánu.</p></li>
+    </ul>
+    <p class="honest">Počet výkonů popisuje, co jste zaznamenali. Není měřítkem chirurgické kvality ani kvalifikace. Známá délka není celkový operační čas: započítává jen výkony, u kterých jste délku zapsali.</p>
+  </div>
+</section>
+
+<!-- JOURNEY & MILESTONES -->
+<section aria-labelledby="jr-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">Chirurgická cesta a milníky</p>
+      <h2 class="h2" id="jr-title">Šíře vaší zkušenosti v čase.</h2>
+      <p class="lead">Chirurgická cesta ukazuje, v jakých oblastech a u kolika typů výkonů máte záznamy. Milníky připomínají okamžiky, které jste sami zaznamenali.</p>
+    </div>
+    <div class="journey-grid">
+      <figure class="reveal">
+        <svg class="jmap" viewBox="0 0 520 440" role="img" aria-label="Mapa zaznamenané zkušenosti: čtyři oblasti. Hepatobiliární 4 typy výkonů, Břišní stěna 3, Traumatologie 2, Kolorektální 1 typ jen jako asistent. Ukázková data.">
+          <line class="axis" x1="260" y1="70" x2="260" y2="370"/><line class="axis" x1="90" y1="220" x2="430" y2="220"/>
+          <circle class="ring" cx="260" cy="220" r="38"/>
+          <circle class="node n1" cx="260" cy="70" r="40"/><text x="260" y="70">4</text>
+          <circle class="node n2" cx="430" cy="220" r="33"/><text x="430" y="220">3</text>
+          <circle class="node n3" cx="260" cy="370" r="27"/><text x="260" y="370">2</text>
+          <circle class="node open n4" cx="90" cy="220" r="22"/><text class="node-open-t" x="90" y="220">1</text>
+          <text class="lbl" x="318" y="58" style="text-anchor:start">Hepatobiliární</text><text class="lbl-s" x="318" y="78" style="text-anchor:start">4 typy výkonů</text>
+          <text class="lbl" x="430" y="276">Břišní stěna</text><text class="lbl-s" x="430" y="296">3 typy</text>
+          <text class="lbl" x="316" y="362" style="text-anchor:start">Traumatologie</text><text class="lbl-s" x="316" y="382" style="text-anchor:start">2 typy</text>
+          <text class="lbl" x="90" y="266">Kolorektální</text><text class="lbl-s" x="90" y="286">jen jako asistent</text>
+        </svg>
+        <figcaption class="proto" style="justify-content:center;width:100%;margin-top:12px">Chirurgická cesta · ukázková data</figcaption>
+      </figure>
+      <div class="reveal">
+        <p class="label" style="margin-bottom:18px">Milníky · ukázková data</p>
+        <ol class="timeline">
+          <li class="done"><strong class="num">100</strong><span><b>zaznamenaných výkonů</b>listopad 2026</span></li>
+          <li class="done"><strong class="num">50</strong><span><b>výkonů jako hlavní operatér</b>září 2026</span></li>
+          <li class="done"><strong class="num">25</strong><span><b>Laparoskopická cholecystektomie jako hlavní operatér</b>duben 2026</span></li>
+        </ol>
+        <p class="body" style="margin-top:28px;font-size:15px">Zaznamenaná zkušenost není ověřená odborná způsobilost. Chirurgická cesta nic nehodnotí, jen ukazuje, co jste zapsali.</p>
+        <p class="avail soon" style="margin-top:16px">Chirurgickou cestu a historii milníků připravujeme</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHARE -->
+<section class="dark share" aria-labelledby="sh-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">NextBlade Share</p>
+      <h2 class="h2" id="sh-title">Když se chcete podělit.</h2>
+      <p class="lead">Z týdenního či měsíčního přehledu nebo z milníku vytvoříte kartu pro Stories nebo Feed. Ve dvou stylech, Dark Signature a Light Editorial. Nic se nesdílí samo.</p>
+    </div>
+    <div class="share-rail" role="list">
+      <figure class="story" role="listitem"><img src="../assets/share/week-dark-story-cs.webp" width="640" height="1138" loading="lazy" decoding="async" alt="Karta Můj týden na sále, styl Dark Signature, formát Stories: 12 zaznamenaných výkonů, 7 jako operatér, 20 h 15 min evidovaný čas. Ukázková data."><figcaption><b>Můj týden na sále</b>Dark Signature · Stories</figcaption></figure>
+      <figure class="feed" role="listitem"><img src="../assets/share/month-light-feed-cs.webp" width="640" height="800" loading="lazy" decoding="async" alt="Karta Můj měsíc na sále, styl Light Editorial, formát Feed: 47 zaznamenaných výkonů za říjen 2026. Ukázková data."><figcaption><b>Můj měsíc na sále</b>Light Editorial · Feed</figcaption></figure>
+      <figure class="feed" role="listitem"><img src="../assets/share/milestone-dark-feed-cs.webp" width="640" height="800" loading="lazy" decoding="async" alt="Karta milníku 100 zaznamenaných výkonů, styl Dark Signature, formát Feed. Ukázková data."><figcaption><b>Osobní milník</b>Dark Signature · Feed</figcaption></figure>
+      <figure class="story" role="listitem"><img src="../assets/share/milestone-proc-light-story-cs.webp" width="640" height="1138" loading="lazy" decoding="async" alt="Karta milníku u konkrétního výkonu, styl Light Editorial, formát Stories. Ukázková data."><figcaption><b>Milník výkonu</b>Light Editorial · Stories</figcaption></figure>
+    </div>
+    <div class="share-foot">
+      <p class="proto">Skutečné exporty z aplikace · ukázková data</p>
+      <p class="avail soon">Sdílení karet připravujeme</p>
+    </div>
+  </div>
+</section>
+
+<!-- INTELLIGENCE & VOICE -->
+<section aria-labelledby="in-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">Inteligence a hlas</p>
+      <h2 class="h2" id="in-title">Chytré tam, kde šetří čas. Nic víc.</h2>
+      <p class="lead">Pomocné funkce rozpoznávají názvy výkonů a údaje v textu. Vždy vše zkontrolujete před uložením a nikdy nedávají klinická doporučení.</p>
+    </div>
+    <ul class="intel reveal">
+      <li><h3>Vyhledávání výkonů</h3><p>Najde výkon podle názvu, zkratky nebo běžného označení, i když ho napíšete jinak než v katalogu.</p><span class="avail">V betě</span></li>
+      <li><h3>Voice Lite</h3><p>Vložte přepis z diktování na klávesnici nebo krátký popis. Aplikace v telefonu rozpozná výkon, datum, roli a délku a předvyplní zápis ke kontrole.</p><span class="avail">V betě</span></li>
+      <li><h3>Offline hlasové diktování</h3><p>Diktování přímo v aplikaci bez připojení. Zatím jde o experiment, který testujeme.</p><span class="avail soon">Připravujeme</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- PRIVACY -->
+<section class="privacy" id="soukromi" aria-labelledby="pv-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">Soukromí od návrhu</p>
+      <h2 class="h2" id="pv-title">Vaše data patří vám. A zůstávají u vás.</h2>
+      <p class="lead">NextBlade je postavený local-first: deník je uložený ve vašem telefonu, ne na našem serveru.</p>
+    </div>
+    <ul class="priv-grid reveal">
+      <li><h3>Data v telefonu</h3><p>V betě nepotřebujete účet a záznamy se nikam neodesílají. Aplikace neobsahuje analytiku, reklamy ani externí AI.</p></li>
+      <li><h3>Bez identifikace pacientů</h3><p>Deník nemá pole pro jméno, rodné číslo ani číslo chorobopisu. Poznámky aplikace kontroluje a upozorní, když něco vypadá jako identifikátor.</p></li>
+      <li><h3>Záloha a export pod vaší kontrolou</h3><p>Zálohu vytváříte sami a sami rozhodnete, kam ji uložíte. Soubor zálohy není šifrovaný, uchovávejte ho proto soukromě.</p></li>
+      <li><h3>Zámek a smazání</h3><p>Aplikaci lze zamknout biometrií nebo kódem zařízení. Jedním krokem v Nastavení smažete celý deník z telefonu.</p></li>
+    </ul>
+    <p class="fine">Tento web nepoužívá analytiku ani cookies a písma načítá z vlastního serveru. Údaje z formuláře pro přístup k betě zpracovává služba Formspree a používáme je jen ke komunikaci o betě. NextBlade slouží k osobnímu vzdělávání a dokumentaci. Není zdravotnickým prostředkem, nenahrazuje oficiální logbook a nehodnotí chirurgickou způsobilost.</p>
+  </div>
+</section>
+
+<!-- CLINICS -->
+<section class="dark" id="kliniky" aria-labelledby="cl-title">
+  <div class="wrap clinic-grid">
+    <div class="reveal" style="display:grid;gap:24px;align-content:start">
+      <p class="label">Pro kliniky a nemocnice</p>
+      <h2 class="h2" id="cl-title">Profesní benefit, který lékaři skutečně používají.</h2>
+      <p class="lead">NextBlade může být součástí péče o profesní rozvoj vašich chirurgů, zejména těch na začátku kariéry. Data zůstávají každému lékaři.</p>
+      <ul class="audience">
+        <li>Chirurgická oddělení</li><li>Traumatologie</li><li>Chirurgické kliniky</li><li>Nemocnice a skupiny</li><li>Vzdělávací instituce</li>
+      </ul>
+      <div class="ctas" style="margin-top:8px"><a class="btn btn-primary" href="mailto:hello@nextblade.app?subject=NextBlade%20pro%20kliniky">Domluvit spolupráci<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+    <div class="reveal">
+      <ul class="promise">
+        <li><h3>Podpora profesního rozvoje</h3><p>Osobní reflexe a příprava jako přirozená součást práce.</p></li>
+        <li><h3>Mladí chirurgové</h3><p>Přehled o vlastní zaznamenané zkušenosti v průběhu vzdělávání.</p></li>
+        <li><h3>Kontinuita vzdělávání</h3><p>Zkušenost z jednoho výkonu se přenáší do přípravy na další.</p></li>
+        <li><h3>Moderní pracoviště</h3><p>Kvalitní nástroj jako součást atraktivity zaměstnavatele.</p></li>
+      </ul>
+      <p class="not-promise"><b>Co nenabízíme:</b> manažerský přehled, centrální přístup k osobním datům lékařů ani napojení na nemocniční systémy. Podmínky spolupráce řešíme individuálně.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ACCESS -->
+<section id="pristup" aria-labelledby="ac-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">Přístup</p>
+      <h2 class="h2" id="ac-title">Vyzkoušejte NextBlade v betě.</h2>
+      <p class="lead">Betu testuje malá skupina chirurgů. Je zdarma a vaše zpětná vazba přímo ovlivní, co postavíme dál.</p>
+    </div>
+    <div class="access-grid">
+      <div class="reveal">
+        <ul class="platforms">
+          <li><b>Android</b><span>Uzavřená beta. Stažení je chráněné heslem, které dostanou testeři.</span></li>
+          <li><b>iPhone</b><span>Zatím není k dispozici. Pokud o něj máte zájem, uveďte to ve formuláři.</span></li>
+          <li><b>Nový vzhled</b><span>Obrazovky na této stránce ukazují schválený návrh R+. Do bety přichází postupně.</span></li>
+        </ul>
+        <ol class="steps">
+          <li>Požádejte o přístup formulářem. Heslo ke stažení posíláme testerům e-mailem.</li>
+          <li>V telefonu s Androidem otevřete beta.nextblade.app a zadejte heslo.</li>
+          <li>Stáhněte a nainstalujte aplikaci. Android se může zeptat na povolení instalace z tohoto zdroje.</li>
+        </ol>
+        <p style="margin-top:28px"><a class="btn btn-ghost" href="https://beta.nextblade.app/">Mám heslo, stáhnout Android betu<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      </div>
+      <form class="form reveal" id="beta-form" novalidate>
         <h3>Požádat o přístup</h3>
         <p class="intro">Ozveme se vám e-mailem.</p>
         <div class="row-2">
@@ -222,86 +406,61 @@
         </div>
         <div class="row-2">
           <div class="field"><label for="f-spec">Obor</label>
-            <select id="f-spec" name="specialty" required aria-describedby="e-spec">
-              <option value="">Vyberte…</option>
-              <option>Všeobecná chirurgie</option><option>Traumatologie / ortopedie</option><option>Cévní chirurgie</option><option>Plastická chirurgie / chirurgie ruky</option><option>Urologie</option><option>Gynekologie</option><option>Jiný chirurgický obor</option>
+            <select id="f-spec" name="specialty" required aria-describedby="e-spec"><option value="">Vyberte…</option>
+            <option>Všeobecná chirurgie</option><option>Traumatologie / ortopedie</option><option>Cévní chirurgie</option><option>Plastická chirurgie / chirurgie ruky</option><option>Urologie</option><option>Gynekologie</option><option>Jiný chirurgický obor</option>
             </select><p class="err" id="e-spec"></p></div>
           <div class="field"><label for="f-stage">Fáze kariéry</label>
-            <select id="f-stage" name="career_stage" required aria-describedby="e-stage">
-              <option value="">Vyberte…</option>
-              <option>Student medicíny</option><option>Rezident / v přípravě</option><option>Fellow</option><option>Atestovaný lékař</option>
+            <select id="f-stage" name="career_stage" required aria-describedby="e-stage"><option value="">Vyberte…</option>
+            <option>Student medicíny</option><option>Rezident / v přípravě</option><option>Fellow</option><option>Atestovaný chirurg</option>
             </select><p class="err" id="e-stage"></p></div>
         </div>
         <div class="field"><label for="f-country">Země</label><input id="f-country" name="country" type="text" autocomplete="country-name" required maxlength="80" aria-describedby="e-country"><p class="err" id="e-country"></p></div>
         <div class="field"><label for="f-feedback">Telefon a poznámka <span class="opt">(nepovinné, např. Android nebo iPhone)</span></label><textarea id="f-feedback" name="feedback" maxlength="1000"></textarea></div>
-        <div class="hp" aria-hidden="true"><label for="f-company">Toto pole nevyplňujte</label><input id="f-company" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
-        <div class="field">
-          <label class="check"><input type="checkbox" id="f-consent" name="beta_contact" value="yes" required aria-describedby="e-consent"><span>Souhlasím, aby mě NextBlade na tyto údaje kontaktoval ohledně bety.</span></label>
-          <p class="err" id="e-consent"></p>
-        </div>
-        <label class="check"><input type="checkbox" name="marketing_consent" value="yes"><span>Nepovinné: posílejte mi občas novinky o produktu. Odhlásit se mohu kdykoli.</span></label>
-        <button class="btn btn-primary" type="submit" id="beta-submit">Požádat o pozvánku</button>
+        <div class="hp" aria-hidden="true"><label for="f-company">Toto pole nechte prázdné</label><input id="f-company" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+        <div class="field"><label class="check"><input type="checkbox" id="f-consent" name="beta_contact" value="yes" required aria-describedby="e-consent"><span>Souhlasím, aby mě NextBlade na těchto údajích kontaktoval ohledně bety.</span></label><p class="err" id="e-consent"></p></div>
+        <label class="check"><input type="checkbox" name="marketing_consent" value="yes"><span>Nepovinné: občas mi pošlete novinky o produktu. Odhlásit se mohu kdykoli.</span></label>
+        <button class="btn btn-primary" type="submit" id="beta-submit">Požádat o pozvánku<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
         <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
-        <p class="form-fine">Neuvádějte prosím žádné údaje o pacientech. Vaše údaje použijeme jen pro betu.</p>
+        <p class="form-fine">Nevyplňujte prosím žádné údaje o pacientech. Vaše údaje použijeme jen pro betu.</p>
       </form>
     </div>
-
-    <div class="priv-head" id="privacy">
-      <h3 class="subhead">Soukromí</h3>
-      <p class="lead">Aplikace je postavená kolem vašich vlastních záznamů, ne kolem pacientů.</p>
-    </div>
-    <div class="priv-grid">
-      <article class="priv">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
-        <h3>Data zůstávají v telefonu</h3><p>V aktuální betě se záznamy ukládají jen ve vašem telefonu. Aplikace nevyžaduje účet a NextBlade cloud zatím nepoužívá.</p>
-      </article>
-      <article class="priv">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>
-        <h3>Bez identifikace pacientů</h3><p>Deník nemá pole pro jména, rodná čísla ani čísla chorobopisů. Volné poznámky aplikace kontroluje a upozorní, pokud v nich něco takového vypadá.</p>
-      </article>
-      <article class="priv">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-        <h3>Zámek aplikace</h3><p>Aplikaci můžete zamykat biometrií nebo kódem zařízení, pokud je máte v telefonu nastavené.</p>
-      </article>
-      <article class="priv">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        <h3>Záloha a export pod vaší kontrolou</h3><p>Celý deník si vyexportujete do souboru a obnovíte, například na novém telefonu. Soubor zálohy není šifrovaný, uložte ho proto soukromě. Nic se nesdílí automaticky.</p>
-      </article>
-    </div>
-    <p class="priv-note">NextBlade slouží pouze k osobnímu vzdělávání a dokumentaci. Není zdravotnickým prostředkem ani systémem pro podporu klinického rozhodování, nenahrazuje oficiální logbook a neměří chirurgickou způsobilost. Automatická kontrola nemusí zachytit vše, proto nikdy nezadávejte údaje, podle kterých by šlo pacienta identifikovat.</p>
   </div>
 </section>
 
 <!-- FAQ -->
-<section class="faq" id="faq" aria-labelledby="faq-title" style="padding-top:0">
+<section class="faq" aria-labelledby="faq-title" style="padding-top:0">
   <div class="wrap">
-    <div class="head"><p class="eyebrow">Otázky</p><h2 class="h2" id="faq-title">Časté otázky</h2></div>
-    <details><summary>Na kterých telefonech NextBlade běží?</summary><p>Testovací verze je zatím jen pro Android. Verze pro iPhone testerům zatím k dispozici není.</p></details>
-    <details><summary>Potřebuji účet?</summary><p>Ne. V aktuální betě aplikace účet nevyžaduje a záznamy ukládá jen ve vašem telefonu. Pro přenos na jiný telefon slouží záloha do souboru.</p></details>
-    <details><summary>Nahrazuje oficiální logbook?</summary><p>Ne. NextBlade je osobní deník pro vaše vlastní vzdělávání a funguje vedle oficiálních logbooků.</p></details>
-    <details><summary>Je NextBlade zdravotnický prostředek?</summary><p>Ne. Nedává klinická doporučení a nehodnotí vaši kompetenci. Playbook obsahuje jen to, co si do něj sami napíšete.</p></details>
-    <details><summary>Které obory podporuje?</summary><p>Katalog výkonů zatím pokrývá hlavně všeobecnou chirurgii a traumatologii a ortopedii. Vlastní výkon si můžete přidat sami.</p></details>
+    <div class="sec-head"><p class="label">FAQ</p><h2 class="h2" id="faq-title">Časté otázky</h2></div>
+    <div class="faq-list">
+      <details><summary>Na kterých telefonech NextBlade funguje?</summary><p>Testovací verze je zatím jen pro Android. Verzi pro iPhone připravujeme.</p></details>
+      <details><summary>Potřebuji účet?</summary><p>Ne. Beta nepotřebuje účet a záznamy ukládá jen ve vašem telefonu. Pro přechod na jiný telefon použijte zálohu.</p></details>
+      <details><summary>Nahrazuje NextBlade oficiální logbook?</summary><p>Ne. NextBlade je osobní deník pro vaše vlastní vzdělávání a funguje vedle oficiálních logbooků.</p></details>
+      <details><summary>Je NextBlade zdravotnický prostředek?</summary><p>Ne. Nedává klinická doporučení a nehodnotí vaši způsobilost. Playbook obsahuje jen to, co do něj sami napíšete.</p></details>
+      <details><summary>Které obory podporuje?</summary><p>Katalog výkonů zatím pokrývá hlavně všeobecnou chirurgii a traumatologii s ortopedií. Vlastní výkony si můžete přidat.</p></details>
+      <details><summary>Kolik to stojí?</summary><p>Beta je zdarma. Ceny pro veřejnou verzi oznámíme později.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="dark final" aria-labelledby="fin-title">
+  <svg class="growth" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="g1" d="M0 196 C 420 190, 820 140, 1200 20"/><path class="g2" d="M0 200 C 480 198, 860 160, 1200 70"/></svg>
+  <div class="wrap">
+    <h2 id="fin-title">Every case,<br><em>a little better.</em></h2>
+    <p class="lead" style="margin-top:24px">Začněte zaznamenávat svou zkušenost ještě dnes.</p>
+    <div class="ctas"><a class="btn btn-primary" href="#pristup">Získat přístup k betě<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
 </section>
 </main>
 
-<footer class="site-footer on-dark">
+<footer class="site-footer">
   <div class="wrap">
     <div class="foot-grid">
-      <div>
-        <a href="#top" class="brand"><img src="../assets/icon.svg" alt="" width="34" height="34"><span>NextBlade</span></a>
-        <p class="tag">Každý výkon o kousek lépe.</p>
-      </div>
-      <div>
-        <h2 class="foot-h">Produkt</h2>
-        <ul><li><a href="#how">Jak to funguje</a></li><li><a href="#features">Funkce</a></li><li><a href="#beta">Android beta</a></li><li><a href="#faq">Otázky</a></li></ul>
-      </div>
-      <div>
-        <h2 class="foot-h">O nás</h2>
-        <ul><li><a href="#privacy">Soukromí</a></li><li><span>Podmínky (se spuštěním)</span></li><li><a href="../" hreflang="en" lang="en">English</a></li><li><a href="mailto:hello@nextblade.app">hello@nextblade.app</a></li></ul>
-      </div>
+      <div><a href="#top" class="brand"><img src="../assets/icon.svg" alt="" width="30" height="30">NextBlade</a><p>Every case, a little better.</p></div>
+      <div><h2 class="foot-h">Produkt</h2><ul><li><a href="#produkt">Jak funguje</a></li><li><a href="#playbook">Playbook</a></li><li><a href="#pokrok">Pokrok</a></li><li><a href="#pristup">Přístup k betě</a></li></ul></div>
+      <div><h2 class="foot-h">Společnost</h2><ul><li><a href="#kliniky">Pro kliniky</a></li><li><a href="#soukromi">Soukromí</a></li><li><a href="mailto:hello@nextblade.app">hello@nextblade.app</a></li><li><a href="../" hreflang="en" lang="en">English</a></li></ul></div>
     </div>
-    <div class="foot-bottom"><span>© 2026 NextBlade</span><span>Pouze pro osobní vzdělávání a dokumentaci. Ne pro rozhodování o péči o pacienty.</span></div>
+    <div class="foot-bottom"><span>© 2026 NextBlade</span><span>Pro osobní vzdělávání a dokumentaci. Neslouží k rozhodování o péči o pacienty.</span></div>
   </div>
 </footer>
 <script src="../assets/main.js" defer></script>

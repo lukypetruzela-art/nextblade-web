@@ -1,16 +1,14 @@
-/* NextBlade website behaviour */
+/* NextBlade website behaviour: navigation, reveal, Momentum and Journey entrances, beta form.
+   No dependencies. Everything works without JavaScript; JS only adds motion and the form submit. */
 (function () {
   'use strict';
 
-  // ---- Configuration -------------------------------------------------------
-  // Paste your form endpoint here (e.g. https://formspree.io/f/abcd1234).
-  // While it is empty, the form does NOT pretend to register anyone: it opens
-  // the visitor's email app with the details pre-filled instead.
   var FORM_ENDPOINT = 'https://formspree.io/f/mppdoaaq';
   var CONTACT_EMAIL = 'hello@nextblade.app';
 
   var CS = (document.documentElement.lang || 'en').indexOf('cs') === 0;
   var T = function (en, cs) { return CS ? cs : en; };
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ---- Header + mobile navigation -----------------------------------------
   var header = document.getElementById('header');
@@ -18,56 +16,58 @@
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
   var menuBtn = document.querySelector('.menu-btn');
-  var links = document.getElementById('nav-links');
+  var nav = document.getElementById('site-nav');
+  var mq = window.matchMedia('(max-width: 899px)');
   function setMenu(open) {
-    links.classList.toggle('open', open);
+    nav.classList.toggle('open', open);
+    document.body.classList.toggle('menu-open', open);
     menuBtn.setAttribute('aria-expanded', String(open));
     menuBtn.setAttribute('aria-label', open ? T('Close menu', 'Zavřít menu') : T('Open menu', 'Otevřít menu'));
+    if (mq.matches) { if (open) nav.removeAttribute('inert'); else nav.setAttribute('inert', ''); }
   }
-  menuBtn.addEventListener('click', function () { setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'); });
-  links.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && links.classList.contains('open')) { setMenu(false); menuBtn.focus(); } });
+  function syncInert() { if (mq.matches && !nav.classList.contains('open')) nav.setAttribute('inert', ''); else nav.removeAttribute('inert'); }
+  syncInert(); (mq.addEventListener ? mq.addEventListener('change', syncInert) : mq.addListener(syncInert));
+  menuBtn.addEventListener('click', function () {
+    var open = menuBtn.getAttribute('aria-expanded') !== 'true';
+    setMenu(open);
+    if (open) { var first = nav.querySelector('a'); if (first) first.focus(); }
+  });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+  });
 
-  // ---- Scroll reveal --------------------------------------------------------
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var revealEls = document.querySelectorAll('.reveal');
+  // ---- Entrances (reveal, Momentum grid, Journey map) -----------------------
+  var targets = document.querySelectorAll('.reveal, .mgrid, .jmap');
   if (!reduce && 'IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    revealEls.forEach(function (el) { io.observe(el); });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
+    targets.forEach(function (el) { io.observe(el); });
   } else {
-    revealEls.forEach(function (el) { el.classList.add('in'); });
+    targets.forEach(function (el) { el.classList.add('in'); });
   }
 
-  // ---- Feature tabs (WAI-ARIA tabs pattern) --------------------------------
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
-  function selectTab(tab, focus) {
-    tabs.forEach(function (t) {
-      var on = t === tab;
-      t.setAttribute('aria-selected', String(on));
-      t.tabIndex = on ? 0 : -1;
-      var panel = document.getElementById(t.getAttribute('aria-controls'));
-      panel.hidden = !on;
-      panel.classList.toggle('active', on);
-    });
-    if (focus) tab.focus();
+  // ---- Day-cycle index: highlight the stage in view ------------------------
+  var stages = Array.prototype.slice.call(document.querySelectorAll('.stage'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.cycle-index a'));
+  var bar = document.querySelector('.cycle-index .progress');
+  if (stages.length && 'IntersectionObserver' in window) {
+    var so = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var i = stages.indexOf(en.target);
+        links.forEach(function (a, j) { if (j === i) a.setAttribute('aria-current', 'step'); else a.removeAttribute('aria-current'); });
+        if (bar) bar.style.width = ((i + 1) / stages.length * 100) + '%';
+      });
+    }, { rootMargin: '-45% 0px -45% 0px' });
+    stages.forEach(function (s) { so.observe(s); });
   }
-  tabs.forEach(function (t, i) {
-    t.addEventListener('click', function () { selectTab(t, false); });
-    t.addEventListener('keydown', function (e) {
-      var next = null;
-      if (e.key === 'ArrowDown' || e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
-      if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
-      if (e.key === 'Home') next = tabs[0];
-      if (e.key === 'End') next = tabs[tabs.length - 1];
-      if (next) { e.preventDefault(); selectTab(next, true); }
-    });
-  });
 
   // ---- Beta form -----------------------------------------------------------
   var form = document.getElementById('beta-form');
   if (!form) return;
+  var ICON = form.querySelector('#beta-submit svg');
   var submitBtn = document.getElementById('beta-submit');
   var statusEl = document.getElementById('form-status');
   var MSG = CS ? {
@@ -161,6 +161,6 @@
         remember(email); form.reset(); showStatus('ok', MSG.ok);
       })
       .catch(function () { showStatus('error', MSG.fail); })
-      .then(function () { busy = false; submitBtn.disabled = false; submitBtn.textContent = MSG.submit; });
+      .then(function () { busy = false; submitBtn.disabled = false; submitBtn.textContent = MSG.submit; if (ICON) submitBtn.appendChild(ICON); });
   });
 })();

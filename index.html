@@ -2,66 +2,55 @@
 <html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NextBlade – the operative logbook for surgeons</title>
-<meta name="description" content="Log a case and your role in seconds, follow your own experience over time and prepare for the next operation with your personal Playbook. Android beta, data stays on your phone.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NextBlade · surgical logbook and personal playbook for surgeons</title>
+<meta name="description" content="A personal workspace for surgeons: log your cases and role, prepare with your own Playbook and follow your recorded experience over time. Your data stays on your phone.">
 <link rel="canonical" href="https://nextblade.app/">
 <link rel="alternate" hreflang="en" href="https://nextblade.app/">
 <link rel="alternate" hreflang="cs" href="https://nextblade.app/cs/">
 <link rel="alternate" hreflang="x-default" href="https://nextblade.app/">
 <meta name="theme-color" content="#0C3B35">
-
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NextBlade">
+<meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://nextblade.app/">
-<meta property="og:title" content="NextBlade – the operative logbook for surgeons">
-<meta property="og:description" content="Log a case, follow your own experience and prepare for the next operation with your personal Playbook. Every case, a little better.">
+<meta property="og:title" content="NextBlade · surgical logbook and personal playbook for surgeons">
+<meta property="og:description" content="Every case, a little better. A personal surgical logbook, Playbook and overview of your recorded experience.">
 <meta property="og:image" content="https://nextblade.app/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="NextBlade logo, the headline The operative logbook for surgeons and the app's Home screen with sample data">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="NextBlade – the operative logbook for surgeons">
-<meta name="twitter:description" content="Log a case, follow your own experience and prepare for the next operation with your personal Playbook.">
-<meta name="twitter:image" content="https://nextblade.app/assets/og-image.png">
-
 <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/space-grotesk-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/styles.css">
-<link rel="preload" as="image" href="assets/app/home-en.webp" type="image/webp">
-
+<script>document.documentElement.className='js'</script>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    { "@type": "Organization", "name": "NextBlade", "url": "https://nextblade.app/", "logo": "https://nextblade.app/assets/icon.png", "slogan": "Every case, a little better." },
-    { "@type": "WebSite", "name": "NextBlade", "url": "https://nextblade.app/", "inLanguage": "en" },
-    { "@type": "SoftwareApplication", "name": "NextBlade", "operatingSystem": "Android", "applicationCategory": "BusinessApplication", "description": "A personal operative logbook for surgeons: log cases and your role, follow your experience over time and keep your own Playbook.", "inLanguage": "en" }
-  ]
-}
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","name":"NextBlade","url":"https://nextblade.app/","logo":"https://nextblade.app/assets/icon.png","slogan":"Every case, a little better.","email":"hello@nextblade.app"},
+ {"@type":"WebSite","name":"NextBlade","url":"https://nextblade.app/","inLanguage":"en"},
+ {"@type":"SoftwareApplication","name":"NextBlade","operatingSystem":"Android","applicationCategory":"BusinessApplication","description":"A personal surgical logbook and Playbook for surgeons. Closed Android beta.","inLanguage":"en"}
+]}
 </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site-header on-dark" id="header">
+<header class="site-header dark" id="header">
   <div class="wrap nav">
-    <a href="#top" class="brand" aria-label="NextBlade, back to top"><img src="assets/icon.svg" alt="" width="34" height="34"><span>NextBlade</span></a>
-    <a class="btn btn-mint mobile-cta" href="#beta">Android beta</a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span></button>
-    <nav aria-label="Main">
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#how">How it works</a></li>
-        <li><a href="#features">Features</a></li>
-        <li><a href="#privacy">Privacy</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a class="lang" href="cs/" hreflang="cs" lang="cs" aria-label="Česky">CS</a></li>
-        <li><a class="btn btn-mint" href="#beta">Android beta</a></li>
+    <a href="#top" class="brand" aria-label="NextBlade, back to top"><img src="assets/icon.svg" alt="" width="30" height="30">NextBlade</a>
+    <a class="btn btn-mint mobile-cta" href="#pristup">Get access</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#produkt">Product</a></li>
+        <li><a href="#pokrok">Progress</a></li>
+        <li><a href="#kliniky">For clinics</a></li>
+        <li><a href="#soukromi">Privacy</a></li>
+        <li><a class="lang" href="cs/" hreflang="cs" lang="cs"><span aria-hidden="true">CZ</span><span class="sr">Česky</span></a></li>
+        <li><a class="btn btn-mint" href="#pristup">Get access<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
       </ul>
     </nav>
   </div>
@@ -70,235 +59,408 @@
 <main id="main">
 <div id="top"></div>
 
-<!-- 1 HERO -->
-<section class="hero on-dark" aria-labelledby="hero-title">
-  <svg class="hero-line" viewBox="0 0 210 110" aria-hidden="true" focusable="false">
-    <defs><linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8EF2CC" stop-opacity="0"/><stop offset=".55" stop-color="#8EF2CC" stop-opacity=".3"/><stop offset="1" stop-color="#8EF2CC" stop-opacity=".85"/></linearGradient></defs>
-    <path d="M0 100 C 72 92, 136 58, 216 8" stroke="url(#glow)" stroke-width="10" opacity=".12" fill="none" stroke-linecap="round"/>
-    <path d="M0 100 C 72 92, 136 58, 216 8" stroke="url(#glow)" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-    <path d="M16 108 C 88 104, 152 76, 216 30" stroke="url(#glow)" stroke-width=".9" opacity=".45" fill="none" stroke-linecap="round"/>
+<!-- HERO -->
+<section class="hero dark" aria-labelledby="hero-title">
+  <svg class="growth" viewBox="0 0 1100 520" aria-hidden="true" focusable="false">
+    <path class="g1 draw" style="--len:1300" d="M0 500 C 380 470, 700 330, 1120 20"/>
+    <path class="g2 draw" style="--len:1300" d="M120 520 C 480 500, 780 380, 1120 110"/>
   </svg>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">NextBlade · Android beta</p>
-      <p class="hero-tagline">Every case, a little better.</p>
-      <h1 id="hero-title">The operative logbook for surgeons</h1>
-      <p class="lead">Log a case, follow your own experience and prepare for the next operation with your personal Playbook.</p>
-      <div class="hero-ctas">
-        <a class="btn btn-mint" href="https://beta.nextblade.app/">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
-          Download the Android beta
-        </a>
-        <a class="btn btn-outline-light" href="#how">See the app</a>
+      <p class="label" style="color:var(--teal-on-dark)">A personal workspace for surgeons</p>
+      <h1 id="hero-title">Every case,<br><em>a little better.</em></h1>
+      <p class="lead"><strong>Your cases. Your experience. Your growth.</strong> Log each case and your role, prepare with your own Playbook and watch your recorded experience build up over time.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#pristup">Get beta access<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#produkt">See how it works</a>
       </div>
-      <p class="hero-note">For surgeons in training and consultants. The download is password protected; testers receive the password. <a href="#beta">How to get access</a></p>
+      <p class="hero-meta"><span>Closed Android beta</span><span>iPhone in preparation</span><span>Data stays on your phone</span></p>
     </div>
     <figure class="hero-shot">
-      <figcaption>Real app screen · sample data</figcaption>
-      <div class="phone"><img src="assets/app/home-en.webp" width="720" height="1516" fetchpriority="high" alt="NextBlade Home screen: Log case button, Paste transcript, Playbook and a list of recent procedures with sample data"></div>
+      <div class="phone" role="img" aria-label="Today screen: personal header, quick log of favourite procedures, today's entries and the Log case button. R+ design proposal, sample data."><div class="scr"><div class="app" aria-hidden="true"><div class="h1"><svg class="gl" viewBox="0 0 280 120" aria-hidden="true"><path d="M0 112 C 90 104, 170 70, 290 6" stroke-width="1.4" opacity=".55"/><path d="M30 120 C 120 116, 200 86, 290 34" stroke-width="1" opacity=".22"/></svg><div class="sb"><span>9:41</span><i></i></div><div class="br"><img src="assets/icon.svg" alt="">NextBlade<span class="gear"></span></div><div class="dt">Thursday, 3 December</div><div class="gr">Good evening, <em>Tom</em></div></div><div class="bd"><div class="ctx">19 outcome checks waiting<span class="ch"></span></div><div class="sl">Quick log<em>Paste transcript</em></div><div class="row"><span class="nd"></span><div><b>Cholecystectomy</b><small>Laparoscopic</small></div><span class="al">LCHE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Appendectomy</b><small>Laparoscopic</small></div><span class="al">LAPE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Inguinal hernia</b><small>Lichtenstein</small></div><span class="al">IHR</span><span class="ch"></span></div><div class="sl">Today · 2<em>Close the day</em></div><div class="row"><span class="dot"></span><div><b>Cholecystectomy</b><small>Primary surgeon · 62 min</small></div><span></span><span class="ch"></span></div><div class="row"><span class="dot"></span><div><b>Inguinal hernia</b><small>Primary surgeon · 48 min</small></div><span></span><span class="ch"></span></div><div class="cta">Log case<span class="plus"></span></div></div><div class="tabs"><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Today</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Logbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Progress</span></div></div></div></div>
+      <figcaption class="proto">Today · R+ proposal · sample data</figcaption>
     </figure>
   </div>
 </section>
 
-<!-- 2 HOW -->
-<section id="how" aria-labelledby="how-title">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">How NextBlade is used</p>
-      <h2 class="h2" id="how-title">Three moments from everyday practice.</h2>
+<!-- POSITIONING -->
+<section aria-labelledby="pos-title">
+  <div class="wrap position-grid">
+    <div class="reveal">
+      <p class="label" style="margin-bottom:20px">What NextBlade is</p>
+      <h2 class="h2" id="pos-title">Your personal logbook. Not a hospital system.</h2>
     </div>
-    <div class="uses">
-      <article class="use">
-        <div class="use-copy">
-          <p class="step">After the operation</p>
-          <h3>Log a case in seconds</h3>
-          <p>Pick the procedure, confirm the date and your role, and save. Details from your last case of the same procedure are pre-filled.</p>
-          <ul>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Role, approach, operative time and difficulty</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>No fields for patient names or ID numbers</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Optional short reflection: what to do differently next time</li>
-          </ul>
-        </div>
-        <figure class="use-shot">
-          <div class="phone"><img src="assets/app/log-en.webp" width="720" height="1516" loading="lazy" decoding="async" alt="Log case screen: lap chole pre-filled from the last case, date, role surgeon, laparoscopic approach and operative time"></div>
-          <figcaption>Log case · sample data</figcaption>
-        </figure>
-      </article>
+    <ul class="is-not reveal">
+      <li class="yes"><span>It is</span><span>A private space where a surgeon records cases, prepares and reflects on their own work.</span></li>
+      <li><span>It is not</span><span>A hospital information system or medical record. It has no fields that identify patients.</span></li>
+      <li><span>It is not</span><span>A competence assessment. Case counts describe what you recorded, not the quality of your work.</span></li>
+      <li><span>It is not</span><span>Clinical decision support. It gives no patient-care advice and does not replace professional guidelines.</span></li>
+    </ul>
+  </div>
+</section>
 
-      <article class="use">
-        <div class="use-copy">
-          <p class="step">When you review your practice</p>
-          <h3>Your cases by period, role and area</h3>
-          <p>How many cases you did this month or this year, in which role and in which area. Next to that, your own targets, streaks and milestones.</p>
-          <ul>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Cases over 12 weeks or 12 months</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Personal targets, for example from your training plan</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Only your own records; it does not rate your skills</li>
-          </ul>
-        </div>
-        <figure class="use-shot">
-          <div class="phone"><img src="assets/app/progress-en.webp" width="720" height="1516" loading="lazy" decoding="async" alt="Progress screen: 78 cases this year, 67 as surgeon and 11 as assistant, and a bar chart of cases over 12 months"></div>
-          <figcaption>Progress · sample data</figcaption>
-        </figure>
-      </article>
+<!-- DAY CYCLE -->
+<section id="produkt" aria-labelledby="cycle-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">Product</p>
+      <h2 class="h2" id="cycle-title">One day in theatre. A whole career in context.</h2>
+      <p class="lead">NextBlade is more than a list of cases. It is there before the operation, right after it, at the end of the day and over the years.</p>
+    </div>
+    <nav class="cycle-index" aria-label="Four moments">
+      <span class="progress" aria-hidden="true"></span>
+      <a href="#pred"><span>01</span><strong>Before the case</strong></a>
+      <a href="#po"><span>02</span><strong>After the case</strong></a>
+      <a href="#vecer"><span>03</span><strong>End of the day</strong></a>
+      <a href="#kariera"><span>04</span><strong>Across your career</strong></a>
+    </nav>
 
-      <article class="use">
-        <div class="use-copy">
-          <p class="step">Before the next case</p>
-          <h3>Your Playbook and latest reflections</h3>
-          <p>Before you scrub in, open your own approach: key steps, pitfalls and the one thing you want to focus on. Below it are your latest reflections on this procedure.</p>
-          <ul>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>You write it yourself; the app adds no clinical content</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>A shortcut to preparation right on the Home screen</li>
-          </ul>
+    <article class="stage" id="pred" aria-labelledby="st1">
+      <div class="stage-copy reveal">
+        <p class="k">01</p>
+        <h3 id="st1">Before the case: your own preparation</h3>
+        <p class="body">Open your Playbook for the procedure and go through your personal checklist, today's goal and your latest reflection. You wrote all of it; NextBlade adds nothing of its own.</p>
+        <ul class="facts">
+          <li>Your own preparation steps and checklist</li>
+          <li>A personal goal for the next case</li>
+          <li>Earlier reflections on the same procedure</li>
+        </ul>
+        <p class="avail">Playbook is in the beta · Prepare with checklist in preparation</p>
+      </div>
+      <figure class="stage-shot"><div class="phone" role="img" aria-label="Prepare screen: personal checklist, my goal and latest reflection for laparoscopic cholecystectomy. R+ design proposal, sample data."><div class="scr"><div class="app" aria-hidden="true"><div class="sb"><span>9:41</span><i></i></div><div class="bd"><div class="crumb" style="text-align:center">Prepare · optional</div><div class="pt" style="margin-top:calc(10 * var(--u))">Laparoscopic cholecystectomy</div><div class="note">Your personal notes. Not clinical guidance.</div><div class="sl">My checklist<em style="color:#5C6B67">2 of 4</em></div><div class="cb"><i class="on"></i>Instruments and camera ready</div><div class="cb"><i class="on"></i>Patient and table position</div><div class="cb"><i class=""></i>Check the trocar set</div><div class="cb"><i class=""></i>Agree on assistance</div><div class="sl" style="border:0;padding-top:calc(18 * var(--u))">My goal<span></span></div><div class="goal">Set up trocars faster; take time with the table position.</div><div class="sl" style="border:0;padding-top:calc(16 * var(--u))">Latest reflection · today<span></span></div><div class="quote">“Next time adjust the table earlier and check the camera before the incision.”</div><div class="cta out">Done</div></div></div></div></div><figcaption class="proto">Prepare · R+ proposal · sample data</figcaption></figure>
+    </article>
+
+    <article class="stage" id="po" aria-labelledby="st2">
+      <div class="stage-copy reveal">
+        <p class="k">02</p>
+        <h3 id="st2">After the case: a quick log</h3>
+        <p class="body">For a favourite procedure, tap its row and confirm. Your role and approach are pre-filled from your last case of the same procedure and the date is today. Add the duration or a reflection only if you want to.</p>
+        <ul class="facts">
+          <li>Primary surgeon or Assistant</li>
+          <li>Date: today, yesterday or another day</li>
+          <li>Duration is optional</li>
+          <li>Detailed entry and optional reflection</li>
+        </ul>
+        <p class="avail">Quick log is in the Android beta</p>
+      </div>
+      <figure class="stage-shot"><div class="phone" role="img" aria-label="Quick log: the Review and save sheet with role Primary surgeon, date Today, optional duration and the Save case button. R+ design proposal, sample data."><div class="scr"><div class="app" aria-hidden="true"><div class="h1"><svg class="gl" viewBox="0 0 280 120" aria-hidden="true"><path d="M0 112 C 90 104, 170 70, 290 6" stroke-width="1.4" opacity=".55"/><path d="M30 120 C 120 116, 200 86, 290 34" stroke-width="1" opacity=".22"/></svg><div class="sb"><span>9:41</span><i></i></div><div class="br"><img src="assets/icon.svg" alt="">NextBlade<span class="gear"></span></div><div class="dt">Thursday, 3 December</div><div class="gr">Good evening, <em>Tom</em></div></div><div class="bd"><div class="ctx">19 outcome checks waiting<span class="ch"></span></div><div class="sl">Quick log<em>Paste transcript</em></div><div class="row"><span class="nd"></span><div><b>Cholecystectomy</b><small>Laparoscopic</small></div><span class="al">LCHE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Appendectomy</b><small>Laparoscopic</small></div><span class="al">LAPE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Inguinal hernia</b><small>Lichtenstein</small></div><span class="al">IHR</span><span class="ch"></span></div><div class="sl">Today · 2<em>Close the day</em></div><div class="row"><span class="dot"></span><div><b>Cholecystectomy</b><small>Primary surgeon · 62 min</small></div><span></span><span class="ch"></span></div><div class="row"><span class="dot"></span><div><b>Inguinal hernia</b><small>Primary surgeon · 48 min</small></div><span></span><span class="ch"></span></div><div class="cta">Log case<span class="plus"></span></div></div><div class="tabs"><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Today</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Logbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Progress</span></div><div class="dim"></div><div class="sheet"><div class="grab"></div><div class="per">Review and save</div><div class="pt" style="margin-top:calc(6 * var(--u))">Cholecystectomy</div><div class="note" style="margin:calc(2 * var(--u)) 0 calc(8 * var(--u))">Laparoscopic</div><div class="per">Your role</div><div class="seg"><span class="on">Primary surgeon</span><span>Assistant</span></div><div class="note" style="margin:0">Pre-filled from your last case.</div><div class="kv"><span class="per">Date</span><b>3 Dec 2026</b></div><div class="pills" style="margin-top:calc(8 * var(--u))"><span class="on">Today</span><span>Yesterday</span><span>Other</span></div><div class="kv"><span class="per">Duration (optional)</span><b>— min</b></div><div class="cta">Save case</div><div class="link">Detailed entry</div></div></div></div></div><figcaption class="proto">Quick log · R+ proposal · sample data</figcaption></figure>
+    </article>
+
+    <article class="stage" id="vecer" aria-labelledby="st3">
+      <div class="stage-copy reveal">
+        <p class="k">03</p>
+        <h3 id="st3">End of the day: a calm close</h3>
+        <p class="body">In the evening you see what you recorded today and can close the day if you wish. No guilt reminders, no red days.</p>
+        <ul class="facts">
+          <li>Today's entries in one place</li>
+          <li>Optional Close the day</li>
+          <li>Light and dark appearance</li>
+        </ul>
+        <p class="avail">Close the day is in the beta · the new Today screen is in preparation</p>
+      </div>
+      <figure class="stage-shot"><div class="phone" role="img" aria-label="Today screen in dark appearance with two cases today and the Close the day link. R+ design proposal, sample data."><div class="scr"><div class="app dk" aria-hidden="true"><div class="h1"><svg class="gl" viewBox="0 0 280 120" aria-hidden="true"><path d="M0 112 C 90 104, 170 70, 290 6" stroke-width="1.4" opacity=".55"/><path d="M30 120 C 120 116, 200 86, 290 34" stroke-width="1" opacity=".22"/></svg><div class="sb"><span>9:41</span><i></i></div><div class="br"><img src="assets/icon.svg" alt="">NextBlade<span class="gear"></span></div><div class="dt">Thursday, 3 December</div><div class="gr">Good evening, <em>Tom</em></div></div><div class="bd"><div class="ctx">19 outcome checks waiting<span class="ch"></span></div><div class="sl">Quick log<em>Paste transcript</em></div><div class="row"><span class="nd"></span><div><b>Cholecystectomy</b><small>Laparoscopic</small></div><span class="al">LCHE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Appendectomy</b><small>Laparoscopic</small></div><span class="al">LAPE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Inguinal hernia</b><small>Lichtenstein</small></div><span class="al">IHR</span><span class="ch"></span></div><div class="sl">Today · 2<em>Close the day</em></div><div class="row"><span class="dot"></span><div><b>Cholecystectomy</b><small>Primary surgeon · 62 min</small></div><span></span><span class="ch"></span></div><div class="row"><span class="dot"></span><div><b>Inguinal hernia</b><small>Primary surgeon · 48 min</small></div><span></span><span class="ch"></span></div><div class="cta">Log case<span class="plus"></span></div></div><div class="tabs"><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Today</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Logbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Progress</span></div></div></div></div><figcaption class="proto">Today, dark · R+ proposal · sample data</figcaption></figure>
+    </article>
+
+    <article class="stage" id="kariera" aria-labelledby="st4">
+      <div class="stage-copy reveal">
+        <p class="k">04</p>
+        <h3 id="st4">Across your career: an overview that makes sense</h3>
+        <p class="body">Progress shows a clearly labelled period, how many cases you recorded, how many as primary surgeon and the rhythm of your work in Momentum. From there you reach weekly and monthly reviews, milestones and your Surgical Journey.</p>
+        <ul class="facts">
+          <li>The period is always stated</li>
+          <li>Missing durations stay visible</li>
+          <li>No scores, streaks or comparisons</li>
+        </ul>
+        <p class="avail">Progress and Momentum are in the beta · new design in preparation</p>
+      </div>
+      <figure class="stage-shot"><div class="phone" role="img" aria-label="Progress screen: 23 cases recorded since 14 September 2026, 18 as primary surgeon, 12 weeks of Momentum and links to reviews, milestones, Surgical Journey and personal goals. R+ design proposal, sample data."><div class="scr"><div class="app" aria-hidden="true"><div class="sb"><span>9:41</span><i></i></div><div class="bd"><div class="ttl">Progress</div><div class="per">14 Sep 2026 to today</div><div class="bign"><strong class="num">23</strong><span>cases recorded</span></div><div class="prim"><b>18</b> as primary surgeon</div><div class="trip"><div><strong class="num">16</strong>days with cases</div><div><strong class="num">11</strong>weeks with cases</div><div><strong class="num">16 h 41</strong>known duration, 21 of 23 cases</div></div><div class="sl" style="border:0">Momentum · 12 weeks<em>Open</em></div><div class="mini"><div class="wk"><i></i><i class="a"></i><i></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i class="b"></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i></i><i class="a"></i><i></i><i class="a"></i><i></i></div><div class="wk"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i class="b"></i><i></i><i></i><i class="a"></i><i></i><i></i></div><div class="wk"><i class="a"></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i class="b"></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i></i><i class="a"></i><i></i><i></i><i class="b"></i></div><div class="wk"><i></i><i class="a"></i><i></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i class="b"></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i></i><i></i><i class="b"></i><i class="a"></i><i></i></div><div class="wk"><i class="b"></i><i class="a"></i><i></i><i class="t"></i><i class="f"></i><i class="f"></i><i class="f"></i></div></div><div style="border-top:1px solid #D9DFDC"></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg><div><b>Weekly and monthly review</b></div><span class="al" style="font-family:var(--font-body);letter-spacing:0;font-size:calc(12 * var(--u))">23–29 Nov</span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M6 21V4"/><path d="M6 4h11l-2 4 2 4H6"/></svg><div><b>Milestones</b></div><span class="al" style="font-family:var(--font-body);letter-spacing:0;font-size:calc(12 * var(--u))">100 cases</span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><div><b>Surgical Journey</b></div><span class="al" style="font-family:var(--font-body);letter-spacing:0;font-size:calc(12 * var(--u))"></span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><div><b>Personal goals</b></div><span class="al" style="font-family:var(--font-body);letter-spacing:0;font-size:calc(12 * var(--u))">1 active</span><span class="ch"></span></div></div><div class="tabs"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Today</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Logbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Progress</span></div></div></div></div><figcaption class="proto">Progress · R+ proposal · sample data</figcaption></figure>
+    </article>
+  </div>
+</section>
+
+<!-- LOGBOOK -->
+<section aria-labelledby="log-title" style="background:#EDF1EE">
+  <div class="wrap split rev">
+    <div class="split-copy reveal">
+      <p class="label">Logbook</p>
+      <h2 class="h2" id="log-title">Your professional history, at a glance.</h2>
+      <p class="lead">Every entry holds the procedure, your exact role, the date and the duration. Find it by search or filter and return to the reflection you wrote.</p>
+      <ul class="facts">
+        <li>Precise roles, such as Primary surgeon, supervised</li>
+        <li>Search and filters by role and reflection</li>
+        <li>Outcome checks after 14 and 30 days</li>
+        <li>Portfolio export to PDF and CSV</li>
+      </ul>
+      <p class="avail">The Logbook is in the Android beta</p>
+    </div>
+    <figure class="split-shot"><div class="phone" role="img" aria-label="Logbook screen: search, filters All, Primary surgeon, Assistant and Reflection, outcome checks and cases grouped by day. R+ design proposal, sample data."><div class="scr"><div class="app" aria-hidden="true"><div class="sb"><span>9:41</span><i></i></div><div class="bd"><div class="ttl">Logbook</div><div class="search">Search cases</div><div class="chips"><span class="on">All</span><span>Primary surgeon</span><span>Assistant</span><span>Reflection</span></div><div class="row"><span class="dot"></span><div><b>Outcome checks</b></div><span class="al">19</span><span class="ch"></span></div><div class="sl">Today<em style="color:#5C6B67">Thu 3 Dec</em></div><div class="row"><span class="dot"></span><div><b>Laparoscopic cholecystectomy</b><small>Primary surgeon · 62 min · Reflection</small></div><span></span><span class="ch"></span></div><div class="row"><span class="dot"></span><div><b>Inguinal hernia – Lichtenstein</b><small>Primary surgeon · 48 min</small></div><span></span><span class="ch"></span></div><div class="sl">Yesterday<em style="color:#5C6B67">Wed 2 Dec</em></div><div class="row"><span class="dot"></span><div><b>Ankle fracture ORIF</b><small>Primary surgeon · 95 min · Reflection</small></div><span></span><span class="ch"></span></div><div class="row"><span class="dot o"></span><div><b>Laparoscopic appendectomy</b><small>Assistant · 35 min</small></div><span></span><span class="ch"></span></div><div class="sl">Mon<em style="color:#5C6B67">30. 11.</em></div><div class="row"><span class="dot o"></span><div><b>Wound revision</b><small>Assistant · duration not recorded</small></div><span></span><span class="ch"></span></div></div><div class="tabs"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Today</span><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Logbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Progress</span></div></div></div></div><figcaption class="proto">Logbook · R+ proposal · sample data</figcaption></figure>
+  </div>
+</section>
+
+<!-- PLAYBOOK -->
+<section class="playbook" id="playbook" aria-labelledby="pb-title">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-copy reveal">
+        <p class="label">Playbook</p>
+        <h2 class="h2" id="pb-title">Your experience, ready for the next case.</h2>
+        <p class="pb-quote">Not a database of procedures. <span>Your personal workspace</span> for each one.</p>
+        <p class="note-line">Your Playbook holds only what you write in it. NextBlade does not generate operative instructions or clinical guidance.</p>
+      </div>
+      <div class="shots-col">
+        <div class="two-phones">
+          <div class="phone" role="img" aria-label="Procedure hub for laparoscopic cholecystectomy: 45 recorded, 38 as primary surgeon, a Prepare button, My Playbook, Reflections, Sources and Logbook history. R+ design proposal, sample data."><div class="scr"><div class="app" aria-hidden="true"><div class="sb"><span>9:41</span><i></i></div><div class="bd"><div class="crumb">General surgery · Lap chole</div><div class="pt">Laparoscopic cholecystectomy</div><div class="trip" style="margin-top:calc(14 * var(--u))"><div><strong class="num">45</strong>recorded</div><div><strong class="num">38</strong>as primary surgeon</div><div><strong>today</strong>last case</div></div><div class="primary">Prepare<span>&rarr;</span></div><div class="note" style="margin-top:0">Focused mode: your checklist, goal and latest reflection. Optional.</div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg><div><b>My Playbook</b><small>4 checklist items</small></div><span></span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg><div><b>Reflections</b><small>3 · latest today</small></div><span></span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1"/><path d="M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg><div><b>Sources</b><small>2 personal links</small></div><span></span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M8 7h12M8 12h12M8 17h12M4 7h.01M4 12h.01M4 17h.01"/></svg><div><b>History in your Logbook</b><small>45 entries</small></div><span></span><span class="ch"></span></div></div><div class="tabs"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Today</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Logbook</span><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Progress</span></div></div></div></div>
+          <div class="phone" role="img" aria-label="Prepare: checklist, goal and latest reflection. R+ design proposal, sample data."><div class="scr"><div class="app" aria-hidden="true"><div class="sb"><span>9:41</span><i></i></div><div class="bd"><div class="crumb" style="text-align:center">Prepare · optional</div><div class="pt" style="margin-top:calc(10 * var(--u))">Laparoscopic cholecystectomy</div><div class="note">Your personal notes. Not clinical guidance.</div><div class="sl">My checklist<em style="color:#5C6B67">2 of 4</em></div><div class="cb"><i class="on"></i>Instruments and camera ready</div><div class="cb"><i class="on"></i>Patient and table position</div><div class="cb"><i class=""></i>Check the trocar set</div><div class="cb"><i class=""></i>Agree on assistance</div><div class="sl" style="border:0;padding-top:calc(18 * var(--u))">My goal<span></span></div><div class="goal">Set up trocars faster; take time with the table position.</div><div class="sl" style="border:0;padding-top:calc(16 * var(--u))">Latest reflection · today<span></span></div><div class="quote">“Next time adjust the table earlier and check the camera before the incision.”</div><div class="cta out">Done</div></div></div></div></div>
         </div>
-        <figure class="use-shot">
-          <div class="phone"><img src="assets/app/playbook-en.webp" width="720" height="1516" loading="lazy" decoding="async" alt="Prepare screen for laparoscopic cholecystectomy: five personal key steps, pitfalls, my focus and the three latest reflections"></div>
-          <figcaption>Playbook · sample data</figcaption>
-        </figure>
-      </article>
+        <p class="proto">Procedure hub and Prepare · R+ proposal · sample data</p>
+      </div>
+    </div>
+    <div class="pb-cols reveal">
+      <div><h3>Notes and steps</h3><p>Your own approach, pitfalls and preparation checklist, the way you work.</p></div>
+      <div><h3>Goals and reflections</h3><p>A personal goal for next time and your earlier reflections on the same procedure.</p></div>
+      <div><h3>Personal sources</h3><p>Links to professional sources you save yourself. They stay on your phone.</p></div>
+    </div>
+    <p class="avail" style="margin-top:24px">Playbook (steps, pitfalls, focus) is in the beta · procedure hub, checklist and personal sources in preparation</p>
+  </div>
+</section>
+
+<!-- PROGRESS & MOMENTUM -->
+<section class="dark deep" id="pokrok" aria-labelledby="pk-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">Progress and Momentum</p>
+      <h2 class="h2" id="pk-title">See your experience build up.</h2>
+      <p class="lead">Precise numbers with a clearly stated period, and the rhythm of your work over the last twelve weeks. No scores, no comparison with others.</p>
+    </div>
+    <div class="pk-grid">
+      <div class="reveal">
+        <p class="pk-period">14 Sep 2026 to today · sample data</p>
+        <p class="pk-numeral"><strong class="num">23</strong><span>cases recorded</span></p>
+        <p class="pk-primary"><b class="num">18</b> as primary surgeon</p>
+        <div class="triplet">
+          <div><strong class="num">16</strong><span>days with cases</span></div>
+          <div><strong class="num">11</strong><span>weeks with cases</span></div>
+          <div><strong class="num">16 h 41</strong><span>known duration, 21 of 23 cases</span></div>
+        </div>
+      </div>
+      <div class="mgrid-wrap">
+        <div class="mgrid-head"><p class="label">Momentum · 12 weeks</p><p class="label">Mon–Sun</p></div>
+        <div class="mgrid" role="img" aria-label="Momentum over 12 weeks: cases on 16 days, 7 of them with two or more cases; one week without cases. Sample data."><div class="wk"><i style="--d:0"></i><i class="a" style="--d:1"></i><i style="--d:2"></i><i style="--d:3"></i><i style="--d:4"></i><i style="--d:5"></i><i style="--d:6"></i></div><div class="wk"><i style="--d:7"></i><i style="--d:8"></i><i class="b" style="--d:9"></i><i style="--d:10"></i><i style="--d:11"></i><i style="--d:12"></i><i style="--d:13"></i></div><div class="wk"><i style="--d:14"></i><i style="--d:15"></i><i style="--d:16"></i><i class="a" style="--d:17"></i><i style="--d:18"></i><i class="a" style="--d:19"></i><i style="--d:20"></i></div><div class="wk"><i style="--d:21"></i><i style="--d:22"></i><i style="--d:23"></i><i style="--d:24"></i><i style="--d:25"></i><i style="--d:26"></i><i style="--d:27"></i></div><div class="wk"><i style="--d:28"></i><i class="b" style="--d:29"></i><i style="--d:30"></i><i style="--d:31"></i><i class="a" style="--d:32"></i><i style="--d:33"></i><i style="--d:34"></i></div><div class="wk"><i class="a" style="--d:35"></i><i style="--d:36"></i><i style="--d:37"></i><i style="--d:38"></i><i style="--d:39"></i><i style="--d:40"></i><i style="--d:41"></i></div><div class="wk"><i style="--d:42"></i><i style="--d:43"></i><i class="b" style="--d:44"></i><i style="--d:45"></i><i style="--d:46"></i><i style="--d:47"></i><i style="--d:48"></i></div><div class="wk"><i style="--d:49"></i><i style="--d:50"></i><i style="--d:51"></i><i class="a" style="--d:52"></i><i style="--d:53"></i><i style="--d:54"></i><i class="b" style="--d:55"></i></div><div class="wk"><i style="--d:56"></i><i class="a" style="--d:57"></i><i style="--d:58"></i><i style="--d:59"></i><i style="--d:60"></i><i style="--d:61"></i><i style="--d:62"></i></div><div class="wk"><i style="--d:63"></i><i style="--d:64"></i><i class="b" style="--d:65"></i><i style="--d:66"></i><i style="--d:67"></i><i style="--d:68"></i><i style="--d:69"></i></div><div class="wk"><i style="--d:70"></i><i style="--d:71"></i><i style="--d:72"></i><i style="--d:73"></i><i class="b" style="--d:74"></i><i class="a" style="--d:75"></i><i style="--d:76"></i></div><div class="wk"><i class="b" style="--d:77"></i><i class="a" style="--d:78"></i><i style="--d:79"></i><i class="t" style="--d:80"></i><i class="f" style="--d:81"></i><i class="f" style="--d:82"></i><i class="f" style="--d:83"></i></div></div>
+        <p class="mlegend"><span><i style="background:var(--m0-d)"></i>0</span><span><i style="background:var(--m1-d)"></i>1</span><span><i style="background:var(--m2-d)"></i>2+ cases a day</span><span><i style="box-shadow:inset 0 0 0 2px var(--d-text)"></i>today</span><span><i style="box-shadow:inset 0 0 0 1.5px var(--d-hairline)"></i>future</span></p>
+      </div>
+    </div>
+    <ul class="pk-rows reveal">
+      <li><h3>Weekly and monthly review</h3><span class="avail soon">In preparation</span><p>A calm summary of the past week or month: cases, roles, days with cases and known duration.</p></li>
+      <li><h3>Momentum</h3><span class="avail">In the beta</span><p>A calendar of your working rhythm. Empty days are not a failure or a debt.</p></li>
+      <li><h3>Personal goals</h3><span class="avail">In the beta</span><p>Goals you set yourself, for example from your training plan.</p></li>
+    </ul>
+    <p class="honest">Case counts describe what you recorded. They do not measure surgical quality or qualification. Known duration is not total operating time: it only counts cases where you entered a duration.</p>
+  </div>
+</section>
+
+<!-- JOURNEY & MILESTONES -->
+<section aria-labelledby="jr-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">Surgical Journey and milestones</p>
+      <h2 class="h2" id="jr-title">The breadth of your experience over time.</h2>
+      <p class="lead">Your Surgical Journey shows the areas and how many types of procedure you have records for. Milestones mark moments you recorded yourself.</p>
+    </div>
+    <div class="journey-grid">
+      <figure class="reveal">
+        <svg class="jmap" viewBox="0 0 520 440" role="img" aria-label="Map of recorded experience: four areas. Hepatobiliary 4 procedure types, Abdominal wall 3, Trauma 2, Colorectal 1 type as assistant only. Sample data.">
+          <line class="axis" x1="260" y1="70" x2="260" y2="370"/><line class="axis" x1="90" y1="220" x2="430" y2="220"/>
+          <circle class="ring" cx="260" cy="220" r="38"/>
+          <circle class="node n1" cx="260" cy="70" r="40"/><text x="260" y="70">4</text>
+          <circle class="node n2" cx="430" cy="220" r="33"/><text x="430" y="220">3</text>
+          <circle class="node n3" cx="260" cy="370" r="27"/><text x="260" y="370">2</text>
+          <circle class="node open n4" cx="90" cy="220" r="22"/><text class="node-open-t" x="90" y="220">1</text>
+          <text class="lbl" x="318" y="58" style="text-anchor:start">Hepatobiliary</text><text class="lbl-s" x="318" y="78" style="text-anchor:start">4 procedure types</text>
+          <text class="lbl" x="430" y="276">Abdominal wall</text><text class="lbl-s" x="430" y="296">3 types</text>
+          <text class="lbl" x="316" y="362" style="text-anchor:start">Trauma</text><text class="lbl-s" x="316" y="382" style="text-anchor:start">2 types</text>
+          <text class="lbl" x="90" y="266">Colorectal</text><text class="lbl-s" x="90" y="286">assistant only</text>
+        </svg>
+        <figcaption class="proto" style="justify-content:center;width:100%;margin-top:12px">Surgical Journey · sample data</figcaption>
+      </figure>
+      <div class="reveal">
+        <p class="label" style="margin-bottom:18px">Milestones · sample data</p>
+        <ol class="timeline">
+          <li class="done"><strong class="num">100</strong><span><b>cases recorded</b>November 2026</span></li>
+          <li class="done"><strong class="num">50</strong><span><b>cases as primary surgeon</b>September 2026</span></li>
+          <li class="done"><strong class="num">25</strong><span><b>Laparoscopic cholecystectomy as primary surgeon</b>April 2026</span></li>
+        </ol>
+        <p class="body" style="margin-top:28px;font-size:15px">Recorded experience is not verified competence. Your Surgical Journey rates nothing; it only shows what you logged.</p>
+        <p class="avail soon" style="margin-top:16px">Surgical Journey and milestone history in preparation</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- 3 FEATURES -->
-<section class="features" id="features" aria-labelledby="features-title">
+<!-- SHARE -->
+<section class="dark share" aria-labelledby="sh-title">
   <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">Features and roadmap</p>
-      <h2 class="h2" id="features-title">What the app does today.</h2>
-      <p class="lead">Everything below is part of the current Android beta. At the end we list what we are working on.</p>
+    <div class="sec-head reveal">
+      <p class="label">NextBlade Share</p>
+      <h2 class="h2" id="sh-title">When you want to share.</h2>
+      <p class="lead">Turn a weekly or monthly review or a milestone into a card for Stories or Feed, in two styles: Dark Signature and Light Editorial. Nothing is ever shared automatically.</p>
     </div>
-    <div class="feat-grid">
-      <article class="feat"><span class="badge badge-live">In beta</span><h3>Case log</h3><p>Fast logging with pre-fill, favourite procedures, and a searchable list of your own cases.</p></article>
-      <article class="feat"><span class="badge badge-live">In beta</span><h3>Progress overview</h3><p>Cases by period, role and area, personal targets, weekly streaks and milestones.</p></article>
-      <article class="feat"><span class="badge badge-live">In beta</span><h3>Playbook</h3><p>Your own key steps, pitfalls and focus for each procedure, ready before the next operation.</p></article>
-      <article class="feat"><span class="badge badge-live">In beta</span><h3>Reflection and follow-up</h3><p>A short reflection after a case and a reminder to record the outcome 14 and 30 days after surgery.</p></article>
-      <article class="feat"><span class="badge badge-live">In beta</span><h3>Portfolio export</h3><p>A summary of your logged experience as a printable document or PDF, and as a CSV table.</p></article>
-      <article class="feat"><span class="badge badge-live">In beta</span><h3>Voice Lite</h3><p>Paste a dictation transcript or a short case description and the app pre-fills the entry. You review everything before saving.</p></article>
+    <div class="share-rail" role="list">
+      <figure class="story" role="listitem"><img src="assets/share/week-dark-story-en.webp" width="640" height="1138" loading="lazy" decoding="async" alt="My week in theatre card, Dark Signature style, Stories format: 12 cases recorded, 7 as surgeon, 20 h 15 min recorded time. Sample data."><figcaption><b>My week in theatre</b>Dark Signature · Stories</figcaption></figure>
+      <figure class="feed" role="listitem"><img src="assets/share/month-light-feed-en.webp" width="640" height="800" loading="lazy" decoding="async" alt="My month in theatre card, Light Editorial style, Feed format: 47 cases recorded in October 2026. Sample data."><figcaption><b>My month in theatre</b>Light Editorial · Feed</figcaption></figure>
+      <figure class="feed" role="listitem"><img src="assets/share/milestone-dark-feed-en.webp" width="640" height="800" loading="lazy" decoding="async" alt="Milestone card, 100 cases recorded, Dark Signature style, Feed format. Sample data."><figcaption><b>Personal milestone</b>Dark Signature · Feed</figcaption></figure>
+      <figure class="story" role="listitem"><img src="assets/share/milestone-proc-light-story-en.webp" width="640" height="1138" loading="lazy" decoding="async" alt="Procedure milestone card, Light Editorial style, Stories format. Sample data."><figcaption><b>Procedure milestone</b>Light Editorial · Stories</figcaption></figure>
     </div>
-    <h3 class="subhead">Coming next</h3>
-    <div class="feat-grid">
-      <article class="feat feat-plan"><span class="badge badge-plan">In development</span><h3>Faster logging of frequent cases</h3><p>Procedures you do again and again will be even quicker to log.</p></article>
-      <article class="feat feat-plan"><span class="badge badge-plan">In development</span><h3>iPhone version</h3><p>A test version for iPhone is not available yet.</p></article>
-    </div>
-
-    <div class="gallery gallery-2" role="group" aria-label="More app screens">
-      <figure><div class="phone"><img src="assets/app/voice-en.webp" width="720" height="1516" loading="lazy" decoding="async" alt="Voice Lite: a pasted case description and the review of the recognised procedure and date"></div><figcaption>Voice Lite</figcaption></figure>
-      <figure><div class="phone"><img src="assets/app/cases-en.webp" width="720" height="1516" loading="lazy" decoding="async" alt="List of cases with procedure, role, operative time and date"></div><figcaption>Cases</figcaption></figure>
+    <div class="share-foot">
+      <p class="proto">Real exports from the app · sample data</p>
+      <p class="avail soon">Card sharing in preparation</p>
     </div>
   </div>
 </section>
 
-<!-- 4 BETA + PRIVACY -->
-<section id="beta" aria-labelledby="beta-title">
+<!-- INTELLIGENCE & VOICE -->
+<section aria-labelledby="in-title">
   <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">Beta and privacy</p>
-      <h2 class="h2" id="beta-title">Try the Android beta.</h2>
+    <div class="sec-head reveal">
+      <p class="label">Intelligence and voice</p>
+      <h2 class="h2" id="in-title">Smart where it saves time. Nothing more.</h2>
+      <p class="lead">Helper features recognise procedure names and details in text. You always review everything before saving, and they never give clinical advice.</p>
+    </div>
+    <ul class="intel reveal">
+      <li><h3>Procedure search</h3><p>Finds a procedure by name, abbreviation or common shorthand, even if you write it differently from the catalogue.</p><span class="avail">In the beta</span></li>
+      <li><h3>Voice Lite</h3><p>Paste a keyboard dictation transcript or a short description. The app recognises the procedure, date, role and duration on your phone and pre-fills an entry for you to review.</p><span class="avail">In the beta</span></li>
+      <li><h3>Offline voice dictation</h3><p>Dictation inside the app without a connection. For now this is an experiment we are testing.</p><span class="avail soon">In preparation</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- PRIVACY -->
+<section class="privacy" id="soukromi" aria-labelledby="pv-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">Privacy by design</p>
+      <h2 class="h2" id="pv-title">Your data is yours. And it stays with you.</h2>
+      <p class="lead">NextBlade is local-first: your logbook is stored on your phone, not on our server.</p>
+    </div>
+    <ul class="priv-grid reveal">
+      <li><h3>Data on your phone</h3><p>The beta needs no account and sends your records nowhere. The app contains no analytics, ads or external AI.</p></li>
+      <li><h3>No patient identifiers</h3><p>There are no fields for a name, national ID or record number. Notes are checked and the app warns you if something looks like an identifier.</p></li>
+      <li><h3>Backup and export in your hands</h3><p>You create backups yourself and choose where they go. The backup file is not encrypted, so keep it private.</p></li>
+      <li><h3>Lock and delete</h3><p>Lock the app with biometrics or your device passcode. One step in Settings deletes the whole logbook from your phone.</p></li>
+    </ul>
+    <p class="fine">This website uses no analytics or cookies and serves its fonts itself. Details from the beta access form are processed by Formspree and used only to contact you about the beta. NextBlade is for personal education and documentation. It is not a medical device, does not replace an official logbook and does not assess surgical competence.</p>
+  </div>
+</section>
+
+<!-- CLINICS -->
+<section class="dark" id="kliniky" aria-labelledby="cl-title">
+  <div class="wrap clinic-grid">
+    <div class="reveal" style="display:grid;gap:24px;align-content:start">
+      <p class="label">For clinics and hospitals</p>
+      <h2 class="h2" id="cl-title">A professional benefit doctors actually use.</h2>
+      <p class="lead">NextBlade can be part of how you support your surgeons' professional development, especially early in their careers. The data stays with each doctor.</p>
+      <ul class="audience">
+        <li>Surgical departments</li><li>Trauma units</li><li>Surgical clinics</li><li>Hospitals and groups</li><li>Training institutions</li>
+      </ul>
+      <div class="ctas" style="margin-top:8px"><a class="btn btn-primary" href="mailto:hello@nextblade.app?subject=NextBlade%20for%20clinics">Talk to us<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+    <div class="reveal">
+      <ul class="promise">
+        <li><h3>Support for professional development</h3><p>Personal reflection and preparation as a natural part of the work.</p></li>
+        <li><h3>Surgeons in training</h3><p>An overview of their own recorded experience throughout training.</p></li>
+        <li><h3>Continuity of learning</h3><p>What they learn from one case carries into preparing for the next.</p></li>
+        <li><h3>A modern workplace</h3><p>A well-made tool as part of what makes an employer attractive.</p></li>
+      </ul>
+      <p class="not-promise"><b>What we do not offer:</b> a management dashboard, central access to doctors' personal data or integration with hospital systems. Terms are agreed individually.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ACCESS -->
+<section id="pristup" aria-labelledby="ac-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">Access</p>
+      <h2 class="h2" id="ac-title">Try NextBlade in the beta.</h2>
       <p class="lead">A small group of surgeons is testing the beta. It is free, and your feedback directly shapes what we build next.</p>
     </div>
-    <div class="beta-grid">
-      <div class="panel-dark on-dark">
-        <h3>How to install the beta</h3>
-        <ol>
-          <li>Request access with the form. We send the download password to testers.</li>
-          <li>On your Android phone, open <a href="https://beta.nextblade.app/">beta.nextblade.app</a> and enter the password.</li>
-          <li>Download the installer and install it. Android may ask you to allow installs from this source.</li>
+    <div class="access-grid">
+      <div class="reveal">
+        <ul class="platforms">
+          <li><b>Android</b><span>Closed beta. The download is password protected; testers receive the password.</span></li>
+          <li><b>iPhone</b><span>Not available yet. If you would like it, say so in the form.</span></li>
+          <li><b>New design</b><span>The screens on this page show the approved R+ design. It is coming to the beta step by step.</span></li>
+        </ul>
+        <ol class="steps">
+          <li>Request access with the form. We email the download password to testers.</li>
+          <li>On your Android phone, open beta.nextblade.app and enter the password.</li>
+          <li>Download and install the app. Android may ask you to allow installs from this source.</li>
         </ol>
-        <a class="btn btn-mint" href="https://beta.nextblade.app/">Download the Android beta</a>
-        <p class="ios-note"><strong>iPhone:</strong> a test version for iPhone is not available yet. If you would like one, mention it in the form.</p>
+        <p style="margin-top:28px"><a class="btn btn-ghost" href="https://beta.nextblade.app/">I have the password, download the beta<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
       </div>
-
-      <form class="card" id="beta-form" novalidate>
+      <form class="form reveal" id="beta-form" novalidate>
         <h3>Request access</h3>
         <p class="intro">We will get back to you by email.</p>
         <div class="row-2">
           <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required maxlength="120" aria-describedby="e-name"><p class="err" id="e-name"></p></div>
-          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200" aria-describedby="e-email"><p class="err" id="e-email"></p></div>
+          <div class="field"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200" aria-describedby="e-email"><p class="err" id="e-email"></p></div>
         </div>
         <div class="row-2">
           <div class="field"><label for="f-spec">Specialty</label>
-            <select id="f-spec" name="specialty" required aria-describedby="e-spec">
-              <option value="">Choose…</option>
-              <option>General surgery</option><option>Trauma / orthopaedics</option><option>Vascular surgery</option><option>Plastic / hand surgery</option><option>Urology</option><option>Gynaecology</option><option>Other surgical specialty</option>
+            <select id="f-spec" name="specialty" required aria-describedby="e-spec"><option value="">Choose…</option>
+            <option>General surgery</option><option>Trauma / orthopaedics</option><option>Vascular surgery</option><option>Plastic / hand surgery</option><option>Urology</option><option>Gynaecology</option><option>Other surgical specialty</option>
             </select><p class="err" id="e-spec"></p></div>
           <div class="field"><label for="f-stage">Career stage</label>
-            <select id="f-stage" name="career_stage" required aria-describedby="e-stage">
-              <option value="">Choose…</option>
-              <option>Medical student</option><option>Resident / trainee</option><option>Fellow</option><option>Consultant / attending</option>
+            <select id="f-stage" name="career_stage" required aria-describedby="e-stage"><option value="">Choose…</option>
+            <option>Medical student</option><option>Resident / trainee</option><option>Fellow</option><option>Consultant / attending</option>
             </select><p class="err" id="e-stage"></p></div>
         </div>
         <div class="field"><label for="f-country">Country</label><input id="f-country" name="country" type="text" autocomplete="country-name" required maxlength="80" aria-describedby="e-country"><p class="err" id="e-country"></p></div>
         <div class="field"><label for="f-feedback">Phone and note <span class="opt">(optional, e.g. Android or iPhone)</span></label><textarea id="f-feedback" name="feedback" maxlength="1000"></textarea></div>
         <div class="hp" aria-hidden="true"><label for="f-company">Leave this field empty</label><input id="f-company" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
-        <div class="field">
-          <label class="check"><input type="checkbox" id="f-consent" name="beta_contact" value="yes" required aria-describedby="e-consent"><span>I agree that NextBlade may contact me at these details about the beta.</span></label>
-          <p class="err" id="e-consent"></p>
-        </div>
+        <div class="field"><label class="check"><input type="checkbox" id="f-consent" name="beta_contact" value="yes" required aria-describedby="e-consent"><span>I agree that NextBlade may contact me at these details about the beta.</span></label><p class="err" id="e-consent"></p></div>
         <label class="check"><input type="checkbox" name="marketing_consent" value="yes"><span>Optional: send me occasional product news. I can unsubscribe at any time.</span></label>
-        <button class="btn btn-primary" type="submit" id="beta-submit">Request an invite</button>
+        <button class="btn btn-primary" type="submit" id="beta-submit">Request an invite<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
         <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
         <p class="form-fine">Please do not include any patient information. We use your details only for the beta.</p>
       </form>
     </div>
-
-    <div class="priv-head" id="privacy">
-      <h3 class="subhead">Privacy</h3>
-      <p class="lead">The app is built around your own records, not around patients.</p>
-    </div>
-    <div class="priv-grid">
-      <article class="priv">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
-        <h3>Your data stays on your phone</h3><p>In the current beta your records are stored only on your phone. The app needs no account, and NextBlade does not use a cloud yet.</p>
-      </article>
-      <article class="priv">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>
-        <h3>No patient identifiers</h3><p>The log has no fields for patient names, ID numbers or record numbers. Free-text notes are checked, and the app warns you if something looks like an identifier.</p>
-      </article>
-      <article class="priv">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-        <h3>App lock</h3><p>You can lock the app with biometrics or your device passcode, if your phone has them set up.</p>
-      </article>
-      <article class="priv">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        <h3>Backup and export in your hands</h3><p>Export your whole log to a file and restore it, for example on a new phone. The backup file is not encrypted, so keep it private. Nothing is shared automatically.</p>
-      </article>
-    </div>
-    <p class="priv-note">NextBlade is for personal education and documentation only. It is not a medical device or a clinical decision support system, does not replace an official logbook and does not measure surgical competence. Automatic checks may not catch everything, so never enter information that could identify a patient.</p>
   </div>
 </section>
 
 <!-- FAQ -->
-<section class="faq" id="faq" aria-labelledby="faq-title" style="padding-top:0">
+<section class="faq" aria-labelledby="faq-title" style="padding-top:0">
   <div class="wrap">
-    <div class="head"><p class="eyebrow">FAQ</p><h2 class="h2" id="faq-title">Frequently asked questions</h2></div>
-    <details><summary>Which phones does NextBlade run on?</summary><p>The test version is Android only for now. An iPhone version is not yet available to testers.</p></details>
-    <details><summary>Do I need an account?</summary><p>No. In the current beta the app needs no account and stores your records only on your phone. To move to another phone, use the backup file.</p></details>
-    <details><summary>Does it replace an official logbook?</summary><p>No. NextBlade is a personal log for your own learning and works alongside official logbooks.</p></details>
-    <details><summary>Is NextBlade a medical device?</summary><p>No. It gives no clinical recommendations and does not assess your competence. The Playbook contains only what you write in it yourself.</p></details>
-    <details><summary>Which specialties does it support?</summary><p>The procedure catalogue currently covers mainly general surgery and trauma and orthopaedics. You can add your own procedures.</p></details>
+    <div class="sec-head"><p class="label">FAQ</p><h2 class="h2" id="faq-title">Frequently asked questions</h2></div>
+    <div class="faq-list">
+      <details><summary>Which phones does NextBlade run on?</summary><p>The test version is Android only for now. An iPhone version is in preparation.</p></details>
+      <details><summary>Do I need an account?</summary><p>No. The beta needs no account and stores your records only on your phone. Use a backup to move to another phone.</p></details>
+      <details><summary>Does it replace an official logbook?</summary><p>No. NextBlade is a personal log for your own learning and works alongside official logbooks.</p></details>
+      <details><summary>Is NextBlade a medical device?</summary><p>No. It gives no clinical recommendations and does not assess your competence. The Playbook contains only what you write in it.</p></details>
+      <details><summary>Which specialties does it support?</summary><p>The procedure catalogue currently covers mainly general surgery and trauma and orthopaedics. You can add your own procedures.</p></details>
+      <details><summary>What does it cost?</summary><p>The beta is free. Pricing for the public version will be announced later.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="dark final" aria-labelledby="fin-title">
+  <svg class="growth" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="g1" d="M0 196 C 420 190, 820 140, 1200 20"/><path class="g2" d="M0 200 C 480 198, 860 160, 1200 70"/></svg>
+  <div class="wrap">
+    <h2 id="fin-title">Every case,<br><em>a little better.</em></h2>
+    <p class="lead" style="margin-top:24px">Start recording your experience today.</p>
+    <div class="ctas"><a class="btn btn-primary" href="#pristup">Get beta access<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
 </section>
 </main>
 
-<footer class="site-footer on-dark">
+<footer class="site-footer">
   <div class="wrap">
     <div class="foot-grid">
-      <div>
-        <a href="#top" class="brand"><img src="assets/icon.svg" alt="" width="34" height="34"><span>NextBlade</span></a>
-        <p class="tag">Every case, a little better.</p>
-      </div>
-      <div>
-        <h2 class="foot-h">Product</h2>
-        <ul><li><a href="#how">How it works</a></li><li><a href="#features">Features</a></li><li><a href="#beta">Android beta</a></li><li><a href="#faq">FAQ</a></li></ul>
-      </div>
-      <div>
-        <h2 class="foot-h">About</h2>
-        <ul><li><a href="#privacy">Privacy</a></li><li><span>Terms (at launch)</span></li><li><a href="cs/" hreflang="cs" lang="cs">Česky</a></li><li><a href="mailto:hello@nextblade.app">hello@nextblade.app</a></li></ul>
-      </div>
+      <div><a href="#top" class="brand"><img src="assets/icon.svg" alt="" width="30" height="30">NextBlade</a><p>Every case, a little better.</p></div>
+      <div><h2 class="foot-h">Product</h2><ul><li><a href="#produkt">How it works</a></li><li><a href="#playbook">Playbook</a></li><li><a href="#pokrok">Progress</a></li><li><a href="#pristup">Beta access</a></li></ul></div>
+      <div><h2 class="foot-h">Company</h2><ul><li><a href="#kliniky">For clinics</a></li><li><a href="#soukromi">Privacy</a></li><li><a href="mailto:hello@nextblade.app">hello@nextblade.app</a></li><li><a href="cs/" hreflang="cs" lang="cs">Česky</a></li></ul></div>
     </div>
-    <div class="foot-bottom"><span>© 2026 NextBlade</span><span>For personal education and documentation only. Not for patient care decisions.</span></div>
+    <div class="foot-bottom"><span>© 2026 NextBlade</span><span>For personal education and documentation only. Not for patient-care decisions.</span></div>
   </div>
 </footer>
 <script src="assets/main.js" defer></script>
