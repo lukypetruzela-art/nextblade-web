@@ -303,7 +303,7 @@ def page() -> str:
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <h1 id="hero-title"><span class="label hero-kicker">{L("Operační deník a osobní Playbook pro chirurgy", "Surgical logbook and personal Playbook for surgeons")}</span>Every case,<br><em>a little better.</em></h1>
-      <p class="lead">{L("<strong>Vaše výkony. Vaše zkušenost. Váš profesní růst.</strong> Zapisujte výkony a svou roli, připravujte se podle vlastního Playbooku a sledujte, jak vaše zaznamenaná zkušenost roste.", "<strong>Your cases. Your experience. Your growth.</strong> Log each case and your role, prepare with your own Playbook and watch your recorded experience build up over time.")}</p>
+      <p class="lead">{L("<strong>Vaše výkony. Vaše zkušenost.</strong> Zapište si každý výkon a svou roli, připravte se podle vlastních poznámek a uvidíte, kolik toho máte za sebou.", "<strong>Your cases. Your experience.</strong> Log every case and your role, prepare with your own notes and see how much you have done.")}</p>
       <div class="ctas">
         <a class="btn btn-primary" href="#pristup">{L("Získat přístup k betě", "Get beta access")}{ICON_ARROW}</a>
         <a class="btn btn-ghost" href="#produkt">{L("Jak NextBlade funguje", "See how it works")}</a>
@@ -325,10 +325,9 @@ def page() -> str:
       <h2 class="h2" id="pos-title">{L("Váš osobní deník. Ne nemocniční systém.", "Your personal logbook. Not a hospital system.")}</h2>
     </div>
     <ul class="is-not reveal">
-      <li class="yes"><span>{L("Je", "It is")}</span><span>{L("Soukromý prostor, kde chirurg zaznamenává své výkony, připravuje se a reflektuje vlastní práci.", "A private space where a surgeon records cases, prepares and reflects on their own work.")}</span></li>
-      <li><span>{L("Není", "It is not")}</span><span>{L("Nemocniční informační systém ani zdravotnická dokumentace. Neobsahuje pole pro identifikaci pacientů.", "A hospital information system or medical record. It has no fields that identify patients.")}</span></li>
-      <li><span>{L("Není", "It is not")}</span><span>{L("Nástroj k hodnocení kompetence. Počet výkonů popisuje, co jste zaznamenali, nikoli kvalitu práce.", "A competence assessment. Case counts describe what you recorded, not the quality of your work.")}</span></li>
-      <li><span>{L("Není", "It is not")}</span><span>{L("Systém klinického rozhodování. Nedává doporučení k péči o pacienty a nenahrazuje odborné postupy.", "Clinical decision support. It gives no patient-care advice and does not replace professional guidelines.")}</span></li>
+      <li class="yes"><span>{L("Je", "It is")}</span><span>{L("Soukromý deník v telefonu: co jste operovali, v jaké roli a co si z toho chcete odnést.", "A private logbook on your phone: what you operated on, in which role and what you want to take from it.")}</span></li>
+      <li><span>{L("Není", "It is not")}</span><span>{L("Nemocniční systém ani zdravotnická dokumentace. Nemá žádná pole pro údaje o pacientech.", "A hospital system or medical record. It has no fields for patient details.")}</span></li>
+      <li><span>{L("Není", "It is not")}</span><span>{L("Hodnocení ani rádce. Nehodnotí kvalitu vaší práce a nedává klinická doporučení.", "A rating or an adviser. It does not judge the quality of your work or give clinical advice.")}</span></li>
     </ul>
   </div>
 </section>
@@ -338,28 +337,27 @@ def page() -> str:
   <div class="wrap">
     <div class="sec-head reveal">
       <p class="label">{L("Produkt", "Product")}</p>
-      <h2 class="h2" id="cycle-title">{L("Jeden den na sále. Celá kariéra v souvislostech.", "One day in theatre. A whole career in context.")}</h2>
-      <p class="lead">{L("NextBlade není jen seznam výkonů. Provází vás před operací, hned po ní, na konci dne i v dlouhodobém pohledu.", "NextBlade is more than a list of cases. It is there before the operation, right after it, at the end of the day and over the years.")}</p>
+      <h2 class="h2" id="cycle-title">{L("Jak ho používáte během dne.", "How you use it during the day.")}</h2>
+      <p class="lead">{L("Před výkonem se připravíte, po výkonu ho zapíšete, večer vidíte celý den. Vše popsané na této stránce je v betě 0.2.0.", "Prepare before the case, log it afterwards, see the whole day in the evening. Everything on this page is in beta 0.2.0.")}</p>
     </div>
-    <nav class="cycle-index" aria-label="{L('Čtyři okamžiky', 'Four moments')}">
+    <nav class="cycle-index" aria-label="{L('Během dne', 'During the day')}">
       <span class="progress" aria-hidden="true"></span>
       <a href="#pred"><span>01</span><strong>{L("Před výkonem", "Before the case")}</strong></a>
       <a href="#po"><span>02</span><strong>{L("Po výkonu", "After the case")}</strong></a>
       <a href="#vecer"><span>03</span><strong>{L("Na konci dne", "End of the day")}</strong></a>
-      <a href="#kariera"><span>04</span><strong>{L("V průběhu kariéry", "Across your career")}</strong></a>
+      <a href="#pokrok"><span>04</span><strong>{L("V čase", "Over time")}</strong></a>
     </nav>
 
     <article class="stage" id="pred" aria-labelledby="st1">
-      <div class="stage-copy reveal">
+      <div class="stage-copy reveal" id="playbook">
         <p class="k">01</p>
-        <h3 id="st1">{L("Před výkonem: vaše vlastní příprava", "Before the case: your own preparation")}</h3>
-        <p class="body">{L("Otevřete svůj Playbook k výkonu, projděte si osobní checklist, cíl na dnešek a poslední reflexi. Všechno jste napsali vy, NextBlade nic nedoplňuje.", "Open your Playbook for the procedure and go through your personal checklist, today's goal and your latest reflection. You wrote all of it; NextBlade adds nothing of its own.")}</p>
+        <h3 id="st1">{L("Před výkonem: váš Playbook", "Before the case: your Playbook")}</h3>
+        <p class="body">{L("Ke každému výkonu si vedete vlastní poznámky: postup, úskalí, checklist a cíl na příště. Před operací si je otevřete na jedné obrazovce. Obsahuje jen to, co napíšete vy.", "For each procedure you keep your own notes: approach, pitfalls, a checklist and a goal for next time. Before the operation you open them on one screen. It holds only what you write.")}</p>
         <ul class="facts">
-          <li>{L("Vlastní kroky přípravy a checklist", "Your own preparation steps and checklist")}</li>
-          <li>{L("Osobní cíl pro další výkon", "A personal goal for the next case")}</li>
-          <li>{L("Předchozí reflexe ke stejnému výkonu", "Earlier reflections on the same procedure")}</li>
+          <li>{L("Vlastní checklist a cíl na příště", "Your own checklist and goal for next time")}</li>
+          <li>{L("Vaše předchozí poznámky ke stejnému výkonu", "Your earlier notes on the same procedure")}</li>
+          <li>{L("Uložené odkazy na odborné zdroje", "Saved links to professional sources")}</li>
         </ul>
-        <p class="avail">{L("Playbook a Příprava s checklistem jsou v betě", "Playbook and Prepare with checklist are in the beta")}</p>
       </div>
       <figure class="stage-shot">{phone(screen_prepare(), L("Obrazovka Příprava: osobní checklist, můj cíl a poslední reflexe k laparoskopické cholecystektomii. Ilustrace, ukázková data.", "Prepare screen: personal checklist, my goal and latest reflection for laparoscopic cholecystectomy. Illustration, sample data."))}<figcaption class="proto">{L("Příprava · ukázková data", "Prepare · sample data")}</figcaption></figure>
     </article>
@@ -367,15 +365,13 @@ def page() -> str:
     <article class="stage" id="po" aria-labelledby="st2">
       <div class="stage-copy reveal">
         <p class="k">02</p>
-        <h3 id="st2">{L("Po výkonu: rychlý zápis", "After the case: a quick log")}</h3>
-        <p class="body">{L("U oblíbeného výkonu stačí ťuknout na jeho řádek a potvrdit. Role a přístup se předvyplní z vašeho posledního stejného výkonu, datum je dnes. Délku a reflexi doplníte, jen když chcete.", "For a favourite procedure, tap its row and confirm. Your role and approach are pre-filled from your last case of the same procedure and the date is today. Add the duration or a reflection only if you want to.")}</p>
+        <h3 id="st2">{L("Po výkonu: zápis na pár ťuknutí", "After the case: logged in a few taps")}</h3>
+        <p class="body">{L("Vyberete výkon a potvrdíte. Role se předvyplní podle minula, datum je dnes. Délku a poznámku doplníte, jen když chcete. Každý zápis pak najdete v Deníku.", "Pick the procedure and confirm. Your role is pre-filled from last time and the date is today. Add the duration or a note only if you want to. Every entry is then in your Logbook.")}</p>
         <ul class="facts">
-          <li>{L("Šest rolí, od hlavního operatéra po pozorovatele", "Six roles, from primary surgeon to observer")}</li>
-          <li>{L("Datum: dnes, včera nebo jiné", "Date: today, yesterday or another day")}</li>
-          <li>{L("Délka výkonu je nepovinná", "Duration is optional")}</li>
-          <li>{L("Podrobný zápis a dobrovolná reflexe", "Detailed entry and optional reflection")}</li>
+          <li>{L("Výkon najdete i podle zkratky", "Find a procedure by its abbreviation too")}</li>
+          <li>{L("Délka a poznámka jsou nepovinné", "Duration and note are optional")}</li>
+          <li>{L("Deník s vyhledáváním a exportem do CSV", "Logbook with search and CSV export")}</li>
         </ul>
-        <p class="avail">{L("Rychlý zápis je v betě", "Quick log is in the beta")}</p>
       </div>
       <figure class="stage-shot">{phone(screen_quicklog(), L("Rychlý zápis: list Zkontrolujte a uložte s rolí Hlavní operatér, datem Dnes, nepovinnou délkou a tlačítkem Uložit výkon. Ilustrace, ukázková data.", "Quick log: the Review and save sheet with role Primary surgeon, date Today, optional duration and the Save case button. Illustration, sample data."))}<figcaption class="proto">{L("Rychlý zápis · ukázková data", "Quick log · sample data")}</figcaption></figure>
     </article>
@@ -383,188 +379,67 @@ def page() -> str:
     <article class="stage" id="vecer" aria-labelledby="st3">
       <div class="stage-copy reveal">
         <p class="k">03</p>
-        <h3 id="st3">{L("Na konci dne: klidné uzavření", "End of the day: a calm close")}</h3>
-        <p class="body">{L("Večer uvidíte, co jste dnes zaznamenali, a můžete den dobrovolně uzavřít. Bez připomínání dluhů, bez červených dnů.", "In the evening you see what you recorded today and can close the day if you wish. No guilt reminders, no red days.")}</p>
+        <h3 id="st3">{L("Na konci dne: co jste dnes odoperovali", "End of the day: what you operated on today")}</h3>
+        <p class="body">{L("Večer vidíte všechny dnešní výkony pohromadě. Pokud chcete, den uzavřete a připíšete si krátkou poznámku. Žádné výčitky za dny bez zápisu.", "In the evening you see all of today's cases together. If you like, close the day and add a short note. No guilt for days without entries.")}</p>
         <ul class="facts">
-          <li>{L("Dnešní záznamy na jednom místě", "Today's entries in one place")}</li>
-          <li>{L("Dobrovolné Uzavřít den", "Optional Close the day")}</li>
-          <li>{L("Volitelné připomenutí, ve výchozím stavu vypnuté", "Optional reminder, off by default")}</li>
-          <li>{L("Světlý i tmavý vzhled", "Light and dark appearance")}</li>
+          <li>{L("Dnešní výkony na jedné obrazovce", "Today's cases on one screen")}</li>
+          <li>{L("Připomenutí jen když si ho zapnete", "Reminders only if you turn them on")}</li>
         </ul>
-        <p class="avail">{L("Obrazovka Dnes a uzavření dne jsou v betě", "The Today screen and Close the day are in the beta")}</p>
       </div>
       <figure class="stage-shot">{phone(screen_today(dark=True), L("Obrazovka Dnes v tmavém vzhledu se dvěma dnešními výkony a odkazem Uzavřít den. Ilustrace, ukázková data.", "Today screen in dark appearance with two cases today and the Close the day link. Illustration, sample data."), dark=True)}<figcaption class="proto">{L("Dnes, tmavý vzhled · ukázková data", "Today, dark · sample data")}</figcaption></figure>
     </article>
-
-    <article class="stage" id="kariera" aria-labelledby="st4">
-      <div class="stage-copy reveal">
-        <p class="k">04</p>
-        <h3 id="st4">{L("V průběhu kariéry: přehled, který dává smysl", "Across your career: an overview that makes sense")}</h3>
-        <p class="body">{L("Pokrok ukazuje jasně ohraničené období, počet zaznamenaných výkonů, kolik z nich jako hlavní operatér a rytmus vaší práce v Momentu. Odtud vede cesta k týdenním a měsíčním přehledům, milníkům a Chirurgické cestě.", "Progress shows a clearly labelled period, how many cases you recorded, how many as primary surgeon and the rhythm of your work in Momentum. From there you reach weekly and monthly reviews, milestones and your Surgical Journey.")}</p>
-        <ul class="facts">
-          <li>{L("Období je vždy uvedené", "The period is always stated")}</li>
-          <li>{L("Chybějící délky zůstávají viditelné", "Missing durations stay visible")}</li>
-          <li>{L("Žádné skóre, série ani srovnávání", "No scores, streaks or comparisons")}</li>
-        </ul>
-        <p class="avail">{L("Pokrok, Momentum a přehledy jsou v betě", "Progress, Momentum and reviews are in the beta")}</p>
-      </div>
-      <figure class="stage-shot">{phone(screen_progress(), L("Obrazovka Pokrok: 23 zaznamenaných výkonů od 14. 9. 2026, 18 jako hlavní operatér, Momentum za 12 týdnů a odkazy na přehledy, milníky, Chirurgickou cestu a osobní cíle. Ilustrace, ukázková data.", "Progress screen: 23 cases recorded since 14 September 2026, 18 as primary surgeon, 12 weeks of Momentum and links to reviews, milestones, Surgical Journey and personal goals. Illustration, sample data."))}<figcaption class="proto">{L("Pokrok · ukázková data", "Progress · sample data")}</figcaption></figure>
-    </article>
   </div>
 </section>
 
-<!-- LOGBOOK -->
-<section aria-labelledby="log-title" style="background:#EDF1EE">
-  <div class="wrap split rev">
-    <div class="split-copy reveal">
-      <p class="label">{L("Deník", "Logbook")}</p>
-      <h2 class="h2" id="log-title">{L("Vaše profesní historie, přehledně.", "Your professional history, at a glance.")}</h2>
-      <p class="lead">{L("Každý zápis nese výkon, vaši přesnou roli, datum a délku. Najdete ho vyhledáváním nebo filtrem a vrátíte se k reflexi, kterou jste si k němu napsali.", "Every entry holds the procedure, your exact role, the date and the duration. Find it by search or filter and return to the reflection you wrote.")}</p>
-      <ul class="facts">
-        <li>{L("Přesné role, například Hlavní operatér pod dohledem", "Precise roles, such as Primary surgeon, supervised")}</li>
-        <li>{L("Vyhledávání a filtry podle role a reflexe", "Search and filters by role and reflection")}</li>
-        <li>{L("Kontroly výsledků po 14 a 30 dnech", "Outcome checks after 14 and 30 days")}</li>
-        <li>{L("Přehled portfolia jako CSV nebo HTML", "Portfolio summary as CSV or HTML")}</li>
-      </ul>
-      <p class="avail">{L("Deník je v betě", "The Logbook is in the beta")}</p>
-    </div>
-    <figure class="split-shot">{phone(screen_logbook(), L("Obrazovka Deník: vyhledávání, filtry Vše, Hlavní operatér, Asistent a Reflexe, kontroly výsledků a výkony seskupené podle dnů. Ilustrace, ukázková data.", "Logbook screen: search, filters All, Primary surgeon, Assistant and Reflection, outcome checks and cases grouped by day. Illustration, sample data."))}<figcaption class="proto">{L("Deník · ukázková data", "Logbook · sample data")}</figcaption></figure>
-  </div>
-</section>
-
-<!-- PLAYBOOK -->
-<section class="playbook" id="playbook" aria-labelledby="pb-title">
-  <div class="wrap">
-    <div class="split">
-      <div class="split-copy reveal">
-        <p class="label">Playbook</p>
-        <h2 class="h2" id="pb-title">{L("Vaše zkušenost, připravená na další výkon.", "Your experience, ready for the next case.")}</h2>
-        <p class="pb-quote">{L("Ne databáze postupů. <span>Váš osobní pracovní prostor</span> ke každému výkonu.", "Not a database of procedures. <span>Your personal workspace</span> for each one.")}</p>
-        <p class="note-line">{L("Playbook obsahuje jen to, co do něj sami napíšete. NextBlade negeneruje operační návody ani klinická doporučení.", "Your Playbook holds only what you write in it. NextBlade does not generate operative instructions or clinical guidance.")}</p>
-      </div>
-      <div class="shots-col">
-        <div class="two-phones">
-          {phone(screen_hub(), L("Hub výkonu Laparoskopická cholecystektomie: 45 zaznamenaných, 38 jako hlavní operatér, tlačítko Příprava, Můj Playbook, Reflexe, Zdroje a Historie v Deníku. Ilustrace, ukázková data.", "Procedure hub for laparoscopic cholecystectomy: 45 recorded, 38 as primary surgeon, a Prepare button, My Playbook, Reflections, Sources and Logbook history. Illustration, sample data."))}
-          {phone(screen_prepare(), L("Příprava: checklist, cíl a poslední reflexe. Ilustrace, ukázková data.", "Prepare: checklist, goal and latest reflection. Illustration, sample data."))}
-        </div>
-        <p class="proto">{L("Hub výkonu a Příprava · ukázková data", "Procedure hub and Prepare · sample data")}</p>
-      </div>
-    </div>
-    <div class="pb-cols reveal">
-      <div><h3>{L("Poznámky a kroky", "Notes and steps")}</h3><p>{L("Vlastní postup, úskalí a checklist přípravy, jak vyhovují vám.", "Your own approach, pitfalls and preparation checklist, the way you work.")}</p></div>
-      <div><h3>{L("Cíle a reflexe", "Goals and reflections")}</h3><p>{L("Osobní cíl na příští výkon a předchozí reflexe ke stejnému výkonu.", "A personal goal for next time and your earlier reflections on the same procedure.")}</p></div>
-      <div><h3>{L("Osobní zdroje", "Personal sources")}</h3><p>{L("Odkazy na odborné zdroje, které si sami uložíte. Zůstávají jen ve vašem telefonu.", "Links to professional sources you save yourself. They stay on your phone.")}</p></div>
-    </div>
-    <p class="avail" style="margin-top:24px">{L("Playbook, hub výkonu, Příprava s checklistem a osobní zdroje jsou v betě", "Playbook, procedure hub, Prepare with checklist and personal sources are in the beta")}</p>
-  </div>
-</section>
-
-<!-- PROGRESS & MOMENTUM -->
+<!-- PROGRESS -->
 <section class="dark deep" id="pokrok" aria-labelledby="pk-title">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="label">{L("Pokrok a Momentum", "Progress and Momentum")}</p>
-      <h2 class="h2" id="pk-title">{L("Vidět, jak zkušenost roste.", "See your experience build up.")}</h2>
-      <p class="lead">{L("Přesná čísla s jasně uvedeným obdobím a rytmus vaší práce za posledních dvanáct týdnů. Žádné skóre, žádné srovnávání s ostatními.", "Precise numbers with a clearly stated period, and the rhythm of your work over the last twelve weeks. No scores, no comparison with others.")}</p>
+      <p class="label">{L("04 · Pokrok v čase", "04 · Progress over time")}</p>
+      <h2 class="h2" id="pk-title">{L("Kolik toho máte za sebou.", "How much you have done.")}</h2>
+      <p class="lead">{L("Na obrazovce Pokrok vidíte, kolik výkonů jste zapsali, kolik z nich jako operatér a jak to přibývá v čase. Bez skóre a bez srovnávání s kolegy.", "The Progress screen shows how many cases you have logged, how many as the operating surgeon and how that grows over time. No scores, no comparison with colleagues.")}</p>
     </div>
     <div class="pk-grid">
       <div class="reveal">
         <p class="pk-period">{L("Od 14. 9. 2026 do dnes · ukázková data", "14 Sep 2026 to today · sample data")}</p>
-        <p class="pk-numeral"><strong class="num">23</strong><span>{L("zaznamenaných výkonů", "cases recorded")}</span></p>
-        <p class="pk-primary"><b class="num">18</b> {L("jako hlavní operatér", "as primary surgeon")}</p>
-        <div class="triplet">
-          <div><strong class="num">16</strong><span>{L("dnů s výkony", "days with cases")}</span></div>
-          <div><strong class="num">11</strong><span>{L("týdnů s výkony", "weeks with cases")}</span></div>
-          <div><strong class="num">16 h 41</strong><span>{L("známá délka, 21 z 23 výkonů", "known duration, 21 of 23 cases")}</span></div>
+        <p class="pk-numeral"><strong class="num">23</strong><span>{L("zapsaných výkonů", "cases logged")}</span></p>
+        <p class="pk-primary"><b class="num">18</b> {L("z toho jako operatér", "of them as operating surgeon")}</p>
+        <div class="triplet two">
+          <div><strong class="num">16</strong><span>{L("dnů na sále", "days in theatre")}</span></div>
+          <div><strong class="num">16 h 41</strong><span>{L("na sále (u 21 výkonů se zapsanou délkou)", "in theatre (21 cases with a duration)")}</span></div>
         </div>
       </div>
       <div class="mgrid-wrap">
-        <div class="mgrid-head"><p class="label">Momentum · {L("12 týdnů", "12 weeks")}</p><p class="label">{L("po–ne", "Mon–Sun")}</p></div>
-        <div class="mgrid" role="img" aria-label="{L('Momentum za 12 týdnů: výkony v 16 dnech, z toho 7 dnů se dvěma a více výkony; jeden týden bez výkonů. Ukázková data.', 'Momentum over 12 weeks: cases on 16 days, 7 of them with two or more cases; one week without cases. Sample data.')}">{momentum_big}</div>
-        <p class="mlegend"><span><i style="background:var(--m0-d)"></i>0</span><span><i style="background:var(--m1-d)"></i>1</span><span><i style="background:var(--m2-d)"></i>{L("2+ výkonů za den", "2+ cases a day")}</span><span><i style="box-shadow:inset 0 0 0 2px var(--d-text)"></i>{L("dnes", "today")}</span><span><i style="box-shadow:inset 0 0 0 1.5px var(--d-hairline)"></i>{L("budoucnost", "future")}</span></p>
+        <div class="mgrid-head"><p class="label">{L("Kdy jste operovali · 12 týdnů", "When you operated · 12 weeks")}</p><p class="label">{L("po–ne", "Mon–Sun")}</p></div>
+        <div class="mgrid" role="img" aria-label="{L('Kalendář posledních 12 týdnů: výkony v 16 dnech, z toho 7 dnů se dvěma a více výkony. Ukázková data.', 'Calendar of the last 12 weeks: cases on 16 days, 7 of them with two or more cases. Sample data.')}">{momentum_big}</div>
+        <p class="mlegend"><span><i style="background:var(--m0-d)"></i>0</span><span><i style="background:var(--m1-d)"></i>1</span><span><i style="background:var(--m2-d)"></i>{L("2+ výkonů za den", "2+ cases a day")}</span><span><i style="box-shadow:inset 0 0 0 2px var(--d-text)"></i>{L("dnes", "today")}</span></p>
       </div>
     </div>
     <ul class="pk-rows reveal">
-      <li><h3>{L("Přehled týdne a měsíce", "Weekly and monthly review")}</h3><span class="avail">{L("V betě", "In the beta")}</span><p>{L("Klidné shrnutí uplynulého týdne nebo měsíce: výkony, role, dny s výkony a známá délka.", "A calm summary of the past week or month: cases, roles, days with cases and known duration.")}</p></li>
-      <li><h3>Momentum</h3><span class="avail">{L("V betě", "In the beta")}</span><p>{L("Kalendář rytmu vaší práce. Prázdné dny nejsou chyba ani dluh.", "A calendar of your working rhythm. Empty days are not a failure or a debt.")}</p></li>
-      <li><h3>{L("Osobní cíle", "Personal goals")}</h3><span class="avail">{L("V betě", "In the beta")}</span><p>{L("Cíle, které si nastavíte sami, například podle vzdělávacího plánu.", "Goals you set yourself, for example from your training plan.")}</p></li>
+      <li><h3>{L("Týden a měsíc", "Week and month")}</h3><p>{L("Krátké shrnutí: kolik výkonů, v jaké roli a kolik dnů na sále.", "A short summary: how many cases, in which role and how many days in theatre.")}</p></li>
+      <li><h3>{L("Milníky", "Milestones")}</h3><p>{L("Například 100. zapsaný výkon nebo 25. cholecystektomie jako operatér.", "For example your 100th logged case or your 25th cholecystectomy as operating surgeon.")}</p></li>
+      <li><h3>{L("Chirurgická cesta", "Surgical Journey")}</h3><p>{L("V jakých oblastech chirurgie máte zápisy a kolik různých výkonů.", "Which areas of surgery you have entries in and how many different procedures.")}</p></li>
     </ul>
-    <p class="honest">{L("Počet výkonů popisuje, co jste zaznamenali. Není měřítkem chirurgické kvality ani kvalifikace. Známá délka není celkový operační čas: započítává jen výkony, u kterých jste délku zapsali.", "Case counts describe what you recorded. They do not measure surgical quality or qualification. Known duration is not total operating time: it only counts cases where you entered a duration.")}</p>
-  </div>
-</section>
-
-<!-- JOURNEY & MILESTONES -->
-<section aria-labelledby="jr-title">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="label">{L("Chirurgická cesta a milníky", "Surgical Journey and milestones")}</p>
-      <h2 class="h2" id="jr-title">{L("Šíře vaší zkušenosti v čase.", "The breadth of your experience over time.")}</h2>
-      <p class="lead">{L("Chirurgická cesta ukazuje, v jakých oblastech a u kolika typů výkonů máte záznamy. Milníky připomínají okamžiky, které jste sami zaznamenali. Na konci roku vše shrne Můj rok na sále.", "Your Surgical Journey shows the areas and how many types of procedure you have records for. Milestones mark moments you recorded yourself. At the end of the year, My year in surgery brings it all together.")}</p>
-    </div>
-    <div class="journey-grid">
-      <figure class="reveal">
-        <svg class="jmap" viewBox="0 0 520 440" role="img" aria-label="{L('Mapa zaznamenané zkušenosti: čtyři oblasti. Hepatobiliární 4 typy výkonů, Břišní stěna 3, Traumatologie 2, Kolorektální 1 typ jen jako asistent. Ukázková data.', 'Map of recorded experience: four areas. Hepatobiliary 4 procedure types, Abdominal wall 3, Trauma 2, Colorectal 1 type as assistant only. Sample data.')}">
-          <line class="axis" x1="260" y1="70" x2="260" y2="370"/><line class="axis" x1="90" y1="220" x2="430" y2="220"/>
-          <circle class="ring" cx="260" cy="220" r="38"/>
-          <circle class="node n1" cx="260" cy="70" r="40"/><text x="260" y="70">4</text>
-          <circle class="node n2" cx="430" cy="220" r="33"/><text x="430" y="220">3</text>
-          <circle class="node n3" cx="260" cy="370" r="27"/><text x="260" y="370">2</text>
-          <circle class="node open n4" cx="90" cy="220" r="22"/><text class="node-open-t" x="90" y="220">1</text>
-          <text class="lbl" x="318" y="58" style="text-anchor:start">{L("Hepatobiliární", "Hepatobiliary")}</text><text class="lbl-s" x="318" y="78" style="text-anchor:start">{L("4 typy výkonů", "4 procedure types")}</text>
-          <text class="lbl" x="430" y="276">{L("Břišní stěna", "Abdominal wall")}</text><text class="lbl-s" x="430" y="296">{L("3 typy", "3 types")}</text>
-          <text class="lbl" x="316" y="362" style="text-anchor:start">{L("Traumatologie", "Trauma")}</text><text class="lbl-s" x="316" y="382" style="text-anchor:start">{L("2 typy", "2 types")}</text>
-          <text class="lbl" x="90" y="266">{L("Kolorektální", "Colorectal")}</text><text class="lbl-s" x="90" y="286">{L("jen jako asistent", "assistant only")}</text>
-        </svg>
-        <figcaption class="proto" style="justify-content:center;width:100%;margin-top:12px">{L("Chirurgická cesta · ukázková data", "Surgical Journey · sample data")}</figcaption>
-      </figure>
-      <div class="reveal">
-        <p class="label" style="margin-bottom:18px">{L("Milníky · ukázková data", "Milestones · sample data")}</p>
-        <ol class="timeline">
-          <li class="done"><strong class="num">100</strong><span><b>{L("zaznamenaných výkonů", "cases recorded")}</b>{L("listopad 2026", "November 2026")}</span></li>
-          <li class="done"><strong class="num">50</strong><span><b>{L("výkonů jako hlavní operatér", "cases as primary surgeon")}</b>{L("září 2026", "September 2026")}</span></li>
-          <li class="done"><strong class="num">25</strong><span><b>{L("Laparoskopická cholecystektomie jako hlavní operatér", "Laparoscopic cholecystectomy as primary surgeon")}</b>{L("duben 2026", "April 2026")}</span></li>
-        </ol>
-        <p class="body" style="margin-top:28px;font-size:15px">{L("Zaznamenaná zkušenost není ověřená odborná způsobilost. Chirurgická cesta nic nehodnotí, jen ukazuje, co jste zapsali.", "Recorded experience is not verified competence. Your Surgical Journey rates nothing; it only shows what you logged.")}</p>
-        <p class="avail" style="margin-top:16px">{L("Chirurgická cesta, milníky a Můj rok na sále jsou v betě", "Surgical Journey, milestones and My year in surgery are in the beta")}</p>
-      </div>
-    </div>
+    <p class="honest">{L("Čísla ukazují jen to, co jste sami zapsali. Nehodnotí kvalitu práce ani kvalifikaci.", "The numbers show only what you logged yourself. They do not rate the quality of your work or your qualification.")}</p>
   </div>
 </section>
 
 <!-- SHARE -->
-<section class="dark share" aria-labelledby="sh-title">
+<section class="share" aria-labelledby="sh-title">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="label">NextBlade Share</p>
-      <h2 class="h2" id="sh-title">{L("Když se chcete podělit.", "When you want to share.")}</h2>
-      <p class="lead">{L("Z týdenního či měsíčního přehledu, z milníku nebo z ročního shrnutí vytvoříte kartu pro Stories nebo Feed. Ve dvou stylech, Dark Signature a Light Editorial. Nic se nesdílí samo.", "Turn a weekly or monthly review, a milestone or your year into a card for Stories or Feed, in two styles: Dark Signature and Light Editorial. Nothing is ever shared automatically.")}</p>
+      <p class="label">{L("Sdílení", "Sharing")}</p>
+      <h2 class="h2" id="sh-title">{L("Když se chcete pochlubit.", "When you want to share.")}</h2>
+      <p class="lead">{L("Týden, měsíc nebo milník můžete uložit jako obrázek pro sociální sítě. Bez údajů o pacientech. Nic se nesdílí samo.", "Save a week, a month or a milestone as an image for social media. No patient details. Nothing is ever shared automatically.")}</p>
     </div>
     <div class="share-rail" role="list">
-      <figure class="story" role="listitem"><img src="{ASSET}share/week-dark-story-{LANG}.webp" width="640" height="1138" loading="lazy" decoding="async" alt="{L('Karta Můj týden na sále, styl Dark Signature, formát Stories: 12 zaznamenaných výkonů, 7 jako operatér, 20 h 15 min evidovaný čas. Ukázková data.', 'My week in theatre card, Dark Signature style, Stories format: 12 cases recorded, 7 as surgeon, 20 h 15 min recorded time. Sample data.')}"><figcaption><b>{L("Můj týden na sále", "My week in theatre")}</b>Dark Signature · Stories</figcaption></figure>
-      <figure class="feed" role="listitem"><img src="{ASSET}share/month-light-feed-{LANG}.webp" width="640" height="800" loading="lazy" decoding="async" alt="{L('Karta Můj měsíc na sále, styl Light Editorial, formát Feed: 47 zaznamenaných výkonů za říjen 2026. Ukázková data.', 'My month in theatre card, Light Editorial style, Feed format: 47 cases recorded in October 2026. Sample data.')}"><figcaption><b>{L("Můj měsíc na sále", "My month in theatre")}</b>Light Editorial · Feed</figcaption></figure>
-      <figure class="feed" role="listitem"><img src="{ASSET}share/milestone-dark-feed-{LANG}.webp" width="640" height="800" loading="lazy" decoding="async" alt="{L('Karta milníku 100 zaznamenaných výkonů, styl Dark Signature, formát Feed. Ukázková data.', 'Milestone card, 100 cases recorded, Dark Signature style, Feed format. Sample data.')}"><figcaption><b>{L("Osobní milník", "Personal milestone")}</b>Dark Signature · Feed</figcaption></figure>
-      <figure class="story" role="listitem"><img src="{ASSET}share/milestone-proc-light-story-{LANG}.webp" width="640" height="1138" loading="lazy" decoding="async" alt="{L('Karta milníku u konkrétního výkonu, styl Light Editorial, formát Stories. Ukázková data.', 'Procedure milestone card, Light Editorial style, Stories format. Sample data.')}"><figcaption><b>{L("Milník výkonu", "Procedure milestone")}</b>Light Editorial · Stories</figcaption></figure>
+      <figure class="story" role="listitem"><img src="{ASSET}share/week-dark-story-{LANG}.webp" width="640" height="1138" loading="lazy" decoding="async" alt="{L('Karta Můj týden na sále, tmavý styl, formát Stories: 12 zaznamenaných výkonů, 7 jako operatér, 20 h 15 min evidovaný čas. Ukázková data.', 'My week in theatre card, dark style, Stories format: 12 cases recorded, 7 as surgeon, 20 h 15 min recorded time. Sample data.')}"><figcaption><b>{L("Můj týden na sále", "My week in theatre")}</b></figcaption></figure>
+      <figure class="feed" role="listitem"><img src="{ASSET}share/month-light-feed-{LANG}.webp" width="640" height="800" loading="lazy" decoding="async" alt="{L('Karta Můj měsíc na sále, světlý styl: 47 zaznamenaných výkonů za říjen 2026. Ukázková data.', 'My month in theatre card, light style: 47 cases recorded in October 2026. Sample data.')}"><figcaption><b>{L("Můj měsíc na sále", "My month in theatre")}</b></figcaption></figure>
+      <figure class="feed" role="listitem"><img src="{ASSET}share/milestone-dark-feed-{LANG}.webp" width="640" height="800" loading="lazy" decoding="async" alt="{L('Karta milníku 100 zaznamenaných výkonů, tmavý styl. Ukázková data.', 'Milestone card, 100 cases recorded, dark style. Sample data.')}"><figcaption><b>{L("Osobní milník", "Personal milestone")}</b></figcaption></figure>
     </div>
     <div class="share-foot">
-      <p class="proto">{L("Skutečné exporty z aplikace · ukázková data", "Real exports from the app · sample data")}</p>
-      <p class="avail">{L("Sdílení karet je v betě", "Card sharing is in the beta")}</p>
+      <p class="proto">{L("Skutečné obrázky z aplikace · ukázková data", "Real images from the app · sample data")}</p>
     </div>
-  </div>
-</section>
-
-<!-- SMART HELPERS -->
-<section aria-labelledby="in-title">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="label">{L("Chytří pomocníci", "Smart helpers")}</p>
-      <h2 class="h2" id="in-title">{L("Chytré tam, kde šetří čas. Nic víc.", "Smart where it saves time. Nothing more.")}</h2>
-      <p class="lead">{L("Pomocné funkce běží jen ve vašem telefonu a nic neodesílají. Nikdy nedávají klinická doporučení.", "Helper features run only on your phone and send nothing anywhere. They never give clinical advice.")}</p>
-    </div>
-    <ul class="intel reveal">
-      <li><h3>{L("Vyhledávání výkonů", "Procedure search")}</h3><p>{L("Najde výkon podle názvu, zkratky nebo běžného označení, i když ho napíšete jinak než v katalogu.", "Finds a procedure by name, abbreviation or common shorthand, even if you write it differently from the catalogue.")}</p><span class="avail">{L("V betě", "In the beta")}</span></li>
-      <li><h3>{L("Okamžitá zpětná vazba", "Instant feedback")}</h3><p>{L("Po uložení výkonu jedna krátká věcná věta o vaší zaznamenané zkušenosti. Žádné hodnocení.", "After you save a case, one short factual sentence about your recorded experience. No ratings.")}</p><span class="avail">{L("V betě", "In the beta")}</span></li>
-      <li><h3>{L("Chytrá připomenutí", "Smart reminders")}</h3><p>{L("Volitelné připomenutí uzavřít den a týdenní přehled. Plánují se v telefonu a ve výchozím stavu neobsahují názvy výkonů.", "Optional reminders to close the day and for your weekly review. They are scheduled on the phone and by default contain no procedure names.")}</p><span class="avail">{L("V betě", "In the beta")}</span></li>
-    </ul>
   </div>
 </section>
 
@@ -574,17 +449,15 @@ def page() -> str:
     <div class="sec-head reveal">
       <p class="label">{L("Soukromí od návrhu", "Privacy by design")}</p>
       <h2 class="h2" id="pv-title">{L("Vaše data patří vám. A zůstávají u vás.", "Your data is yours. And it stays with you.")}</h2>
-      <p class="lead">{L("NextBlade je postavený local-first: deník je uložený ve vašem telefonu, ne na našem serveru.", "NextBlade is local-first: your logbook is stored on your phone, not on our server.")}</p>
+      <p class="lead">{L("Deník je uložený jen ve vašem telefonu, ne na našem serveru.", "Your logbook is stored only on your phone, not on our server.")}</p>
     </div>
     <ul class="priv-grid reveal">
-      <li><h3>{L("Data v telefonu", "Data on your phone")}</h3><p>{L("Beta nemá účet ani synchronizaci a nic neodesílá na server. Neobsahuje analytiku, reklamy ani externí AI.", "The beta has no account and no sync and sends nothing to any server. It contains no analytics, ads or external AI.")}</p></li>
-      <li><h3>{L("Bez identifikace pacientů", "No patient identifiers")}</h3><p>{L("O pacientovi lze zapsat jen věkovou skupinu, pohlaví a ASA. Pole pro jméno, rodné číslo ani číslo chorobopisu neexistuje a aplikace upozorní, když poznámka vypadá jako identifikátor.", "For patients, only the age band, sex and ASA can be recorded. There is no field for a name, national ID or record number, and the app warns you if a note looks like an identifier.")}</p></li>
-      <li><h3>{L("Záloha pod vaší kontrolou", "Backups in your hands")}</h3><p>{L("Zálohu vytváříte sami a sami rozhodnete, kam ji uložíte. Soubor zálohy není šifrovaný, uchovávejte ho proto soukromě a nesdílejte ho.", "You create backups yourself and choose where they go. The backup file is not encrypted, so keep it private and do not share it.")}</p></li>
-      <li><h3>{L("Systémová záloha telefonu", "Your phone's system backup")}</h3><p>{L("Pokud ji máte zapnutou, může obsahovat databázi aplikace. Její rozsah a šifrování určuje operační systém, ne NextBlade.", "If it is turned on, it may contain the app's database. Its scope and encryption are decided by the operating system, not by NextBlade.")}</p></li>
-      <li><h3>{L("Oznámení jen v telefonu", "Notifications stay on the phone")}</h3><p>{L("Připomenutí se plánují lokálně v telefonu a ve výchozím stavu neobsahují názvy výkonů.", "Reminders are scheduled locally on the phone and by default contain no procedure names.")}</p></li>
-      <li><h3>{L("Zámek a smazání", "Lock and delete")}</h3><p>{L("Aplikaci lze zamknout biometrií nebo kódem zařízení. Jedním krokem v Nastavení smažete celý deník z telefonu. Zálohy uložené mimo aplikaci smažte sami.", "Lock the app with biometrics or your device passcode. One step in Settings deletes the whole logbook from your phone. Delete any backups you saved elsewhere yourself.")}</p></li>
+      <li><h3>{L("Vše zůstává v telefonu", "Everything stays on your phone")}</h3><p>{L("Beta nemá účet ani synchronizaci a nic neposílá na server. Žádná analytika, reklamy ani externí AI.", "The beta has no account or sync and sends nothing to a server. No analytics, ads or external AI.")}</p></li>
+      <li><h3>{L("Žádné údaje o pacientech", "No patient details")}</h3><p>{L("Zapíšete jen věkovou skupinu, pohlaví a ASA. Pole pro jméno nebo rodné číslo neexistuje a aplikace upozorní, když poznámka vypadá jako identifikátor.", "You record only age band, sex and ASA. There is no field for a name or ID number, and the app warns you if a note looks like an identifier.")}</p></li>
+      <li><h3>{L("Záloha je na vás", "Backups are up to you")}</h3><p>{L("Zálohu vytvoříte sami a sami rozhodnete, kam ji uložíte. Soubor není šifrovaný, nesdílejte ho. Systémová záloha telefonu může databázi aplikace obsahovat podle nastavení telefonu.", "You create backups yourself and choose where they go. The file is not encrypted, so do not share it. Your phone's system backup may include the app's database, depending on your phone settings.")}</p></li>
+      <li><h3>{L("Zámek a smazání", "Lock and delete")}</h3><p>{L("Aplikaci zamknete otiskem, obličejem nebo kódem. Jedním krokem v Nastavení smažete celý deník.", "Lock the app with fingerprint, face or passcode. One step in Settings deletes the whole logbook.")}</p></li>
     </ul>
-    <p class="fine">{L("Tento web nepoužívá analytiku ani cookies a písma načítá z vlastního serveru. Údaje z formuláře pro přístup k betě zpracovává služba Formspree a používáme je jen ke komunikaci o betě. Pokud nám posíláte zpětnou vazbu nebo snímky obrazovky, nepřikládejte údaje o pacientech ani soubory záloh. NextBlade slouží k osobnímu vzdělávání a dokumentaci. Není zdravotnickým prostředkem, nenahrazuje oficiální logbook a nehodnotí chirurgickou způsobilost.", "This website uses no analytics or cookies and serves its fonts itself. Details from the beta access form are processed by Formspree and used only to contact you about the beta. If you send feedback or screenshots, please leave out patient details and backup files. NextBlade is for personal education and documentation. It is not a medical device, does not replace an official logbook and does not assess surgical competence.")}</p>
+    <p class="fine">{L("Tento web nepoužívá analytiku ani cookies. Údaje z formuláře zpracovává služba Formspree a použijeme je jen ke komunikaci o betě. Do zpětné vazby ani snímků obrazovky nepřikládejte údaje o pacientech ani zálohy. NextBlade slouží k osobnímu vzdělávání. Není zdravotnický prostředek a nenahrazuje oficiální logbook.", "This website uses no analytics or cookies. Form details are processed by Formspree and used only to contact you about the beta. Leave patient details and backups out of feedback and screenshots. NextBlade is for personal education. It is not a medical device and does not replace an official logbook.")}</p>
   </div>
 </section>
 
@@ -594,20 +467,16 @@ def page() -> str:
     <div class="reveal" style="display:grid;gap:24px;align-content:start">
       <p class="label">{L("Pro kliniky a nemocnice", "For clinics and hospitals")}</p>
       <h2 class="h2" id="cl-title">{L("Profesní benefit, který lékaři skutečně používají.", "A professional benefit doctors actually use.")}</h2>
-      <p class="lead">{L("NextBlade může být součástí péče o profesní rozvoj vašich chirurgů, zejména těch na začátku kariéry. Data zůstávají každému lékaři.", "NextBlade can be part of how you support your surgeons' professional development, especially early in their careers. The data stays with each doctor.")}</p>
-      <ul class="audience">
-        <li>{L("Chirurgická oddělení", "Surgical departments")}</li><li>{L("Traumatologie", "Trauma units")}</li><li>{L("Chirurgické kliniky", "Surgical clinics")}</li><li>{L("Nemocnice a skupiny", "Hospitals and groups")}</li><li>{L("Vzdělávací instituce", "Training institutions")}</li>
-      </ul>
+      <p class="lead">{L("Nabídněte NextBlade svým chirurgům jako podporu profesního rozvoje. Data zůstávají každému lékaři.", "Offer NextBlade to your surgeons to support their professional development. The data stays with each doctor.")}</p>
       <div class="ctas" style="margin-top:8px"><a class="btn btn-primary" href="mailto:hello@nextblade.app?subject={L('NextBlade%20pro%20kliniky', 'NextBlade%20for%20clinics')}">{L("Domluvit spolupráci", "Talk to us")}{ICON_ARROW}</a></div>
     </div>
     <div class="reveal">
       <ul class="promise">
-        <li><h3>{L("Podpora profesního rozvoje", "Support for professional development")}</h3><p>{L("Osobní reflexe a příprava jako přirozená součást práce.", "Personal reflection and preparation as a natural part of the work.")}</p></li>
-        <li><h3>{L("Mladí chirurgové", "Surgeons in training")}</h3><p>{L("Přehled o vlastní zaznamenané zkušenosti v průběhu vzdělávání.", "An overview of their own recorded experience throughout training.")}</p></li>
-        <li><h3>{L("Kontinuita vzdělávání", "Continuity of learning")}</h3><p>{L("Zkušenost z jednoho výkonu se přenáší do přípravy na další.", "What they learn from one case carries into preparing for the next.")}</p></li>
-        <li><h3>{L("Moderní pracoviště", "A modern workplace")}</h3><p>{L("Kvalitní nástroj jako součást atraktivity zaměstnavatele.", "A well-made tool as part of what makes an employer attractive.")}</p></li>
+        <li><h3>{L("Pro chirurgy v přípravě", "For surgeons in training")}</h3><p>{L("Přehled o vlastních výkonech během celého vzdělávání.", "An overview of their own cases throughout training.")}</p></li>
+        <li><h3>{L("Příprava a reflexe", "Preparation and reflection")}</h3><p>{L("Co se naučí u jednoho výkonu, mají připravené na příště.", "What they learn from one case is ready for the next.")}</p></li>
+        <li><h3>{L("Benefit pro zaměstnance", "A benefit for staff")}</h3><p>{L("Moderní nástroj, který lékaři skutečně používají.", "A modern tool doctors actually use.")}</p></li>
       </ul>
-      <p class="not-promise"><b>{L("Co nenabízíme:", "What we do not offer:")}</b> {L("manažerský přehled, centrální přístup k osobním datům lékařů ani napojení na nemocniční systémy. Podmínky spolupráce řešíme individuálně.", "a management dashboard, central access to doctors' personal data or integration with hospital systems. Terms are agreed individually.")}</p>
+      <p class="not-promise"><b>{L("Co nenabízíme:", "What we do not offer:")}</b> {L("přehled pro vedení, přístup k datům lékařů ani napojení na nemocniční systém.", "a management dashboard, access to doctors' data or integration with hospital systems.")}</p>
     </div>
   </div>
 </section>
@@ -618,14 +487,13 @@ def page() -> str:
     <div class="sec-head reveal">
       <p class="label">{L("Přístup", "Access")}</p>
       <h2 class="h2" id="ac-title">{L("Vyzkoušejte NextBlade v betě.", "Try NextBlade in the beta.")}</h2>
-      <p class="lead">{L("Betu testuje malá skupina chirurgů. Je zdarma a vaše zpětná vazba přímo ovlivní, co postavíme dál.", "A small group of surgeons is testing the beta. It is free, and your feedback directly shapes what we build next.")}</p>
+      <p class="lead">{L("Betu testuje malá skupina chirurgů. Je zdarma a vaše zpětná vazba rozhodne, co postavíme dál.", "A small group of surgeons is testing the beta. It is free, and your feedback decides what we build next.")}</p>
     </div>
     <div class="access-grid">
       <div class="reveal">
         <ul class="platforms">
           <li><b>Android</b><span>{L("Uzavřená beta, verze 0.2.0. Stažení je chráněné heslem, které dostanou testeři.", "Closed beta, version 0.2.0. The download is password protected; testers receive the password.")}</span></li>
           <li><b>iPhone</b><span>{L("Zatím není k dispozici. Pokud o něj máte zájem, uveďte to ve formuláři.", "Not available yet. If you would like it, say so in the form.")}</span></li>
-          <li><b>{L("Novinky ve verzi 0.2.0", "New in 0.2.0")}</b><span>{L("Nový vzhled Signature s logem Signature Blade, obrazovka Dnes, Momentum, týdenní a měsíční přehledy, milníky, Chirurgická cesta, Můj rok na sále, Příprava v Playbooku, osobní zdroje a sdílení karet.", "The new Signature look with the Signature Blade logo, the Today screen, Momentum, weekly and monthly reviews, milestones, Surgical Journey, My year in surgery, Prepare in the Playbook, personal sources and card sharing.")}</span></li>
         </ul>
         <ol class="steps">
           <li>{L("Požádejte o přístup formulářem. Heslo ke stažení posíláme testerům e-mailem.", "Request access with the form. We email the download password to testers.")}</li>
@@ -669,12 +537,10 @@ def page() -> str:
   <div class="wrap">
     <div class="sec-head"><p class="label">FAQ</p><h2 class="h2" id="faq-title">{L("Časté otázky", "Frequently asked questions")}</h2></div>
     <div class="faq-list">
-      <details><summary>{L("Na kterých telefonech NextBlade funguje?", "Which phones does NextBlade run on?")}</summary><p>{L("Testovací verze je zatím jen pro Android. Verzi pro iPhone připravujeme.", "The test version is Android only for now. An iPhone version is in preparation.")}</p></details>
-      <details><summary>{L("Potřebuji účet?", "Do I need an account?")}</summary><p>{L("Ne. Beta nepotřebuje účet a záznamy ukládá jen ve vašem telefonu. Pro přechod na jiný telefon použijte zálohu.", "No. The beta needs no account and stores your records only on your phone. Use a backup to move to another phone.")}</p></details>
-      <details><summary>{L("Nahrazuje NextBlade oficiální logbook?", "Does it replace an official logbook?")}</summary><p>{L("Ne. NextBlade je osobní deník pro vaše vlastní vzdělávání a funguje vedle oficiálních logbooků.", "No. NextBlade is a personal log for your own learning and works alongside official logbooks.")}</p></details>
-      <details><summary>{L("Je NextBlade zdravotnický prostředek?", "Is NextBlade a medical device?")}</summary><p>{L("Ne. Nedává klinická doporučení a nehodnotí vaši způsobilost. Playbook obsahuje jen to, co do něj sami napíšete.", "No. It gives no clinical recommendations and does not assess your competence. The Playbook contains only what you write in it.")}</p></details>
-      <details><summary>{L("Které obory podporuje?", "Which specialties does it support?")}</summary><p>{L("Katalog výkonů zatím pokrývá hlavně všeobecnou chirurgii a traumatologii s ortopedií. Vlastní výkony si můžete přidat.", "The procedure catalogue currently covers mainly general surgery and trauma and orthopaedics. You can add your own procedures.")}</p></details>
-      <details><summary>{L("Kolik to stojí?", "What does it cost?")}</summary><p>{L("Beta je zdarma. Ceny pro veřejnou verzi oznámíme později.", "The beta is free. Pricing for the public version will be announced later.")}</p></details>
+      <details><summary>{L("Potřebuji účet?", "Do I need an account?")}</summary><p>{L("Ne. Záznamy jsou jen ve vašem telefonu. Na nový telefon je přenesete zálohou.", "No. Your records stay only on your phone. Move them to a new phone with a backup.")}</p></details>
+      <details><summary>{L("Nahrazuje NextBlade oficiální logbook?", "Does it replace an official logbook?")}</summary><p>{L("Ne. Je to osobní deník vedle oficiálního logbooku. Není zdravotnický prostředek a nedává klinická doporučení.", "No. It is a personal log alongside your official logbook. It is not a medical device and gives no clinical advice.")}</p></details>
+      <details><summary>{L("Které obory podporuje?", "Which specialties does it support?")}</summary><p>{L("Katalog výkonů zatím pokrývá hlavně všeobecnou chirurgii, traumatologii a ortopedii. Vlastní výkony si můžete přidat.", "The procedure catalogue mainly covers general surgery, trauma and orthopaedics for now. You can add your own procedures.")}</p></details>
+      <details><summary>{L("Kolik to stojí?", "What does it cost?")}</summary><p>{L("Beta je zdarma. Cenu veřejné verze oznámíme později.", "The beta is free. Pricing for the public version will be announced later.")}</p></details>
     </div>
   </div>
 </section>

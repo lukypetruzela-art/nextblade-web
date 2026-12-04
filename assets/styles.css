@@ -310,6 +310,10 @@ section { padding: var(--section) 0; position: relative; }
 .share-rail figcaption { font-size: 13px; color: var(--d-muted); }
 .share-rail figcaption b { color: var(--d-text); font-weight: 500; display: block; font-size: 15px; }
 @media (min-width: 1240px) { .share-rail { justify-content: center; overflow: visible; } }
+.share:not(.dark) .share-rail figcaption { color: var(--muted); }
+.share:not(.dark) .share-rail figcaption b { color: var(--ink); }
+.share:not(.dark) .share-rail img { box-shadow: 0 30px 60px -30px rgba(12,59,53,.35); }
+.triplet.two { grid-template-columns: repeat(2, 1fr); }
 .share-foot { display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center; margin-top: 24px; }
 
 /* ------------------------------------------------------------------ Intelligence */

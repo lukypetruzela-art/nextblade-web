@@ -70,7 +70,7 @@
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <h1 id="hero-title"><span class="label hero-kicker">Surgical logbook and personal Playbook for surgeons</span>Every case,<br><em>a little better.</em></h1>
-      <p class="lead"><strong>Your cases. Your experience. Your growth.</strong> Log each case and your role, prepare with your own Playbook and watch your recorded experience build up over time.</p>
+      <p class="lead"><strong>Your cases. Your experience.</strong> Log every case and your role, prepare with your own notes and see how much you have done.</p>
       <div class="ctas">
         <a class="btn btn-primary" href="#pristup">Get beta access<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-ghost" href="#produkt">See how it works</a>
@@ -92,10 +92,9 @@
       <h2 class="h2" id="pos-title">Your personal logbook. Not a hospital system.</h2>
     </div>
     <ul class="is-not reveal">
-      <li class="yes"><span>It is</span><span>A private space where a surgeon records cases, prepares and reflects on their own work.</span></li>
-      <li><span>It is not</span><span>A hospital information system or medical record. It has no fields that identify patients.</span></li>
-      <li><span>It is not</span><span>A competence assessment. Case counts describe what you recorded, not the quality of your work.</span></li>
-      <li><span>It is not</span><span>Clinical decision support. It gives no patient-care advice and does not replace professional guidelines.</span></li>
+      <li class="yes"><span>It is</span><span>A private logbook on your phone: what you operated on, in which role and what you want to take from it.</span></li>
+      <li><span>It is not</span><span>A hospital system or medical record. It has no fields for patient details.</span></li>
+      <li><span>It is not</span><span>A rating or an adviser. It does not judge the quality of your work or give clinical advice.</span></li>
     </ul>
   </div>
 </section>
@@ -105,28 +104,27 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <p class="label">Product</p>
-      <h2 class="h2" id="cycle-title">One day in theatre. A whole career in context.</h2>
-      <p class="lead">NextBlade is more than a list of cases. It is there before the operation, right after it, at the end of the day and over the years.</p>
+      <h2 class="h2" id="cycle-title">How you use it during the day.</h2>
+      <p class="lead">Prepare before the case, log it afterwards, see the whole day in the evening. Everything on this page is in beta 0.2.0.</p>
     </div>
-    <nav class="cycle-index" aria-label="Four moments">
+    <nav class="cycle-index" aria-label="During the day">
       <span class="progress" aria-hidden="true"></span>
       <a href="#pred"><span>01</span><strong>Before the case</strong></a>
       <a href="#po"><span>02</span><strong>After the case</strong></a>
       <a href="#vecer"><span>03</span><strong>End of the day</strong></a>
-      <a href="#kariera"><span>04</span><strong>Across your career</strong></a>
+      <a href="#pokrok"><span>04</span><strong>Over time</strong></a>
     </nav>
 
     <article class="stage" id="pred" aria-labelledby="st1">
-      <div class="stage-copy reveal">
+      <div class="stage-copy reveal" id="playbook">
         <p class="k">01</p>
-        <h3 id="st1">Before the case: your own preparation</h3>
-        <p class="body">Open your Playbook for the procedure and go through your personal checklist, today's goal and your latest reflection. You wrote all of it; NextBlade adds nothing of its own.</p>
+        <h3 id="st1">Before the case: your Playbook</h3>
+        <p class="body">For each procedure you keep your own notes: approach, pitfalls, a checklist and a goal for next time. Before the operation you open them on one screen. It holds only what you write.</p>
         <ul class="facts">
-          <li>Your own preparation steps and checklist</li>
-          <li>A personal goal for the next case</li>
-          <li>Earlier reflections on the same procedure</li>
+          <li>Your own checklist and goal for next time</li>
+          <li>Your earlier notes on the same procedure</li>
+          <li>Saved links to professional sources</li>
         </ul>
-        <p class="avail">Playbook and Prepare with checklist are in the beta</p>
       </div>
       <figure class="stage-shot"><div class="phone" role="img" aria-label="Prepare screen: personal checklist, my goal and latest reflection for laparoscopic cholecystectomy. Illustration, sample data."><div class="scr"><div class="app" aria-hidden="true"><div class="sb"><span>9:41</span><i></i></div><div class="bd"><div class="crumb" style="text-align:center">Prepare · optional</div><div class="pt" style="margin-top:calc(10 * var(--u))">Laparoscopic cholecystectomy</div><div class="note">Your personal notes. Not clinical guidance.</div><div class="sl">My checklist<em style="color:#5C6B67">2 of 4</em></div><div class="cb"><i class="on"></i>Instruments and camera ready</div><div class="cb"><i class="on"></i>Patient and table position</div><div class="cb"><i class=""></i>Check the trocar set</div><div class="cb"><i class=""></i>Agree on assistance</div><div class="sl" style="border:0;padding-top:calc(18 * var(--u))">My goal<span></span></div><div class="goal">Set up trocars faster; take time with the table position.</div><div class="sl" style="border:0;padding-top:calc(16 * var(--u))">Latest reflection · today<span></span></div><div class="quote">“Next time adjust the table earlier and check the camera before the incision.”</div><div class="cta out">Done</div></div></div></div></div><figcaption class="proto">Prepare · sample data</figcaption></figure>
     </article>
@@ -134,15 +132,13 @@
     <article class="stage" id="po" aria-labelledby="st2">
       <div class="stage-copy reveal">
         <p class="k">02</p>
-        <h3 id="st2">After the case: a quick log</h3>
-        <p class="body">For a favourite procedure, tap its row and confirm. Your role and approach are pre-filled from your last case of the same procedure and the date is today. Add the duration or a reflection only if you want to.</p>
+        <h3 id="st2">After the case: logged in a few taps</h3>
+        <p class="body">Pick the procedure and confirm. Your role is pre-filled from last time and the date is today. Add the duration or a note only if you want to. Every entry is then in your Logbook.</p>
         <ul class="facts">
-          <li>Six roles, from primary surgeon to observer</li>
-          <li>Date: today, yesterday or another day</li>
-          <li>Duration is optional</li>
-          <li>Detailed entry and optional reflection</li>
+          <li>Find a procedure by its abbreviation too</li>
+          <li>Duration and note are optional</li>
+          <li>Logbook with search and CSV export</li>
         </ul>
-        <p class="avail">Quick log is in the beta</p>
       </div>
       <figure class="stage-shot"><div class="phone" role="img" aria-label="Quick log: the Review and save sheet with role Primary surgeon, date Today, optional duration and the Save case button. Illustration, sample data."><div class="scr"><div class="app" aria-hidden="true"><div class="h1"><svg class="gl" viewBox="0 0 280 120" aria-hidden="true"><path d="M0 112 C 90 104, 170 70, 290 6" stroke-width="1.4" opacity=".55"/><path d="M30 120 C 120 116, 200 86, 290 34" stroke-width="1" opacity=".22"/></svg><div class="sb"><span>9:41</span><i></i></div><div class="br"><img src="assets/logo-symbol.svg" alt="">NextBlade<span class="gear"></span></div><div class="dt">Thursday, 3 December</div><div class="gr">Good evening, <em>Tom</em></div></div><div class="bd"><div class="ctx">19 outcome checks waiting<span class="ch"></span></div><div class="sl">Quick log</div><div class="row"><span class="nd"></span><div><b>Cholecystectomy</b><small>Laparoscopic</small></div><span class="al">LCHE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Appendectomy</b><small>Laparoscopic</small></div><span class="al">LAPE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Inguinal hernia</b><small>Lichtenstein</small></div><span class="al">IHR</span><span class="ch"></span></div><div class="sl">Today · 2<em>Close the day</em></div><div class="row"><span class="dot"></span><div><b>Cholecystectomy</b><small>Primary surgeon · 62 min</small></div><span></span><span class="ch"></span></div><div class="row"><span class="dot"></span><div><b>Inguinal hernia</b><small>Primary surgeon · 48 min</small></div><span></span><span class="ch"></span></div><div class="cta">Log case<span class="plus"></span></div></div><div class="tabs"><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Today</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Logbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Progress</span></div><div class="dim"></div><div class="sheet"><div class="grab"></div><div class="per">Review and save</div><div class="pt" style="margin-top:calc(6 * var(--u))">Cholecystectomy</div><div class="note" style="margin:calc(2 * var(--u)) 0 calc(8 * var(--u))">Laparoscopic</div><div class="per">Your role</div><div class="seg"><span class="on">Primary surgeon</span><span>Assistant</span></div><div class="note" style="margin:0">Pre-filled from your last case.</div><div class="kv"><span class="per">Date</span><b>3 Dec 2026</b></div><div class="pills" style="margin-top:calc(8 * var(--u))"><span class="on">Today</span><span>Yesterday</span><span>Other</span></div><div class="kv"><span class="per">Duration (optional)</span><b>— min</b></div><div class="cta">Save case</div><div class="link">Detailed entry</div></div></div></div></div><figcaption class="proto">Quick log · sample data</figcaption></figure>
     </article>
@@ -150,188 +146,67 @@
     <article class="stage" id="vecer" aria-labelledby="st3">
       <div class="stage-copy reveal">
         <p class="k">03</p>
-        <h3 id="st3">End of the day: a calm close</h3>
-        <p class="body">In the evening you see what you recorded today and can close the day if you wish. No guilt reminders, no red days.</p>
+        <h3 id="st3">End of the day: what you operated on today</h3>
+        <p class="body">In the evening you see all of today's cases together. If you like, close the day and add a short note. No guilt for days without entries.</p>
         <ul class="facts">
-          <li>Today's entries in one place</li>
-          <li>Optional Close the day</li>
-          <li>Optional reminder, off by default</li>
-          <li>Light and dark appearance</li>
+          <li>Today's cases on one screen</li>
+          <li>Reminders only if you turn them on</li>
         </ul>
-        <p class="avail">The Today screen and Close the day are in the beta</p>
       </div>
       <figure class="stage-shot"><div class="phone" role="img" aria-label="Today screen in dark appearance with two cases today and the Close the day link. Illustration, sample data."><div class="scr"><div class="app dk" aria-hidden="true"><div class="h1"><svg class="gl" viewBox="0 0 280 120" aria-hidden="true"><path d="M0 112 C 90 104, 170 70, 290 6" stroke-width="1.4" opacity=".55"/><path d="M30 120 C 120 116, 200 86, 290 34" stroke-width="1" opacity=".22"/></svg><div class="sb"><span>9:41</span><i></i></div><div class="br"><img src="assets/logo-symbol.svg" alt="">NextBlade<span class="gear"></span></div><div class="dt">Thursday, 3 December</div><div class="gr">Good evening, <em>Tom</em></div></div><div class="bd"><div class="ctx">19 outcome checks waiting<span class="ch"></span></div><div class="sl">Quick log</div><div class="row"><span class="nd"></span><div><b>Cholecystectomy</b><small>Laparoscopic</small></div><span class="al">LCHE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Appendectomy</b><small>Laparoscopic</small></div><span class="al">LAPE</span><span class="ch"></span></div><div class="row"><span class="nd"></span><div><b>Inguinal hernia</b><small>Lichtenstein</small></div><span class="al">IHR</span><span class="ch"></span></div><div class="sl">Today · 2<em>Close the day</em></div><div class="row"><span class="dot"></span><div><b>Cholecystectomy</b><small>Primary surgeon · 62 min</small></div><span></span><span class="ch"></span></div><div class="row"><span class="dot"></span><div><b>Inguinal hernia</b><small>Primary surgeon · 48 min</small></div><span></span><span class="ch"></span></div><div class="cta">Log case<span class="plus"></span></div></div><div class="tabs"><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Today</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Logbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Progress</span></div></div></div></div><figcaption class="proto">Today, dark · sample data</figcaption></figure>
     </article>
-
-    <article class="stage" id="kariera" aria-labelledby="st4">
-      <div class="stage-copy reveal">
-        <p class="k">04</p>
-        <h3 id="st4">Across your career: an overview that makes sense</h3>
-        <p class="body">Progress shows a clearly labelled period, how many cases you recorded, how many as primary surgeon and the rhythm of your work in Momentum. From there you reach weekly and monthly reviews, milestones and your Surgical Journey.</p>
-        <ul class="facts">
-          <li>The period is always stated</li>
-          <li>Missing durations stay visible</li>
-          <li>No scores, streaks or comparisons</li>
-        </ul>
-        <p class="avail">Progress, Momentum and reviews are in the beta</p>
-      </div>
-      <figure class="stage-shot"><div class="phone" role="img" aria-label="Progress screen: 23 cases recorded since 14 September 2026, 18 as primary surgeon, 12 weeks of Momentum and links to reviews, milestones, Surgical Journey and personal goals. Illustration, sample data."><div class="scr"><div class="app" aria-hidden="true"><div class="sb"><span>9:41</span><i></i></div><div class="bd"><div class="ttl">Progress</div><div class="per">14 Sep 2026 to today</div><div class="bign"><strong class="num">23</strong><span>cases recorded</span></div><div class="prim"><b>18</b> as primary surgeon</div><div class="trip"><div><strong class="num">16</strong>days with cases</div><div><strong class="num">11</strong>weeks with cases</div><div><strong class="num">16 h 41</strong>known duration, 21 of 23 cases</div></div><div class="sl" style="border:0">Momentum · 12 weeks<em>Open</em></div><div class="mini"><div class="wk"><i></i><i class="a"></i><i></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i class="b"></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i></i><i class="a"></i><i></i><i class="a"></i><i></i></div><div class="wk"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i class="b"></i><i></i><i></i><i class="a"></i><i></i><i></i></div><div class="wk"><i class="a"></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i class="b"></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i></i><i class="a"></i><i></i><i></i><i class="b"></i></div><div class="wk"><i></i><i class="a"></i><i></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i class="b"></i><i></i><i></i><i></i><i></i></div><div class="wk"><i></i><i></i><i></i><i></i><i class="b"></i><i class="a"></i><i></i></div><div class="wk"><i class="b"></i><i class="a"></i><i></i><i class="t"></i><i class="f"></i><i class="f"></i><i class="f"></i></div></div><div style="border-top:1px solid #D9DFDC"></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg><div><b>Weekly and monthly review</b></div><span class="al" style="font-family:var(--font-body);letter-spacing:0;font-size:calc(12 * var(--u))">23–29 Nov</span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M6 21V4"/><path d="M6 4h11l-2 4 2 4H6"/></svg><div><b>Milestones</b></div><span class="al" style="font-family:var(--font-body);letter-spacing:0;font-size:calc(12 * var(--u))">100 cases</span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><div><b>Surgical Journey</b></div><span class="al" style="font-family:var(--font-body);letter-spacing:0;font-size:calc(12 * var(--u))"></span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><div><b>Personal goals</b></div><span class="al" style="font-family:var(--font-body);letter-spacing:0;font-size:calc(12 * var(--u))">1 active</span><span class="ch"></span></div></div><div class="tabs"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Today</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Logbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Progress</span></div></div></div></div><figcaption class="proto">Progress · sample data</figcaption></figure>
-    </article>
   </div>
 </section>
 
-<!-- LOGBOOK -->
-<section aria-labelledby="log-title" style="background:#EDF1EE">
-  <div class="wrap split rev">
-    <div class="split-copy reveal">
-      <p class="label">Logbook</p>
-      <h2 class="h2" id="log-title">Your professional history, at a glance.</h2>
-      <p class="lead">Every entry holds the procedure, your exact role, the date and the duration. Find it by search or filter and return to the reflection you wrote.</p>
-      <ul class="facts">
-        <li>Precise roles, such as Primary surgeon, supervised</li>
-        <li>Search and filters by role and reflection</li>
-        <li>Outcome checks after 14 and 30 days</li>
-        <li>Portfolio summary as CSV or HTML</li>
-      </ul>
-      <p class="avail">The Logbook is in the beta</p>
-    </div>
-    <figure class="split-shot"><div class="phone" role="img" aria-label="Logbook screen: search, filters All, Primary surgeon, Assistant and Reflection, outcome checks and cases grouped by day. Illustration, sample data."><div class="scr"><div class="app" aria-hidden="true"><div class="sb"><span>9:41</span><i></i></div><div class="bd"><div class="ttl">Logbook</div><div class="search">Search cases</div><div class="chips"><span class="on">All</span><span>Primary surgeon</span><span>Assistant</span><span>Reflection</span></div><div class="row"><span class="dot"></span><div><b>Outcome checks</b></div><span class="al">19</span><span class="ch"></span></div><div class="sl">Today<em style="color:#5C6B67">Thu 3 Dec</em></div><div class="row"><span class="dot"></span><div><b>Laparoscopic cholecystectomy</b><small>Primary surgeon · 62 min · Reflection</small></div><span></span><span class="ch"></span></div><div class="row"><span class="dot"></span><div><b>Inguinal hernia – Lichtenstein</b><small>Primary surgeon · 48 min</small></div><span></span><span class="ch"></span></div><div class="sl">Yesterday<em style="color:#5C6B67">Wed 2 Dec</em></div><div class="row"><span class="dot"></span><div><b>Ankle fracture ORIF</b><small>Primary surgeon · 95 min · Reflection</small></div><span></span><span class="ch"></span></div><div class="row"><span class="dot o"></span><div><b>Laparoscopic appendectomy</b><small>Assistant · 35 min</small></div><span></span><span class="ch"></span></div><div class="sl">Mon<em style="color:#5C6B67">30. 11.</em></div><div class="row"><span class="dot o"></span><div><b>Wound revision</b><small>Assistant · duration not recorded</small></div><span></span><span class="ch"></span></div></div><div class="tabs"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Today</span><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Logbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Progress</span></div></div></div></div><figcaption class="proto">Logbook · sample data</figcaption></figure>
-  </div>
-</section>
-
-<!-- PLAYBOOK -->
-<section class="playbook" id="playbook" aria-labelledby="pb-title">
-  <div class="wrap">
-    <div class="split">
-      <div class="split-copy reveal">
-        <p class="label">Playbook</p>
-        <h2 class="h2" id="pb-title">Your experience, ready for the next case.</h2>
-        <p class="pb-quote">Not a database of procedures. <span>Your personal workspace</span> for each one.</p>
-        <p class="note-line">Your Playbook holds only what you write in it. NextBlade does not generate operative instructions or clinical guidance.</p>
-      </div>
-      <div class="shots-col">
-        <div class="two-phones">
-          <div class="phone" role="img" aria-label="Procedure hub for laparoscopic cholecystectomy: 45 recorded, 38 as primary surgeon, a Prepare button, My Playbook, Reflections, Sources and Logbook history. Illustration, sample data."><div class="scr"><div class="app" aria-hidden="true"><div class="sb"><span>9:41</span><i></i></div><div class="bd"><div class="crumb">General surgery · Lap chole</div><div class="pt">Laparoscopic cholecystectomy</div><div class="trip" style="margin-top:calc(14 * var(--u))"><div><strong class="num">45</strong>recorded</div><div><strong class="num">38</strong>as primary surgeon</div><div><strong>today</strong>last case</div></div><div class="primary">Prepare<span>&rarr;</span></div><div class="note" style="margin-top:0">Focused mode: your checklist, goal and latest reflection. Optional.</div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg><div><b>My Playbook</b><small>4 checklist items</small></div><span></span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg><div><b>Reflections</b><small>3 · latest today</small></div><span></span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1"/><path d="M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg><div><b>Sources</b><small>2 personal links</small></div><span></span><span class="ch"></span></div><div class="row"><svg class="ico" viewBox="0 0 24 24"><path d="M8 7h12M8 12h12M8 17h12M4 7h.01M4 12h.01M4 17h.01"/></svg><div><b>History in your Logbook</b><small>45 entries</small></div><span></span><span class="ch"></span></div></div><div class="tabs"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Today</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg>Logbook</span><span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0z"/><path d="M21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Playbook</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>Progress</span></div></div></div></div>
-          <div class="phone" role="img" aria-label="Prepare: checklist, goal and latest reflection. Illustration, sample data."><div class="scr"><div class="app" aria-hidden="true"><div class="sb"><span>9:41</span><i></i></div><div class="bd"><div class="crumb" style="text-align:center">Prepare · optional</div><div class="pt" style="margin-top:calc(10 * var(--u))">Laparoscopic cholecystectomy</div><div class="note">Your personal notes. Not clinical guidance.</div><div class="sl">My checklist<em style="color:#5C6B67">2 of 4</em></div><div class="cb"><i class="on"></i>Instruments and camera ready</div><div class="cb"><i class="on"></i>Patient and table position</div><div class="cb"><i class=""></i>Check the trocar set</div><div class="cb"><i class=""></i>Agree on assistance</div><div class="sl" style="border:0;padding-top:calc(18 * var(--u))">My goal<span></span></div><div class="goal">Set up trocars faster; take time with the table position.</div><div class="sl" style="border:0;padding-top:calc(16 * var(--u))">Latest reflection · today<span></span></div><div class="quote">“Next time adjust the table earlier and check the camera before the incision.”</div><div class="cta out">Done</div></div></div></div></div>
-        </div>
-        <p class="proto">Procedure hub and Prepare · sample data</p>
-      </div>
-    </div>
-    <div class="pb-cols reveal">
-      <div><h3>Notes and steps</h3><p>Your own approach, pitfalls and preparation checklist, the way you work.</p></div>
-      <div><h3>Goals and reflections</h3><p>A personal goal for next time and your earlier reflections on the same procedure.</p></div>
-      <div><h3>Personal sources</h3><p>Links to professional sources you save yourself. They stay on your phone.</p></div>
-    </div>
-    <p class="avail" style="margin-top:24px">Playbook, procedure hub, Prepare with checklist and personal sources are in the beta</p>
-  </div>
-</section>
-
-<!-- PROGRESS & MOMENTUM -->
+<!-- PROGRESS -->
 <section class="dark deep" id="pokrok" aria-labelledby="pk-title">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="label">Progress and Momentum</p>
-      <h2 class="h2" id="pk-title">See your experience build up.</h2>
-      <p class="lead">Precise numbers with a clearly stated period, and the rhythm of your work over the last twelve weeks. No scores, no comparison with others.</p>
+      <p class="label">04 · Progress over time</p>
+      <h2 class="h2" id="pk-title">How much you have done.</h2>
+      <p class="lead">The Progress screen shows how many cases you have logged, how many as the operating surgeon and how that grows over time. No scores, no comparison with colleagues.</p>
     </div>
     <div class="pk-grid">
       <div class="reveal">
         <p class="pk-period">14 Sep 2026 to today · sample data</p>
-        <p class="pk-numeral"><strong class="num">23</strong><span>cases recorded</span></p>
-        <p class="pk-primary"><b class="num">18</b> as primary surgeon</p>
-        <div class="triplet">
-          <div><strong class="num">16</strong><span>days with cases</span></div>
-          <div><strong class="num">11</strong><span>weeks with cases</span></div>
-          <div><strong class="num">16 h 41</strong><span>known duration, 21 of 23 cases</span></div>
+        <p class="pk-numeral"><strong class="num">23</strong><span>cases logged</span></p>
+        <p class="pk-primary"><b class="num">18</b> of them as operating surgeon</p>
+        <div class="triplet two">
+          <div><strong class="num">16</strong><span>days in theatre</span></div>
+          <div><strong class="num">16 h 41</strong><span>in theatre (21 cases with a duration)</span></div>
         </div>
       </div>
       <div class="mgrid-wrap">
-        <div class="mgrid-head"><p class="label">Momentum · 12 weeks</p><p class="label">Mon–Sun</p></div>
-        <div class="mgrid" role="img" aria-label="Momentum over 12 weeks: cases on 16 days, 7 of them with two or more cases; one week without cases. Sample data."><div class="wk"><i style="--d:0"></i><i class="a" style="--d:1"></i><i style="--d:2"></i><i style="--d:3"></i><i style="--d:4"></i><i style="--d:5"></i><i style="--d:6"></i></div><div class="wk"><i style="--d:7"></i><i style="--d:8"></i><i class="b" style="--d:9"></i><i style="--d:10"></i><i style="--d:11"></i><i style="--d:12"></i><i style="--d:13"></i></div><div class="wk"><i style="--d:14"></i><i style="--d:15"></i><i style="--d:16"></i><i class="a" style="--d:17"></i><i style="--d:18"></i><i class="a" style="--d:19"></i><i style="--d:20"></i></div><div class="wk"><i style="--d:21"></i><i style="--d:22"></i><i style="--d:23"></i><i style="--d:24"></i><i style="--d:25"></i><i style="--d:26"></i><i style="--d:27"></i></div><div class="wk"><i style="--d:28"></i><i class="b" style="--d:29"></i><i style="--d:30"></i><i style="--d:31"></i><i class="a" style="--d:32"></i><i style="--d:33"></i><i style="--d:34"></i></div><div class="wk"><i class="a" style="--d:35"></i><i style="--d:36"></i><i style="--d:37"></i><i style="--d:38"></i><i style="--d:39"></i><i style="--d:40"></i><i style="--d:41"></i></div><div class="wk"><i style="--d:42"></i><i style="--d:43"></i><i class="b" style="--d:44"></i><i style="--d:45"></i><i style="--d:46"></i><i style="--d:47"></i><i style="--d:48"></i></div><div class="wk"><i style="--d:49"></i><i style="--d:50"></i><i style="--d:51"></i><i class="a" style="--d:52"></i><i style="--d:53"></i><i style="--d:54"></i><i class="b" style="--d:55"></i></div><div class="wk"><i style="--d:56"></i><i class="a" style="--d:57"></i><i style="--d:58"></i><i style="--d:59"></i><i style="--d:60"></i><i style="--d:61"></i><i style="--d:62"></i></div><div class="wk"><i style="--d:63"></i><i style="--d:64"></i><i class="b" style="--d:65"></i><i style="--d:66"></i><i style="--d:67"></i><i style="--d:68"></i><i style="--d:69"></i></div><div class="wk"><i style="--d:70"></i><i style="--d:71"></i><i style="--d:72"></i><i style="--d:73"></i><i class="b" style="--d:74"></i><i class="a" style="--d:75"></i><i style="--d:76"></i></div><div class="wk"><i class="b" style="--d:77"></i><i class="a" style="--d:78"></i><i style="--d:79"></i><i class="t" style="--d:80"></i><i class="f" style="--d:81"></i><i class="f" style="--d:82"></i><i class="f" style="--d:83"></i></div></div>
-        <p class="mlegend"><span><i style="background:var(--m0-d)"></i>0</span><span><i style="background:var(--m1-d)"></i>1</span><span><i style="background:var(--m2-d)"></i>2+ cases a day</span><span><i style="box-shadow:inset 0 0 0 2px var(--d-text)"></i>today</span><span><i style="box-shadow:inset 0 0 0 1.5px var(--d-hairline)"></i>future</span></p>
+        <div class="mgrid-head"><p class="label">When you operated · 12 weeks</p><p class="label">Mon–Sun</p></div>
+        <div class="mgrid" role="img" aria-label="Calendar of the last 12 weeks: cases on 16 days, 7 of them with two or more cases. Sample data."><div class="wk"><i style="--d:0"></i><i class="a" style="--d:1"></i><i style="--d:2"></i><i style="--d:3"></i><i style="--d:4"></i><i style="--d:5"></i><i style="--d:6"></i></div><div class="wk"><i style="--d:7"></i><i style="--d:8"></i><i class="b" style="--d:9"></i><i style="--d:10"></i><i style="--d:11"></i><i style="--d:12"></i><i style="--d:13"></i></div><div class="wk"><i style="--d:14"></i><i style="--d:15"></i><i style="--d:16"></i><i class="a" style="--d:17"></i><i style="--d:18"></i><i class="a" style="--d:19"></i><i style="--d:20"></i></div><div class="wk"><i style="--d:21"></i><i style="--d:22"></i><i style="--d:23"></i><i style="--d:24"></i><i style="--d:25"></i><i style="--d:26"></i><i style="--d:27"></i></div><div class="wk"><i style="--d:28"></i><i class="b" style="--d:29"></i><i style="--d:30"></i><i style="--d:31"></i><i class="a" style="--d:32"></i><i style="--d:33"></i><i style="--d:34"></i></div><div class="wk"><i class="a" style="--d:35"></i><i style="--d:36"></i><i style="--d:37"></i><i style="--d:38"></i><i style="--d:39"></i><i style="--d:40"></i><i style="--d:41"></i></div><div class="wk"><i style="--d:42"></i><i style="--d:43"></i><i class="b" style="--d:44"></i><i style="--d:45"></i><i style="--d:46"></i><i style="--d:47"></i><i style="--d:48"></i></div><div class="wk"><i style="--d:49"></i><i style="--d:50"></i><i style="--d:51"></i><i class="a" style="--d:52"></i><i style="--d:53"></i><i style="--d:54"></i><i class="b" style="--d:55"></i></div><div class="wk"><i style="--d:56"></i><i class="a" style="--d:57"></i><i style="--d:58"></i><i style="--d:59"></i><i style="--d:60"></i><i style="--d:61"></i><i style="--d:62"></i></div><div class="wk"><i style="--d:63"></i><i style="--d:64"></i><i class="b" style="--d:65"></i><i style="--d:66"></i><i style="--d:67"></i><i style="--d:68"></i><i style="--d:69"></i></div><div class="wk"><i style="--d:70"></i><i style="--d:71"></i><i style="--d:72"></i><i style="--d:73"></i><i class="b" style="--d:74"></i><i class="a" style="--d:75"></i><i style="--d:76"></i></div><div class="wk"><i class="b" style="--d:77"></i><i class="a" style="--d:78"></i><i style="--d:79"></i><i class="t" style="--d:80"></i><i class="f" style="--d:81"></i><i class="f" style="--d:82"></i><i class="f" style="--d:83"></i></div></div>
+        <p class="mlegend"><span><i style="background:var(--m0-d)"></i>0</span><span><i style="background:var(--m1-d)"></i>1</span><span><i style="background:var(--m2-d)"></i>2+ cases a day</span><span><i style="box-shadow:inset 0 0 0 2px var(--d-text)"></i>today</span></p>
       </div>
     </div>
     <ul class="pk-rows reveal">
-      <li><h3>Weekly and monthly review</h3><span class="avail">In the beta</span><p>A calm summary of the past week or month: cases, roles, days with cases and known duration.</p></li>
-      <li><h3>Momentum</h3><span class="avail">In the beta</span><p>A calendar of your working rhythm. Empty days are not a failure or a debt.</p></li>
-      <li><h3>Personal goals</h3><span class="avail">In the beta</span><p>Goals you set yourself, for example from your training plan.</p></li>
+      <li><h3>Week and month</h3><p>A short summary: how many cases, in which role and how many days in theatre.</p></li>
+      <li><h3>Milestones</h3><p>For example your 100th logged case or your 25th cholecystectomy as operating surgeon.</p></li>
+      <li><h3>Surgical Journey</h3><p>Which areas of surgery you have entries in and how many different procedures.</p></li>
     </ul>
-    <p class="honest">Case counts describe what you recorded. They do not measure surgical quality or qualification. Known duration is not total operating time: it only counts cases where you entered a duration.</p>
-  </div>
-</section>
-
-<!-- JOURNEY & MILESTONES -->
-<section aria-labelledby="jr-title">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="label">Surgical Journey and milestones</p>
-      <h2 class="h2" id="jr-title">The breadth of your experience over time.</h2>
-      <p class="lead">Your Surgical Journey shows the areas and how many types of procedure you have records for. Milestones mark moments you recorded yourself. At the end of the year, My year in surgery brings it all together.</p>
-    </div>
-    <div class="journey-grid">
-      <figure class="reveal">
-        <svg class="jmap" viewBox="0 0 520 440" role="img" aria-label="Map of recorded experience: four areas. Hepatobiliary 4 procedure types, Abdominal wall 3, Trauma 2, Colorectal 1 type as assistant only. Sample data.">
-          <line class="axis" x1="260" y1="70" x2="260" y2="370"/><line class="axis" x1="90" y1="220" x2="430" y2="220"/>
-          <circle class="ring" cx="260" cy="220" r="38"/>
-          <circle class="node n1" cx="260" cy="70" r="40"/><text x="260" y="70">4</text>
-          <circle class="node n2" cx="430" cy="220" r="33"/><text x="430" y="220">3</text>
-          <circle class="node n3" cx="260" cy="370" r="27"/><text x="260" y="370">2</text>
-          <circle class="node open n4" cx="90" cy="220" r="22"/><text class="node-open-t" x="90" y="220">1</text>
-          <text class="lbl" x="318" y="58" style="text-anchor:start">Hepatobiliary</text><text class="lbl-s" x="318" y="78" style="text-anchor:start">4 procedure types</text>
-          <text class="lbl" x="430" y="276">Abdominal wall</text><text class="lbl-s" x="430" y="296">3 types</text>
-          <text class="lbl" x="316" y="362" style="text-anchor:start">Trauma</text><text class="lbl-s" x="316" y="382" style="text-anchor:start">2 types</text>
-          <text class="lbl" x="90" y="266">Colorectal</text><text class="lbl-s" x="90" y="286">assistant only</text>
-        </svg>
-        <figcaption class="proto" style="justify-content:center;width:100%;margin-top:12px">Surgical Journey · sample data</figcaption>
-      </figure>
-      <div class="reveal">
-        <p class="label" style="margin-bottom:18px">Milestones · sample data</p>
-        <ol class="timeline">
-          <li class="done"><strong class="num">100</strong><span><b>cases recorded</b>November 2026</span></li>
-          <li class="done"><strong class="num">50</strong><span><b>cases as primary surgeon</b>September 2026</span></li>
-          <li class="done"><strong class="num">25</strong><span><b>Laparoscopic cholecystectomy as primary surgeon</b>April 2026</span></li>
-        </ol>
-        <p class="body" style="margin-top:28px;font-size:15px">Recorded experience is not verified competence. Your Surgical Journey rates nothing; it only shows what you logged.</p>
-        <p class="avail" style="margin-top:16px">Surgical Journey, milestones and My year in surgery are in the beta</p>
-      </div>
-    </div>
+    <p class="honest">The numbers show only what you logged yourself. They do not rate the quality of your work or your qualification.</p>
   </div>
 </section>
 
 <!-- SHARE -->
-<section class="dark share" aria-labelledby="sh-title">
+<section class="share" aria-labelledby="sh-title">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="label">NextBlade Share</p>
+      <p class="label">Sharing</p>
       <h2 class="h2" id="sh-title">When you want to share.</h2>
-      <p class="lead">Turn a weekly or monthly review, a milestone or your year into a card for Stories or Feed, in two styles: Dark Signature and Light Editorial. Nothing is ever shared automatically.</p>
+      <p class="lead">Save a week, a month or a milestone as an image for social media. No patient details. Nothing is ever shared automatically.</p>
     </div>
     <div class="share-rail" role="list">
-      <figure class="story" role="listitem"><img src="assets/share/week-dark-story-en.webp" width="640" height="1138" loading="lazy" decoding="async" alt="My week in theatre card, Dark Signature style, Stories format: 12 cases recorded, 7 as surgeon, 20 h 15 min recorded time. Sample data."><figcaption><b>My week in theatre</b>Dark Signature · Stories</figcaption></figure>
-      <figure class="feed" role="listitem"><img src="assets/share/month-light-feed-en.webp" width="640" height="800" loading="lazy" decoding="async" alt="My month in theatre card, Light Editorial style, Feed format: 47 cases recorded in October 2026. Sample data."><figcaption><b>My month in theatre</b>Light Editorial · Feed</figcaption></figure>
-      <figure class="feed" role="listitem"><img src="assets/share/milestone-dark-feed-en.webp" width="640" height="800" loading="lazy" decoding="async" alt="Milestone card, 100 cases recorded, Dark Signature style, Feed format. Sample data."><figcaption><b>Personal milestone</b>Dark Signature · Feed</figcaption></figure>
-      <figure class="story" role="listitem"><img src="assets/share/milestone-proc-light-story-en.webp" width="640" height="1138" loading="lazy" decoding="async" alt="Procedure milestone card, Light Editorial style, Stories format. Sample data."><figcaption><b>Procedure milestone</b>Light Editorial · Stories</figcaption></figure>
+      <figure class="story" role="listitem"><img src="assets/share/week-dark-story-en.webp" width="640" height="1138" loading="lazy" decoding="async" alt="My week in theatre card, dark style, Stories format: 12 cases recorded, 7 as surgeon, 20 h 15 min recorded time. Sample data."><figcaption><b>My week in theatre</b></figcaption></figure>
+      <figure class="feed" role="listitem"><img src="assets/share/month-light-feed-en.webp" width="640" height="800" loading="lazy" decoding="async" alt="My month in theatre card, light style: 47 cases recorded in October 2026. Sample data."><figcaption><b>My month in theatre</b></figcaption></figure>
+      <figure class="feed" role="listitem"><img src="assets/share/milestone-dark-feed-en.webp" width="640" height="800" loading="lazy" decoding="async" alt="Milestone card, 100 cases recorded, dark style. Sample data."><figcaption><b>Personal milestone</b></figcaption></figure>
     </div>
     <div class="share-foot">
-      <p class="proto">Real exports from the app · sample data</p>
-      <p class="avail">Card sharing is in the beta</p>
+      <p class="proto">Real images from the app · sample data</p>
     </div>
-  </div>
-</section>
-
-<!-- SMART HELPERS -->
-<section aria-labelledby="in-title">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="label">Smart helpers</p>
-      <h2 class="h2" id="in-title">Smart where it saves time. Nothing more.</h2>
-      <p class="lead">Helper features run only on your phone and send nothing anywhere. They never give clinical advice.</p>
-    </div>
-    <ul class="intel reveal">
-      <li><h3>Procedure search</h3><p>Finds a procedure by name, abbreviation or common shorthand, even if you write it differently from the catalogue.</p><span class="avail">In the beta</span></li>
-      <li><h3>Instant feedback</h3><p>After you save a case, one short factual sentence about your recorded experience. No ratings.</p><span class="avail">In the beta</span></li>
-      <li><h3>Smart reminders</h3><p>Optional reminders to close the day and for your weekly review. They are scheduled on the phone and by default contain no procedure names.</p><span class="avail">In the beta</span></li>
-    </ul>
   </div>
 </section>
 
@@ -341,17 +216,15 @@
     <div class="sec-head reveal">
       <p class="label">Privacy by design</p>
       <h2 class="h2" id="pv-title">Your data is yours. And it stays with you.</h2>
-      <p class="lead">NextBlade is local-first: your logbook is stored on your phone, not on our server.</p>
+      <p class="lead">Your logbook is stored only on your phone, not on our server.</p>
     </div>
     <ul class="priv-grid reveal">
-      <li><h3>Data on your phone</h3><p>The beta has no account and no sync and sends nothing to any server. It contains no analytics, ads or external AI.</p></li>
-      <li><h3>No patient identifiers</h3><p>For patients, only the age band, sex and ASA can be recorded. There is no field for a name, national ID or record number, and the app warns you if a note looks like an identifier.</p></li>
-      <li><h3>Backups in your hands</h3><p>You create backups yourself and choose where they go. The backup file is not encrypted, so keep it private and do not share it.</p></li>
-      <li><h3>Your phone's system backup</h3><p>If it is turned on, it may contain the app's database. Its scope and encryption are decided by the operating system, not by NextBlade.</p></li>
-      <li><h3>Notifications stay on the phone</h3><p>Reminders are scheduled locally on the phone and by default contain no procedure names.</p></li>
-      <li><h3>Lock and delete</h3><p>Lock the app with biometrics or your device passcode. One step in Settings deletes the whole logbook from your phone. Delete any backups you saved elsewhere yourself.</p></li>
+      <li><h3>Everything stays on your phone</h3><p>The beta has no account or sync and sends nothing to a server. No analytics, ads or external AI.</p></li>
+      <li><h3>No patient details</h3><p>You record only age band, sex and ASA. There is no field for a name or ID number, and the app warns you if a note looks like an identifier.</p></li>
+      <li><h3>Backups are up to you</h3><p>You create backups yourself and choose where they go. The file is not encrypted, so do not share it. Your phone's system backup may include the app's database, depending on your phone settings.</p></li>
+      <li><h3>Lock and delete</h3><p>Lock the app with fingerprint, face or passcode. One step in Settings deletes the whole logbook.</p></li>
     </ul>
-    <p class="fine">This website uses no analytics or cookies and serves its fonts itself. Details from the beta access form are processed by Formspree and used only to contact you about the beta. If you send feedback or screenshots, please leave out patient details and backup files. NextBlade is for personal education and documentation. It is not a medical device, does not replace an official logbook and does not assess surgical competence.</p>
+    <p class="fine">This website uses no analytics or cookies. Form details are processed by Formspree and used only to contact you about the beta. Leave patient details and backups out of feedback and screenshots. NextBlade is for personal education. It is not a medical device and does not replace an official logbook.</p>
   </div>
 </section>
 
@@ -361,20 +234,16 @@
     <div class="reveal" style="display:grid;gap:24px;align-content:start">
       <p class="label">For clinics and hospitals</p>
       <h2 class="h2" id="cl-title">A professional benefit doctors actually use.</h2>
-      <p class="lead">NextBlade can be part of how you support your surgeons' professional development, especially early in their careers. The data stays with each doctor.</p>
-      <ul class="audience">
-        <li>Surgical departments</li><li>Trauma units</li><li>Surgical clinics</li><li>Hospitals and groups</li><li>Training institutions</li>
-      </ul>
+      <p class="lead">Offer NextBlade to your surgeons to support their professional development. The data stays with each doctor.</p>
       <div class="ctas" style="margin-top:8px"><a class="btn btn-primary" href="mailto:hello@nextblade.app?subject=NextBlade%20for%20clinics">Talk to us<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
     <div class="reveal">
       <ul class="promise">
-        <li><h3>Support for professional development</h3><p>Personal reflection and preparation as a natural part of the work.</p></li>
-        <li><h3>Surgeons in training</h3><p>An overview of their own recorded experience throughout training.</p></li>
-        <li><h3>Continuity of learning</h3><p>What they learn from one case carries into preparing for the next.</p></li>
-        <li><h3>A modern workplace</h3><p>A well-made tool as part of what makes an employer attractive.</p></li>
+        <li><h3>For surgeons in training</h3><p>An overview of their own cases throughout training.</p></li>
+        <li><h3>Preparation and reflection</h3><p>What they learn from one case is ready for the next.</p></li>
+        <li><h3>A benefit for staff</h3><p>A modern tool doctors actually use.</p></li>
       </ul>
-      <p class="not-promise"><b>What we do not offer:</b> a management dashboard, central access to doctors' personal data or integration with hospital systems. Terms are agreed individually.</p>
+      <p class="not-promise"><b>What we do not offer:</b> a management dashboard, access to doctors' data or integration with hospital systems.</p>
     </div>
   </div>
 </section>
@@ -385,14 +254,13 @@
     <div class="sec-head reveal">
       <p class="label">Access</p>
       <h2 class="h2" id="ac-title">Try NextBlade in the beta.</h2>
-      <p class="lead">A small group of surgeons is testing the beta. It is free, and your feedback directly shapes what we build next.</p>
+      <p class="lead">A small group of surgeons is testing the beta. It is free, and your feedback decides what we build next.</p>
     </div>
     <div class="access-grid">
       <div class="reveal">
         <ul class="platforms">
           <li><b>Android</b><span>Closed beta, version 0.2.0. The download is password protected; testers receive the password.</span></li>
           <li><b>iPhone</b><span>Not available yet. If you would like it, say so in the form.</span></li>
-          <li><b>New in 0.2.0</b><span>The new Signature look with the Signature Blade logo, the Today screen, Momentum, weekly and monthly reviews, milestones, Surgical Journey, My year in surgery, Prepare in the Playbook, personal sources and card sharing.</span></li>
         </ul>
         <ol class="steps">
           <li>Request access with the form. We email the download password to testers.</li>
@@ -436,11 +304,9 @@
   <div class="wrap">
     <div class="sec-head"><p class="label">FAQ</p><h2 class="h2" id="faq-title">Frequently asked questions</h2></div>
     <div class="faq-list">
-      <details><summary>Which phones does NextBlade run on?</summary><p>The test version is Android only for now. An iPhone version is in preparation.</p></details>
-      <details><summary>Do I need an account?</summary><p>No. The beta needs no account and stores your records only on your phone. Use a backup to move to another phone.</p></details>
-      <details><summary>Does it replace an official logbook?</summary><p>No. NextBlade is a personal log for your own learning and works alongside official logbooks.</p></details>
-      <details><summary>Is NextBlade a medical device?</summary><p>No. It gives no clinical recommendations and does not assess your competence. The Playbook contains only what you write in it.</p></details>
-      <details><summary>Which specialties does it support?</summary><p>The procedure catalogue currently covers mainly general surgery and trauma and orthopaedics. You can add your own procedures.</p></details>
+      <details><summary>Do I need an account?</summary><p>No. Your records stay only on your phone. Move them to a new phone with a backup.</p></details>
+      <details><summary>Does it replace an official logbook?</summary><p>No. It is a personal log alongside your official logbook. It is not a medical device and gives no clinical advice.</p></details>
+      <details><summary>Which specialties does it support?</summary><p>The procedure catalogue mainly covers general surgery, trauma and orthopaedics for now. You can add your own procedures.</p></details>
       <details><summary>What does it cost?</summary><p>The beta is free. Pricing for the public version will be announced later.</p></details>
     </div>
   </div>
