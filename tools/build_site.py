@@ -76,7 +76,7 @@ def phone(inner: str, label: str, dark=False) -> str:
 
 
 def proto_label() -> str:
-    return f'<p class="proto">{L("Návrh nové verze R+ · ukázková data", "New R+ design proposal · sample data")}</p>'
+    return f'<p class="proto">{L("Ilustrace obrazovky · ukázková data", "Screen illustration · sample data")}</p>'
 
 
 # ----------------------------------------------------------------------------- R+ screens
@@ -90,7 +90,7 @@ def screen_today(dark=False, evening=True) -> str:
         f'<div class="gr">{greet}, <em>{L("Tomáši", "Tom")}</em></div></div>'
         '<div class="bd">'
         f'<div class="ctx">{L("Čeká 19 kontrol výsledků", "19 outcome checks waiting")}<span class="ch"></span></div>'
-        f'<div class="sl">{L("Rychlý zápis", "Quick log")}<em>{L("Vložit přepis", "Paste transcript")}</em></div>'
+        f'<div class="sl">{L("Rychlý zápis", "Quick log")}</div>'
         + row(L("Cholecystektomie", "Cholecystectomy"), L("Laparoskopicky", "Laparoscopic"), "LCHE")
         + row(L("Apendektomie", "Appendectomy"), L("Laparoskopicky", "Laparoscopic"), "LAPE")
         + row(L("Tříselná kýla", "Inguinal hernia"), "Lichtenstein", L("TKL", "IHR"))
@@ -308,11 +308,11 @@ def page() -> str:
         <a class="btn btn-primary" href="#pristup">{L("Získat přístup k betě", "Get beta access")}{ICON_ARROW}</a>
         <a class="btn btn-ghost" href="#produkt">{L("Jak NextBlade funguje", "See how it works")}</a>
       </div>
-      <p class="hero-meta"><span>{L("Uzavřená beta pro Android", "Closed Android beta")}</span><span>{L("iPhone připravujeme", "iPhone in preparation")}</span><span>{L("Data zůstávají v telefonu", "Data stays on your phone")}</span></p>
+      <p class="hero-meta"><span>{L("Beta 0.2.0 pro Android", "Android beta 0.2.0")}</span><span>{L("iPhone připravujeme", "iPhone in preparation")}</span><span>{L("Data zůstávají v telefonu", "Data stays on your phone")}</span></p>
     </div>
     <figure class="hero-shot">
-      {phone(screen_today(), L("Obrazovka Dnes: osobní hlavička, rychlý zápis oblíbených výkonů, dnešní záznamy a tlačítko Zapsat výkon. Návrh R+, ukázková data.", "Today screen: personal header, quick log of favourite procedures, today's entries and the Log case button. R+ design proposal, sample data."))}
-      <figcaption class="proto">{L("Dnes · návrh R+ · ukázková data", "Today · R+ proposal · sample data")}</figcaption>
+      {phone(screen_today(), L("Obrazovka Dnes: osobní hlavička, rychlý zápis oblíbených výkonů, dnešní záznamy a tlačítko Zapsat výkon. Ilustrace, ukázková data.", "Today screen: personal header, quick log of favourite procedures, today's entries and the Log case button. Illustration, sample data."))}
+      <figcaption class="proto">{L("Dnes · ukázková data", "Today · sample data")}</figcaption>
     </figure>
   </div>
 </section>
@@ -359,9 +359,9 @@ def page() -> str:
           <li>{L("Osobní cíl pro další výkon", "A personal goal for the next case")}</li>
           <li>{L("Předchozí reflexe ke stejnému výkonu", "Earlier reflections on the same procedure")}</li>
         </ul>
-        <p class="avail">{L("Playbook je v betě · Příprava s checklistem připravujeme", "Playbook is in the beta · Prepare with checklist in preparation")}</p>
+        <p class="avail">{L("Playbook a Příprava s checklistem jsou v betě", "Playbook and Prepare with checklist are in the beta")}</p>
       </div>
-      <figure class="stage-shot">{phone(screen_prepare(), L("Obrazovka Příprava: osobní checklist, můj cíl a poslední reflexe k laparoskopické cholecystektomii. Návrh R+, ukázková data.", "Prepare screen: personal checklist, my goal and latest reflection for laparoscopic cholecystectomy. R+ design proposal, sample data."))}<figcaption class="proto">{L("Příprava · návrh R+ · ukázková data", "Prepare · R+ proposal · sample data")}</figcaption></figure>
+      <figure class="stage-shot">{phone(screen_prepare(), L("Obrazovka Příprava: osobní checklist, můj cíl a poslední reflexe k laparoskopické cholecystektomii. Ilustrace, ukázková data.", "Prepare screen: personal checklist, my goal and latest reflection for laparoscopic cholecystectomy. Illustration, sample data."))}<figcaption class="proto">{L("Příprava · ukázková data", "Prepare · sample data")}</figcaption></figure>
     </article>
 
     <article class="stage" id="po" aria-labelledby="st2">
@@ -370,14 +370,14 @@ def page() -> str:
         <h3 id="st2">{L("Po výkonu: rychlý zápis", "After the case: a quick log")}</h3>
         <p class="body">{L("U oblíbeného výkonu stačí ťuknout na jeho řádek a potvrdit. Role a přístup se předvyplní z vašeho posledního stejného výkonu, datum je dnes. Délku a reflexi doplníte, jen když chcete.", "For a favourite procedure, tap its row and confirm. Your role and approach are pre-filled from your last case of the same procedure and the date is today. Add the duration or a reflection only if you want to.")}</p>
         <ul class="facts">
-          <li>{L("Hlavní operatér nebo Asistent", "Primary surgeon or Assistant")}</li>
+          <li>{L("Šest rolí, od hlavního operatéra po pozorovatele", "Six roles, from primary surgeon to observer")}</li>
           <li>{L("Datum: dnes, včera nebo jiné", "Date: today, yesterday or another day")}</li>
           <li>{L("Délka výkonu je nepovinná", "Duration is optional")}</li>
           <li>{L("Podrobný zápis a dobrovolná reflexe", "Detailed entry and optional reflection")}</li>
         </ul>
-        <p class="avail">{L("Rychlý zápis je v Android betě", "Quick log is in the Android beta")}</p>
+        <p class="avail">{L("Rychlý zápis je v betě", "Quick log is in the beta")}</p>
       </div>
-      <figure class="stage-shot">{phone(screen_quicklog(), L("Rychlý zápis: list Zkontrolujte a uložte s rolí Hlavní operatér, datem Dnes, nepovinnou délkou a tlačítkem Uložit výkon. Návrh R+, ukázková data.", "Quick log: the Review and save sheet with role Primary surgeon, date Today, optional duration and the Save case button. R+ design proposal, sample data."))}<figcaption class="proto">{L("Rychlý zápis · návrh R+ · ukázková data", "Quick log · R+ proposal · sample data")}</figcaption></figure>
+      <figure class="stage-shot">{phone(screen_quicklog(), L("Rychlý zápis: list Zkontrolujte a uložte s rolí Hlavní operatér, datem Dnes, nepovinnou délkou a tlačítkem Uložit výkon. Ilustrace, ukázková data.", "Quick log: the Review and save sheet with role Primary surgeon, date Today, optional duration and the Save case button. Illustration, sample data."))}<figcaption class="proto">{L("Rychlý zápis · ukázková data", "Quick log · sample data")}</figcaption></figure>
     </article>
 
     <article class="stage" id="vecer" aria-labelledby="st3">
@@ -388,11 +388,12 @@ def page() -> str:
         <ul class="facts">
           <li>{L("Dnešní záznamy na jednom místě", "Today's entries in one place")}</li>
           <li>{L("Dobrovolné Uzavřít den", "Optional Close the day")}</li>
+          <li>{L("Volitelné připomenutí, ve výchozím stavu vypnuté", "Optional reminder, off by default")}</li>
           <li>{L("Světlý i tmavý vzhled", "Light and dark appearance")}</li>
         </ul>
-        <p class="avail">{L("Uzavření dne je v betě · obrazovka Dnes v novém vzhledu připravujeme", "Close the day is in the beta · the new Today screen is in preparation")}</p>
+        <p class="avail">{L("Obrazovka Dnes a uzavření dne jsou v betě", "The Today screen and Close the day are in the beta")}</p>
       </div>
-      <figure class="stage-shot">{phone(screen_today(dark=True), L("Obrazovka Dnes v tmavém vzhledu se dvěma dnešními výkony a odkazem Uzavřít den. Návrh R+, ukázková data.", "Today screen in dark appearance with two cases today and the Close the day link. R+ design proposal, sample data."), dark=True)}<figcaption class="proto">{L("Dnes, tmavý vzhled · návrh R+ · ukázková data", "Today, dark · R+ proposal · sample data")}</figcaption></figure>
+      <figure class="stage-shot">{phone(screen_today(dark=True), L("Obrazovka Dnes v tmavém vzhledu se dvěma dnešními výkony a odkazem Uzavřít den. Ilustrace, ukázková data.", "Today screen in dark appearance with two cases today and the Close the day link. Illustration, sample data."), dark=True)}<figcaption class="proto">{L("Dnes, tmavý vzhled · ukázková data", "Today, dark · sample data")}</figcaption></figure>
     </article>
 
     <article class="stage" id="kariera" aria-labelledby="st4">
@@ -405,9 +406,9 @@ def page() -> str:
           <li>{L("Chybějící délky zůstávají viditelné", "Missing durations stay visible")}</li>
           <li>{L("Žádné skóre, série ani srovnávání", "No scores, streaks or comparisons")}</li>
         </ul>
-        <p class="avail">{L("Pokrok a Momentum jsou v betě · nový vzhled připravujeme", "Progress and Momentum are in the beta · new design in preparation")}</p>
+        <p class="avail">{L("Pokrok, Momentum a přehledy jsou v betě", "Progress, Momentum and reviews are in the beta")}</p>
       </div>
-      <figure class="stage-shot">{phone(screen_progress(), L("Obrazovka Pokrok: 23 zaznamenaných výkonů od 14. 9. 2026, 18 jako hlavní operatér, Momentum za 12 týdnů a odkazy na přehledy, milníky, Chirurgickou cestu a osobní cíle. Návrh R+, ukázková data.", "Progress screen: 23 cases recorded since 14 September 2026, 18 as primary surgeon, 12 weeks of Momentum and links to reviews, milestones, Surgical Journey and personal goals. R+ design proposal, sample data."))}<figcaption class="proto">{L("Pokrok · návrh R+ · ukázková data", "Progress · R+ proposal · sample data")}</figcaption></figure>
+      <figure class="stage-shot">{phone(screen_progress(), L("Obrazovka Pokrok: 23 zaznamenaných výkonů od 14. 9. 2026, 18 jako hlavní operatér, Momentum za 12 týdnů a odkazy na přehledy, milníky, Chirurgickou cestu a osobní cíle. Ilustrace, ukázková data.", "Progress screen: 23 cases recorded since 14 September 2026, 18 as primary surgeon, 12 weeks of Momentum and links to reviews, milestones, Surgical Journey and personal goals. Illustration, sample data."))}<figcaption class="proto">{L("Pokrok · ukázková data", "Progress · sample data")}</figcaption></figure>
     </article>
   </div>
 </section>
@@ -423,11 +424,11 @@ def page() -> str:
         <li>{L("Přesné role, například Hlavní operatér pod dohledem", "Precise roles, such as Primary surgeon, supervised")}</li>
         <li>{L("Vyhledávání a filtry podle role a reflexe", "Search and filters by role and reflection")}</li>
         <li>{L("Kontroly výsledků po 14 a 30 dnech", "Outcome checks after 14 and 30 days")}</li>
-        <li>{L("Export portfolia do PDF a CSV", "Portfolio export to PDF and CSV")}</li>
+        <li>{L("Přehled portfolia jako CSV nebo HTML", "Portfolio summary as CSV or HTML")}</li>
       </ul>
-      <p class="avail">{L("Deník je v Android betě", "The Logbook is in the Android beta")}</p>
+      <p class="avail">{L("Deník je v betě", "The Logbook is in the beta")}</p>
     </div>
-    <figure class="split-shot">{phone(screen_logbook(), L("Obrazovka Deník: vyhledávání, filtry Vše, Hlavní operatér, Asistent a Reflexe, kontroly výsledků a výkony seskupené podle dnů. Návrh R+, ukázková data.", "Logbook screen: search, filters All, Primary surgeon, Assistant and Reflection, outcome checks and cases grouped by day. R+ design proposal, sample data."))}<figcaption class="proto">{L("Deník · návrh R+ · ukázková data", "Logbook · R+ proposal · sample data")}</figcaption></figure>
+    <figure class="split-shot">{phone(screen_logbook(), L("Obrazovka Deník: vyhledávání, filtry Vše, Hlavní operatér, Asistent a Reflexe, kontroly výsledků a výkony seskupené podle dnů. Ilustrace, ukázková data.", "Logbook screen: search, filters All, Primary surgeon, Assistant and Reflection, outcome checks and cases grouped by day. Illustration, sample data."))}<figcaption class="proto">{L("Deník · ukázková data", "Logbook · sample data")}</figcaption></figure>
   </div>
 </section>
 
@@ -443,10 +444,10 @@ def page() -> str:
       </div>
       <div class="shots-col">
         <div class="two-phones">
-          {phone(screen_hub(), L("Hub výkonu Laparoskopická cholecystektomie: 45 zaznamenaných, 38 jako hlavní operatér, tlačítko Příprava, Můj Playbook, Reflexe, Zdroje a Historie v Deníku. Návrh R+, ukázková data.", "Procedure hub for laparoscopic cholecystectomy: 45 recorded, 38 as primary surgeon, a Prepare button, My Playbook, Reflections, Sources and Logbook history. R+ design proposal, sample data."))}
-          {phone(screen_prepare(), L("Příprava: checklist, cíl a poslední reflexe. Návrh R+, ukázková data.", "Prepare: checklist, goal and latest reflection. R+ design proposal, sample data."))}
+          {phone(screen_hub(), L("Hub výkonu Laparoskopická cholecystektomie: 45 zaznamenaných, 38 jako hlavní operatér, tlačítko Příprava, Můj Playbook, Reflexe, Zdroje a Historie v Deníku. Ilustrace, ukázková data.", "Procedure hub for laparoscopic cholecystectomy: 45 recorded, 38 as primary surgeon, a Prepare button, My Playbook, Reflections, Sources and Logbook history. Illustration, sample data."))}
+          {phone(screen_prepare(), L("Příprava: checklist, cíl a poslední reflexe. Ilustrace, ukázková data.", "Prepare: checklist, goal and latest reflection. Illustration, sample data."))}
         </div>
-        <p class="proto">{L("Hub výkonu a Příprava · návrh R+ · ukázková data", "Procedure hub and Prepare · R+ proposal · sample data")}</p>
+        <p class="proto">{L("Hub výkonu a Příprava · ukázková data", "Procedure hub and Prepare · sample data")}</p>
       </div>
     </div>
     <div class="pb-cols reveal">
@@ -454,7 +455,7 @@ def page() -> str:
       <div><h3>{L("Cíle a reflexe", "Goals and reflections")}</h3><p>{L("Osobní cíl na příští výkon a předchozí reflexe ke stejnému výkonu.", "A personal goal for next time and your earlier reflections on the same procedure.")}</p></div>
       <div><h3>{L("Osobní zdroje", "Personal sources")}</h3><p>{L("Odkazy na odborné zdroje, které si sami uložíte. Zůstávají jen ve vašem telefonu.", "Links to professional sources you save yourself. They stay on your phone.")}</p></div>
     </div>
-    <p class="avail" style="margin-top:24px">{L("Playbook (kroky, úskalí, zaměření) je v betě · Hub výkonu, checklist a osobní zdroje připravujeme", "Playbook (steps, pitfalls, focus) is in the beta · procedure hub, checklist and personal sources in preparation")}</p>
+    <p class="avail" style="margin-top:24px">{L("Playbook, hub výkonu, Příprava s checklistem a osobní zdroje jsou v betě", "Playbook, procedure hub, Prepare with checklist and personal sources are in the beta")}</p>
   </div>
 </section>
 
@@ -484,7 +485,7 @@ def page() -> str:
       </div>
     </div>
     <ul class="pk-rows reveal">
-      <li><h3>{L("Přehled týdne a měsíce", "Weekly and monthly review")}</h3><span class="avail soon">{L("Připravujeme", "In preparation")}</span><p>{L("Klidné shrnutí uplynulého týdne nebo měsíce: výkony, role, dny s výkony a známá délka.", "A calm summary of the past week or month: cases, roles, days with cases and known duration.")}</p></li>
+      <li><h3>{L("Přehled týdne a měsíce", "Weekly and monthly review")}</h3><span class="avail">{L("V betě", "In the beta")}</span><p>{L("Klidné shrnutí uplynulého týdne nebo měsíce: výkony, role, dny s výkony a známá délka.", "A calm summary of the past week or month: cases, roles, days with cases and known duration.")}</p></li>
       <li><h3>Momentum</h3><span class="avail">{L("V betě", "In the beta")}</span><p>{L("Kalendář rytmu vaší práce. Prázdné dny nejsou chyba ani dluh.", "A calendar of your working rhythm. Empty days are not a failure or a debt.")}</p></li>
       <li><h3>{L("Osobní cíle", "Personal goals")}</h3><span class="avail">{L("V betě", "In the beta")}</span><p>{L("Cíle, které si nastavíte sami, například podle vzdělávacího plánu.", "Goals you set yourself, for example from your training plan.")}</p></li>
     </ul>
@@ -498,7 +499,7 @@ def page() -> str:
     <div class="sec-head reveal">
       <p class="label">{L("Chirurgická cesta a milníky", "Surgical Journey and milestones")}</p>
       <h2 class="h2" id="jr-title">{L("Šíře vaší zkušenosti v čase.", "The breadth of your experience over time.")}</h2>
-      <p class="lead">{L("Chirurgická cesta ukazuje, v jakých oblastech a u kolika typů výkonů máte záznamy. Milníky připomínají okamžiky, které jste sami zaznamenali.", "Your Surgical Journey shows the areas and how many types of procedure you have records for. Milestones mark moments you recorded yourself.")}</p>
+      <p class="lead">{L("Chirurgická cesta ukazuje, v jakých oblastech a u kolika typů výkonů máte záznamy. Milníky připomínají okamžiky, které jste sami zaznamenali. Na konci roku vše shrne Můj rok na sále.", "Your Surgical Journey shows the areas and how many types of procedure you have records for. Milestones mark moments you recorded yourself. At the end of the year, My year in surgery brings it all together.")}</p>
     </div>
     <div class="journey-grid">
       <figure class="reveal">
@@ -524,7 +525,7 @@ def page() -> str:
           <li class="done"><strong class="num">25</strong><span><b>{L("Laparoskopická cholecystektomie jako hlavní operatér", "Laparoscopic cholecystectomy as primary surgeon")}</b>{L("duben 2026", "April 2026")}</span></li>
         </ol>
         <p class="body" style="margin-top:28px;font-size:15px">{L("Zaznamenaná zkušenost není ověřená odborná způsobilost. Chirurgická cesta nic nehodnotí, jen ukazuje, co jste zapsali.", "Recorded experience is not verified competence. Your Surgical Journey rates nothing; it only shows what you logged.")}</p>
-        <p class="avail soon" style="margin-top:16px">{L("Chirurgickou cestu a historii milníků připravujeme", "Surgical Journey and milestone history in preparation")}</p>
+        <p class="avail" style="margin-top:16px">{L("Chirurgická cesta, milníky a Můj rok na sále jsou v betě", "Surgical Journey, milestones and My year in surgery are in the beta")}</p>
       </div>
     </div>
   </div>
@@ -536,7 +537,7 @@ def page() -> str:
     <div class="sec-head reveal">
       <p class="label">NextBlade Share</p>
       <h2 class="h2" id="sh-title">{L("Když se chcete podělit.", "When you want to share.")}</h2>
-      <p class="lead">{L("Z týdenního či měsíčního přehledu nebo z milníku vytvoříte kartu pro Stories nebo Feed. Ve dvou stylech, Dark Signature a Light Editorial. Nic se nesdílí samo.", "Turn a weekly or monthly review or a milestone into a card for Stories or Feed, in two styles: Dark Signature and Light Editorial. Nothing is ever shared automatically.")}</p>
+      <p class="lead">{L("Z týdenního či měsíčního přehledu, z milníku nebo z ročního shrnutí vytvoříte kartu pro Stories nebo Feed. Ve dvou stylech, Dark Signature a Light Editorial. Nic se nesdílí samo.", "Turn a weekly or monthly review, a milestone or your year into a card for Stories or Feed, in two styles: Dark Signature and Light Editorial. Nothing is ever shared automatically.")}</p>
     </div>
     <div class="share-rail" role="list">
       <figure class="story" role="listitem"><img src="{ASSET}share/week-dark-story-{LANG}.webp" width="640" height="1138" loading="lazy" decoding="async" alt="{L('Karta Můj týden na sále, styl Dark Signature, formát Stories: 12 zaznamenaných výkonů, 7 jako operatér, 20 h 15 min evidovaný čas. Ukázková data.', 'My week in theatre card, Dark Signature style, Stories format: 12 cases recorded, 7 as surgeon, 20 h 15 min recorded time. Sample data.')}"><figcaption><b>{L("Můj týden na sále", "My week in theatre")}</b>Dark Signature · Stories</figcaption></figure>
@@ -546,23 +547,23 @@ def page() -> str:
     </div>
     <div class="share-foot">
       <p class="proto">{L("Skutečné exporty z aplikace · ukázková data", "Real exports from the app · sample data")}</p>
-      <p class="avail soon">{L("Sdílení karet připravujeme", "Card sharing in preparation")}</p>
+      <p class="avail">{L("Sdílení karet je v betě", "Card sharing is in the beta")}</p>
     </div>
   </div>
 </section>
 
-<!-- INTELLIGENCE & VOICE -->
+<!-- SMART HELPERS -->
 <section aria-labelledby="in-title">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="label">{L("Inteligence a hlas", "Intelligence and voice")}</p>
+      <p class="label">{L("Chytří pomocníci", "Smart helpers")}</p>
       <h2 class="h2" id="in-title">{L("Chytré tam, kde šetří čas. Nic víc.", "Smart where it saves time. Nothing more.")}</h2>
-      <p class="lead">{L("Pomocné funkce rozpoznávají názvy výkonů a údaje v textu. Vždy vše zkontrolujete před uložením a nikdy nedávají klinická doporučení.", "Helper features recognise procedure names and details in text. You always review everything before saving, and they never give clinical advice.")}</p>
+      <p class="lead">{L("Pomocné funkce běží jen ve vašem telefonu a nic neodesílají. Nikdy nedávají klinická doporučení.", "Helper features run only on your phone and send nothing anywhere. They never give clinical advice.")}</p>
     </div>
     <ul class="intel reveal">
       <li><h3>{L("Vyhledávání výkonů", "Procedure search")}</h3><p>{L("Najde výkon podle názvu, zkratky nebo běžného označení, i když ho napíšete jinak než v katalogu.", "Finds a procedure by name, abbreviation or common shorthand, even if you write it differently from the catalogue.")}</p><span class="avail">{L("V betě", "In the beta")}</span></li>
-      <li><h3>Voice Lite</h3><p>{L("Vložte přepis z diktování na klávesnici nebo krátký popis. Aplikace v telefonu rozpozná výkon, datum, roli a délku a předvyplní zápis ke kontrole.", "Paste a keyboard dictation transcript or a short description. The app recognises the procedure, date, role and duration on your phone and pre-fills an entry for you to review.")}</p><span class="avail">{L("V betě", "In the beta")}</span></li>
-      <li><h3>{L("Offline hlasové diktování", "Offline voice dictation")}</h3><p>{L("Diktování přímo v aplikaci bez připojení. Zatím jde o experiment, který testujeme.", "Dictation inside the app without a connection. For now this is an experiment we are testing.")}</p><span class="avail soon">{L("Připravujeme", "In preparation")}</span></li>
+      <li><h3>{L("Okamžitá zpětná vazba", "Instant feedback")}</h3><p>{L("Po uložení výkonu jedna krátká věcná věta o vaší zaznamenané zkušenosti. Žádné hodnocení.", "After you save a case, one short factual sentence about your recorded experience. No ratings.")}</p><span class="avail">{L("V betě", "In the beta")}</span></li>
+      <li><h3>{L("Chytrá připomenutí", "Smart reminders")}</h3><p>{L("Volitelné připomenutí uzavřít den a týdenní přehled. Plánují se v telefonu a ve výchozím stavu neobsahují názvy výkonů.", "Optional reminders to close the day and for your weekly review. They are scheduled on the phone and by default contain no procedure names.")}</p><span class="avail">{L("V betě", "In the beta")}</span></li>
     </ul>
   </div>
 </section>
@@ -576,12 +577,14 @@ def page() -> str:
       <p class="lead">{L("NextBlade je postavený local-first: deník je uložený ve vašem telefonu, ne na našem serveru.", "NextBlade is local-first: your logbook is stored on your phone, not on our server.")}</p>
     </div>
     <ul class="priv-grid reveal">
-      <li><h3>{L("Data v telefonu", "Data on your phone")}</h3><p>{L("V betě nepotřebujete účet a záznamy se nikam neodesílají. Aplikace neobsahuje analytiku, reklamy ani externí AI.", "The beta needs no account and sends your records nowhere. The app contains no analytics, ads or external AI.")}</p></li>
-      <li><h3>{L("Bez identifikace pacientů", "No patient identifiers")}</h3><p>{L("Deník nemá pole pro jméno, rodné číslo ani číslo chorobopisu. Poznámky aplikace kontroluje a upozorní, když něco vypadá jako identifikátor.", "There are no fields for a name, national ID or record number. Notes are checked and the app warns you if something looks like an identifier.")}</p></li>
-      <li><h3>{L("Záloha a export pod vaší kontrolou", "Backup and export in your hands")}</h3><p>{L("Zálohu vytváříte sami a sami rozhodnete, kam ji uložíte. Soubor zálohy není šifrovaný, uchovávejte ho proto soukromě.", "You create backups yourself and choose where they go. The backup file is not encrypted, so keep it private.")}</p></li>
-      <li><h3>{L("Zámek a smazání", "Lock and delete")}</h3><p>{L("Aplikaci lze zamknout biometrií nebo kódem zařízení. Jedním krokem v Nastavení smažete celý deník z telefonu.", "Lock the app with biometrics or your device passcode. One step in Settings deletes the whole logbook from your phone.")}</p></li>
+      <li><h3>{L("Data v telefonu", "Data on your phone")}</h3><p>{L("Beta nemá účet ani synchronizaci a nic neodesílá na server. Neobsahuje analytiku, reklamy ani externí AI.", "The beta has no account and no sync and sends nothing to any server. It contains no analytics, ads or external AI.")}</p></li>
+      <li><h3>{L("Bez identifikace pacientů", "No patient identifiers")}</h3><p>{L("O pacientovi lze zapsat jen věkovou skupinu, pohlaví a ASA. Pole pro jméno, rodné číslo ani číslo chorobopisu neexistuje a aplikace upozorní, když poznámka vypadá jako identifikátor.", "For patients, only the age band, sex and ASA can be recorded. There is no field for a name, national ID or record number, and the app warns you if a note looks like an identifier.")}</p></li>
+      <li><h3>{L("Záloha pod vaší kontrolou", "Backups in your hands")}</h3><p>{L("Zálohu vytváříte sami a sami rozhodnete, kam ji uložíte. Soubor zálohy není šifrovaný, uchovávejte ho proto soukromě a nesdílejte ho.", "You create backups yourself and choose where they go. The backup file is not encrypted, so keep it private and do not share it.")}</p></li>
+      <li><h3>{L("Systémová záloha telefonu", "Your phone's system backup")}</h3><p>{L("Pokud ji máte zapnutou, může obsahovat databázi aplikace. Její rozsah a šifrování určuje operační systém, ne NextBlade.", "If it is turned on, it may contain the app's database. Its scope and encryption are decided by the operating system, not by NextBlade.")}</p></li>
+      <li><h3>{L("Oznámení jen v telefonu", "Notifications stay on the phone")}</h3><p>{L("Připomenutí se plánují lokálně v telefonu a ve výchozím stavu neobsahují názvy výkonů.", "Reminders are scheduled locally on the phone and by default contain no procedure names.")}</p></li>
+      <li><h3>{L("Zámek a smazání", "Lock and delete")}</h3><p>{L("Aplikaci lze zamknout biometrií nebo kódem zařízení. Jedním krokem v Nastavení smažete celý deník z telefonu. Zálohy uložené mimo aplikaci smažte sami.", "Lock the app with biometrics or your device passcode. One step in Settings deletes the whole logbook from your phone. Delete any backups you saved elsewhere yourself.")}</p></li>
     </ul>
-    <p class="fine">{L("Tento web nepoužívá analytiku ani cookies a písma načítá z vlastního serveru. Údaje z formuláře pro přístup k betě zpracovává služba Formspree a používáme je jen ke komunikaci o betě. NextBlade slouží k osobnímu vzdělávání a dokumentaci. Není zdravotnickým prostředkem, nenahrazuje oficiální logbook a nehodnotí chirurgickou způsobilost.", "This website uses no analytics or cookies and serves its fonts itself. Details from the beta access form are processed by Formspree and used only to contact you about the beta. NextBlade is for personal education and documentation. It is not a medical device, does not replace an official logbook and does not assess surgical competence.")}</p>
+    <p class="fine">{L("Tento web nepoužívá analytiku ani cookies a písma načítá z vlastního serveru. Údaje z formuláře pro přístup k betě zpracovává služba Formspree a používáme je jen ke komunikaci o betě. Pokud nám posíláte zpětnou vazbu nebo snímky obrazovky, nepřikládejte údaje o pacientech ani soubory záloh. NextBlade slouží k osobnímu vzdělávání a dokumentaci. Není zdravotnickým prostředkem, nenahrazuje oficiální logbook a nehodnotí chirurgickou způsobilost.", "This website uses no analytics or cookies and serves its fonts itself. Details from the beta access form are processed by Formspree and used only to contact you about the beta. If you send feedback or screenshots, please leave out patient details and backup files. NextBlade is for personal education and documentation. It is not a medical device, does not replace an official logbook and does not assess surgical competence.")}</p>
   </div>
 </section>
 
@@ -620,9 +623,9 @@ def page() -> str:
     <div class="access-grid">
       <div class="reveal">
         <ul class="platforms">
-          <li><b>Android</b><span>{L("Uzavřená beta. Stažení je chráněné heslem, které dostanou testeři.", "Closed beta. The download is password protected; testers receive the password.")}</span></li>
+          <li><b>Android</b><span>{L("Uzavřená beta, verze 0.2.0. Stažení je chráněné heslem, které dostanou testeři.", "Closed beta, version 0.2.0. The download is password protected; testers receive the password.")}</span></li>
           <li><b>iPhone</b><span>{L("Zatím není k dispozici. Pokud o něj máte zájem, uveďte to ve formuláři.", "Not available yet. If you would like it, say so in the form.")}</span></li>
-          <li><b>{L("Nový vzhled", "New design")}</b><span>{L("Obrazovky na této stránce ukazují schválený návrh R+. Do bety přichází postupně.", "The screens on this page show the approved R+ design. It is coming to the beta step by step.")}</span></li>
+          <li><b>{L("Novinky ve verzi 0.2.0", "New in 0.2.0")}</b><span>{L("Nový vzhled Signature s logem Signature Blade, obrazovka Dnes, Momentum, týdenní a měsíční přehledy, milníky, Chirurgická cesta, Můj rok na sále, Příprava v Playbooku, osobní zdroje a sdílení karet.", "The new Signature look with the Signature Blade logo, the Today screen, Momentum, weekly and monthly reviews, milestones, Surgical Journey, My year in surgery, Prepare in the Playbook, personal sources and card sharing.")}</span></li>
         </ul>
         <ol class="steps">
           <li>{L("Požádejte o přístup formulářem. Heslo ke stažení posíláme testerům e-mailem.", "Request access with the form. We email the download password to testers.")}</li>
