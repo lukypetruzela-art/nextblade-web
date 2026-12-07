@@ -32,12 +32,13 @@ Logo v1.0 "Signature Blade" (2026-12-04). Canonical master and generator live in
 ## Signature elements
 
 * Growth line: a thin mint curve rising to the right. Strong in the hero and final call to action only.
-* Momentum grid: 12 weeks × 7 days, scale 0 / 1 / 2+, today as a ring, future as a dashed outline.
+* Day calendar (Kalendář dní, formerly Momentum): 12 weeks × 7 days, scale none / 1 / 2 / 3 / 4+ (app `src/features/momentum/palette.ts`, web `--k0`…`--k4`), today as a ring, future as a dashed outline.
+* Role chart (Pokrok "Výkony v čase"): stacked columns, primary surgeon `#0072B2` + assisting `#E69F00` (Okabe-Ito, app `chartPalette`), count above each column.
 * Hairline rows and editorial labels instead of cards. No cards inside cards, gradients, glass, neon, heavy shadows or emoji icons.
 
 ## Terminology (cs / en, from the app locales)
 
-Dnes / Today · Deník / Logbook · Playbook · Pokrok / Progress · Zapsat výkon / Log case · Uložit výkon / Save case · Hlavní operatér / Primary surgeon · Asistent / Assistant · Kontroly výsledků / Outcome checks · Příprava / Prepare · Uzavřít den / Close the day · Momentum · Milníky / Milestones · Chirurgická cesta / Surgical Journey. Motto always in English: "Every case, a little better."
+Dnes / Today · Deník / Logbook · Playbook · Pokrok / Progress · Zapsat výkon / Log case · Uložit výkon / Save case · Hlavní operatér / Primary surgeon · Asistent / Assistant · Kontroly výsledků / Outcome checks · Příprava / Prepare · Uzavřít den / Close the day · Váš přehled / Your overview · Další milník / Next milestone · Na dosah / Within reach · Kalendář dní / Day calendar · Nahrát výkony z tabulky / Import cases from a table · Milníky / Milestones · Chirurgická cesta / Surgical Journey. Motto always in English: "Every case, a little better."
 
 ## Honesty rules for marketing
 
