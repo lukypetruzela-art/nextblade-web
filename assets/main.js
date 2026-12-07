@@ -10,6 +10,23 @@
   var T = function (en, cs) { return CS ? cs : en; };
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // ---- Phone illustrations show today's date and a greeting for the time of day (same rules as the app)
+  (function () {
+    var now = new Date();
+    var loc = CS ? 'cs-CZ' : 'en-GB';
+    var m = now.getHours() * 60 + now.getMinutes();
+    var part = (m >= 240 && m < 720) ? 0 : (m >= 720 && m < 1080) ? 1 : 2;
+    var greet = CS ? ['Dobré ráno', 'Dobré odpoledne', 'Dobrý večer'][part] : ['Good morning', 'Good afternoon', 'Good evening'][part];
+    var long = CS
+      ? now.toLocaleDateString(loc, { weekday: 'long', day: 'numeric', month: 'long' })
+      : now.toLocaleDateString(loc, { weekday: 'long', day: 'numeric', month: 'long' }).replace(/^(\w+) /, '$1, ');
+    var short = CS ? now.getDate() + '. ' + (now.getMonth() + 1) + '. ' + now.getFullYear()
+      : now.toLocaleDateString(loc, { day: 'numeric', month: 'short', year: 'numeric' });
+    document.querySelectorAll('[data-greet]').forEach(function (el) { el.textContent = greet; });
+    document.querySelectorAll('[data-today]').forEach(function (el) { el.textContent = long; });
+    document.querySelectorAll('[data-today-short]').forEach(function (el) { el.textContent = short; });
+  })();
+
   // ---- Header + mobile navigation -----------------------------------------
   var header = document.getElementById('header');
   var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 8); };

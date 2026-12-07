@@ -120,8 +120,8 @@ def home_header(greet: str) -> str:
     return (
         f'<div class="h1">{GROWTH_SMALL}{status_bar()}'
         f'<div class="br"><img src="{ASSET}logo-symbol.svg" alt="">NextBlade<span class="gear"></span></div>'
-        f'<div class="gr">{greet}, <em>{L("Tomáši", "Tom")}</em></div>'
-        f'<div class="dt">{L("čtvrtek 3. prosince", "Thursday, 3 December")}</div></div>')
+        f'<div class="gr"><span data-greet>{greet}</span>, <em>{L("Tomáši", "Tom")}</em></div>'
+        f'<div class="dt" data-today>{L("čtvrtek 3. prosince", "Thursday, 3 December")}</div></div>')
 
 
 def next_milestone() -> str:
@@ -275,7 +275,7 @@ def screen_quicklog() -> str:
         f'<div class="per">{L("Vaše role", "Your role")}</div>'
         f'<div class="seg"><span class="on">{L("Hlavní operatér", "Primary surgeon")}</span><span>{L("Asistent", "Assistant")}</span></div>'
         f'<div class="note" style="margin:0">{L("Předvyplněno z posledního výkonu.", "Pre-filled from your last case.")}</div>'
-        f'<div class="kv"><span class="per">{L("Datum", "Date")}</span><b>{L("3. 12. 2026", "3 Dec 2026")}</b></div>'
+        f'<div class="kv"><span class="per">{L("Datum", "Date")}</span><b data-today-short>{L("3. 12. 2026", "3 Dec 2026")}</b></div>'
         f'<div class="pills" style="margin-top:calc(8 * var(--u))"><span class="on">{L("Dnes", "Today")}</span><span>{L("Včera", "Yesterday")}</span><span>{L("Jiné", "Other")}</span></div>'
         f'<div class="kv"><span class="per">{L("Délka výkonu (nepovinné)", "Duration (optional)")}</span><b>— min</b></div>'
         f'<div class="cta">{L("Uložit výkon", "Save case")}</div>'
