@@ -91,7 +91,7 @@
     required: 'Vyplňte prosím toto pole.',
     select: 'Vyberte prosím jednu možnost.',
     email: 'Zadejte prosím platnou e-mailovou adresu.',
-    consent: 'Potvrďte prosím souhlas, abychom vás mohli kontaktovat ohledně bety.',
+    consent: 'Potvrďte prosím žádost o kontakt.',
     sending: 'Odesílám…',
     submit: 'Požádat o pozvánku',
     ok: 'Děkujeme! Jste na seznamu. Až bude vaše pozvánka připravená, napíšeme vám.',
@@ -103,7 +103,7 @@
     required: 'Please fill in this field.',
     select: 'Please choose an option.',
     email: 'Please enter a valid email address.',
-    consent: 'Please confirm so we can contact you about the beta.',
+    consent: 'Please confirm your contact request.',
     sending: 'Sending…',
     submit: 'Request an invite',
     ok: 'Thank you! You’re on the list. We’ll email you when your invitation is ready.',
@@ -141,13 +141,6 @@
     });
   });
 
-  function alreadySent(email) {
-    try { return localStorage.getItem('nb-beta') === email.toLowerCase(); } catch (e) { return false; }
-  }
-  function remember(email) {
-    try { localStorage.setItem('nb-beta', email.toLowerCase()); } catch (e) { /* storage unavailable */ }
-  }
-
   var busy = false;
   form.addEventListener('submit', function (e) {
     e.preventDefault();
@@ -157,13 +150,9 @@
 
     var data = new FormData(form);
     data.append('language', CS ? 'cs' : 'en');
-    var email = String(data.get('email')).trim();
-    if (alreadySent(email)) { showStatus('ok', MSG.dup); return; }
-
     if (!FORM_ENDPOINT) {
       var lines = ['name', 'email', 'specialty', 'career_stage', 'country', 'feedback'].map(function (k) { return k + ': ' + (data.get(k) || ''); });
       lines.push('language: ' + (CS ? 'cs' : 'en'));
-      lines.push('product news: ' + (data.get('marketing_consent') ? 'yes' : 'no'));
       showStatus('info', MSG.mailto);
       var a = document.createElement('a');
       a.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent(MSG.subject) + '&body=' + encodeURIComponent(lines.join('\n'));
@@ -175,7 +164,7 @@
     fetch(FORM_ENDPOINT, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
       .then(function (r) {
         if (!r.ok) throw new Error('HTTP ' + r.status);
-        remember(email); form.reset(); showStatus('ok', MSG.ok);
+        form.reset(); showStatus('ok', MSG.ok);
       })
       .catch(function () { showStatus('error', MSG.fail); })
       .then(function () { busy = false; submitBtn.disabled = false; submitBtn.textContent = MSG.submit; if (ICON) submitBtn.appendChild(ICON); });

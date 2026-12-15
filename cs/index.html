@@ -36,6 +36,7 @@
  {"@type":"SoftwareApplication","name":"NextBlade","operatingSystem":"Android","applicationCategory":"BusinessApplication","description":"Osobní operační deník a Playbook pro chirurgy. Verze 1.0, zdarma.","inLanguage":"cs"}
 ]}
 </script>
+<link rel="stylesheet" href="/assets/legal.css">
 </head>
 <body>
 <a class="skip" href="#main">Přeskočit na obsah</a>
@@ -238,8 +239,8 @@
       <p class="lead">Deník je uložený jen ve vašem telefonu, ne na našem serveru.</p>
     </div>
     <ul class="priv-grid reveal">
-      <li><h3>Deník zůstává v telefonu</h3><p>Přihlašujete se e-mailem a heslem. K účtu se ukládá jen profil a nastavení, výkony ani poznámky na server neposíláme. Statistiky používání jen s vaším souhlasem. Žádné reklamy ani externí AI.</p></li>
-      <li><h3>Žádné údaje o pacientech</h3><p>Zapíšete jen věkovou skupinu, pohlaví a ASA. Pole pro jméno nebo rodné číslo neexistuje a aplikace upozorní, když poznámka vypadá jako identifikátor.</p></li>
+      <li><h3>Deník zůstává v telefonu</h3><p>Přihlašujete se e-mailem a heslem. K účtu ukládáme profil, nastavení a technické údaje, výkony ani poznámky na naše servery nesynchronizujeme. Statistiky používání jen s vaším souhlasem. Žádné reklamy ani externí AI.</p></li>
+      <li><h3>Bez identifikace pacientů</h3><p>Zapíšete jen věkovou skupinu, pohlaví a ASA. Pole pro jméno nebo rodné číslo neexistuje a aplikace upozorní, když poznámka vypadá jako identifikátor.</p></li>
       <li><h3>Záloha je na vás</h3><p>Zálohu vytvoříte sami a sami rozhodnete, kam ji uložíte. Soubor není šifrovaný, nesdílejte ho. Systémová záloha telefonu může databázi aplikace obsahovat podle nastavení telefonu.</p></li>
       <li><h3>Zámek a smazání</h3><p>Aplikaci zamknete otiskem, obličejem nebo kódem. Účet smažete v Nastavení → Profil a účet, deník v Nastavení → Záloha a obnova.</p></li>
     </ul>
@@ -289,8 +290,8 @@
         <div class="field"><label for="f-country">Země</label><input id="f-country" name="country" type="text" autocomplete="country-name" required maxlength="80" aria-describedby="e-country"><p class="err" id="e-country"></p></div>
         <div class="field"><label for="f-feedback">Telefon a poznámka <span class="opt">(nepovinné, např. Android nebo iPhone)</span></label><textarea id="f-feedback" name="feedback" maxlength="1000"></textarea></div>
         <div class="hp" aria-hidden="true"><label for="f-company">Toto pole nechte prázdné</label><input id="f-company" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
-        <div class="field"><label class="check"><input type="checkbox" id="f-consent" name="beta_contact" value="yes" required aria-describedby="e-consent"><span>Souhlasím, aby mě NextBlade na těchto údajích kontaktoval ohledně přístupu k aplikaci.</span></label><p class="err" id="e-consent"></p></div>
-        <label class="check"><input type="checkbox" name="marketing_consent" value="yes"><span>Nepovinné: občas mi pošlete novinky o produktu. Odhlásit se mohu kdykoli.</span></label>
+        <p class="form-fine">MUDr. Lukáš Petružela, podnikající fyzická osoba, IČO 07371322, Zašová 684, 756 51 Zašová, Česká republika; hello@nextblade.app; nextblade.app.</p><nav class="legalnav" aria-label="Právní informace"><a href="/cs/privacy/">Soukromí v aplikaci</a><a href="/cs/terms/">Podmínky používání</a><a href="/cs/delete-account/">Smazání účtu</a><a href="/cs/website-privacy/">Soukromí na webu</a></nav>
+        <div class="field"><label class="check"><input type="checkbox" id="f-consent" name="beta_contact" value="yes" required aria-describedby="e-consent"><span>Žádám o kontakt ohledně přístupu k aplikaci.</span></label><p class="err" id="e-consent"></p></div>
         <button class="btn btn-primary" type="submit" id="beta-submit">Požádat o pozvánku<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
         <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
         <p class="form-fine">Nevyplňujte prosím žádné údaje o pacientech. Vaše údaje použijeme jen k přístupu k aplikaci.</p>
@@ -304,7 +305,7 @@
   <div class="wrap">
     <div class="sec-head"><p class="label">FAQ</p><h2 class="h2" id="faq-title">Časté otázky</h2></div>
     <div class="faq-list">
-      <details><summary>Potřebuji účet?</summary><p>Ano, e-mail a heslo. E-mail jednou ověříte osmimístným kódem. K účtu se ukládá jen profil a nastavení; záznamy zůstávají ve vašem telefonu a na nový telefon je přenesete zálohou.</p></details>
+      <details><summary>Potřebuji účet?</summary><p>Ano, e-mail a heslo. E-mail jednou ověříte osmimístným kódem. K účtu ukládáme profil, nastavení a technické údaje; záznamy zůstávají ve vašem telefonu a na nový telefon je přenesete zálohou.</p></details>
       <details><summary>Nahrazuje NextBlade oficiální logbook?</summary><p>Ne. Je to osobní deník vedle oficiálního logbooku. Není zdravotnický prostředek a nedává klinická doporučení.</p></details>
       <details><summary>Mám starší výkony v Excelu. Můžu je nahrát?</summary><p>Ano. V Nastavení → Import a export zvolte Nahrát výkony z tabulky a vyberte soubor .xlsx nebo .csv. Před uložením uvidíte přehled a nic se neuloží bez vašeho potvrzení. Soubor se čte jen v telefonu a aplikace použije pouze sloupce s datem, výkonem, rolí, typem výkonu a délkou; ostatní sloupce, například jména pacientů, nečte ani neukládá. Poslední import jde jedním krokem vrátit.</p></details>
       <details><summary>Které obory podporuje?</summary><p>Katalog má přes 150 výkonů, hlavně ze všeobecné chirurgie, traumatologie a ortopedie. Vlastní výkony si můžete přidat.</p></details>
@@ -331,6 +332,7 @@
       <div><h2 class="foot-h">Produkt</h2><ul><li><a href="#produkt">Jak funguje</a></li><li><a href="#playbook">Playbook</a></li><li><a href="#pokrok">Pokrok</a></li><li><a href="#pristup">Přístup</a></li></ul></div>
       <div><h2 class="foot-h">Společnost</h2><ul><li><a href="#soukromi">Soukromí</a></li><li><a href="mailto:hello@nextblade.app">hello@nextblade.app</a></li><li><a href="../" hreflang="en" lang="en">English</a></li></ul></div>
     </div>
+    <nav class="legalnav" aria-label="Právní informace"><a href="/cs/privacy/">Soukromí v aplikaci</a><a href="/cs/terms/">Podmínky používání</a><a href="/cs/delete-account/">Smazání účtu</a><a href="/cs/website-privacy/">Soukromí na webu</a></nav><p>MUDr. Lukáš Petružela, podnikající fyzická osoba, IČO 07371322, Zašová 684, 756 51 Zašová, Česká republika; hello@nextblade.app; nextblade.app.</p>
     <div class="foot-bottom"><span>© 2026 MUDr. Lukáš Petružela</span><span>Pro osobní vzdělávání a dokumentaci. Neslouží k rozhodování o péči o pacienty.</span></div>
   </div>
 </footer>

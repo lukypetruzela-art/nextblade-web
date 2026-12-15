@@ -1,0 +1,16 @@
+
+.legalhead,.legalnav{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap;padding:22px 0}
+.legalhead{justify-content:space-between;color:white}
+header.dark{background:var(--ink)}
+.legalnav{font-size:15px;font-weight:600}
+.legalnav a,.law a,.legalhead>a:last-child{text-decoration:underline;text-underline-offset:4px;color:inherit}
+.law{max-width:860px;margin:auto;padding:20px clamp(18px,4vw,48px) 72px;overflow-wrap:anywhere}
+.law strong{display:block;color:#12654f;margin:18px 0}
+.law h1{font-size:clamp(32px,5vw,54px);margin-bottom:26px}
+.law h2{font-size:clamp(23px,3vw,30px);margin:40px 0 16px}
+.law p{margin:0 0 18px}
+.scrolltable{overflow:auto}
+.law table{font-size:15px;border-collapse:collapse;min-width:560px}
+.law td,.law th{vertical-align:top;text-align:left;padding:12px;border-bottom:1px solid #b1cfc7}
+.law th{background:var(--ink);color:white}
+.site-footer p{overflow-wrap:anywhere}

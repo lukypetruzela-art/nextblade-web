@@ -36,6 +36,7 @@
  {"@type":"SoftwareApplication","name":"NextBlade","operatingSystem":"Android","applicationCategory":"BusinessApplication","description":"A personal surgical logbook and Playbook for surgeons. Version 1.0, free.","inLanguage":"en"}
 ]}
 </script>
+<link rel="stylesheet" href="/assets/legal.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -216,7 +217,7 @@
     <div class="sec-head reveal">
       <p class="label">Sharing</p>
       <h2 class="h2" id="sh-title">When you want to share.</h2>
-      <p class="lead">Save a week, a month or a milestone as an image for social media. No patient details. Nothing is ever shared automatically.</p>
+      <p class="lead">Save a week, a month or a milestone as an image for social media. Do not identify patients. Nothing is ever shared automatically.</p>
     </div>
     <div class="share-rail" role="list">
       <figure class="story" role="listitem"><img src="assets/share/week-dark-story-en.webp" width="640" height="1138" loading="lazy" decoding="async" alt="My week in theatre card, dark style, Stories format: 12 cases recorded, 7 as surgeon, 20 h 15 min recorded time. Sample data."><figcaption><b>My week in theatre</b></figcaption></figure>
@@ -238,7 +239,7 @@
       <p class="lead">Your logbook is stored only on your phone, not on our server.</p>
     </div>
     <ul class="priv-grid reveal">
-      <li><h3>The logbook stays on your phone</h3><p>You sign in with e-mail and password. Only your profile and settings are saved to the account; cases and notes are never sent to a server. Usage statistics only with your consent. No ads or external AI.</p></li>
+      <li><h3>The logbook stays on your phone</h3><p>You sign in with e-mail and password. We save profile, settings and technical data with your account; cases and notes do not sync to our servers. Usage statistics only with your consent. No ads or external AI.</p></li>
       <li><h3>No patient details</h3><p>You record only age band, sex and ASA. There is no field for a name or ID number, and the app warns you if a note looks like an identifier.</p></li>
       <li><h3>Backups are up to you</h3><p>You create backups yourself and choose where they go. The file is not encrypted, so do not share it. Your phone's system backup may include the app's database, depending on your phone settings.</p></li>
       <li><h3>Lock and delete</h3><p>Lock the app with fingerprint, face or passcode. Delete your account in Settings → Profile and account, and the logbook in Settings → Backup and restore.</p></li>
@@ -289,8 +290,8 @@
         <div class="field"><label for="f-country">Country</label><input id="f-country" name="country" type="text" autocomplete="country-name" required maxlength="80" aria-describedby="e-country"><p class="err" id="e-country"></p></div>
         <div class="field"><label for="f-feedback">Phone and note <span class="opt">(optional, e.g. Android or iPhone)</span></label><textarea id="f-feedback" name="feedback" maxlength="1000"></textarea></div>
         <div class="hp" aria-hidden="true"><label for="f-company">Leave this field empty</label><input id="f-company" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
-        <div class="field"><label class="check"><input type="checkbox" id="f-consent" name="beta_contact" value="yes" required aria-describedby="e-consent"><span>I agree that NextBlade may contact me at these details about access to the app.</span></label><p class="err" id="e-consent"></p></div>
-        <label class="check"><input type="checkbox" name="marketing_consent" value="yes"><span>Optional: send me occasional product news. I can unsubscribe at any time.</span></label>
+        <p class="form-fine">MUDr. Lukáš Petružela, sole trader, Czech business ID 07371322, Zašová 684, 756 51 Zašová, Czech Republic; hello@nextblade.app; nextblade.app.</p><nav class="legalnav" aria-label="Legal"><a href="/privacy/">App privacy</a><a href="/terms/">Terms of Use</a><a href="/delete-account/">Delete account</a><a href="/website-privacy/">Website privacy</a></nav>
+        <div class="field"><label class="check"><input type="checkbox" id="f-consent" name="beta_contact" value="yes" required aria-describedby="e-consent"><span>Please contact me about access to the app.</span></label><p class="err" id="e-consent"></p></div>
         <button class="btn btn-primary" type="submit" id="beta-submit">Request an invite<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
         <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
         <p class="form-fine">Please do not include any patient information. We use your details only for access to the app.</p>
@@ -304,7 +305,7 @@
   <div class="wrap">
     <div class="sec-head"><p class="label">FAQ</p><h2 class="h2" id="faq-title">Frequently asked questions</h2></div>
     <div class="faq-list">
-      <details><summary>Do I need an account?</summary><p>Yes, an e-mail and a password. You confirm the e-mail once with an eight-digit code. Only your profile and settings are saved to the account; your records stay on your phone, and you move them to a new phone with a backup.</p></details>
+      <details><summary>Do I need an account?</summary><p>Yes, an e-mail and a password. You confirm the e-mail once with an eight-digit code. We save profile, settings and technical data with your account; your records stay on your phone, and you move them to a new phone with a backup.</p></details>
       <details><summary>Does it replace an official logbook?</summary><p>No. It is a personal log alongside your official logbook. It is not a medical device and gives no clinical advice.</p></details>
       <details><summary>I have older cases in Excel. Can I import them?</summary><p>Yes. In Settings → Import and export choose Import cases from a table and pick an .xlsx or .csv file. You see a summary first and nothing is saved until you confirm. The file is read on your phone only, and the app uses just the date, procedure, role, urgency and duration columns; it never reads or stores other columns, such as patient names. The last import can be undone in one step.</p></details>
       <details><summary>Which specialties does it support?</summary><p>The catalog has more than 150 procedures, mainly from general surgery, trauma and orthopaedics. You can add your own procedures.</p></details>
@@ -331,6 +332,7 @@
       <div><h2 class="foot-h">Product</h2><ul><li><a href="#produkt">How it works</a></li><li><a href="#playbook">Playbook</a></li><li><a href="#pokrok">Progress</a></li><li><a href="#pristup">Access</a></li></ul></div>
       <div><h2 class="foot-h">Company</h2><ul><li><a href="#soukromi">Privacy</a></li><li><a href="mailto:hello@nextblade.app">hello@nextblade.app</a></li><li><a href="cs/" hreflang="cs" lang="cs">Česky</a></li></ul></div>
     </div>
+    <nav class="legalnav" aria-label="Legal"><a href="/privacy/">App privacy</a><a href="/terms/">Terms of Use</a><a href="/delete-account/">Delete account</a><a href="/website-privacy/">Website privacy</a></nav><p>MUDr. Lukáš Petružela, sole trader, Czech business ID 07371322, Zašová 684, 756 51 Zašová, Czech Republic; hello@nextblade.app; nextblade.app.</p>
     <div class="foot-bottom"><span>© 2026 MUDr. Lukáš Petružela</span><span>For personal education and documentation only. Not for patient-care decisions.</span></div>
   </div>
 </footer>
