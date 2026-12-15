@@ -571,3 +571,5 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--t
 .cycle-index a[aria-current] strong { color: var(--teal); }
 
 .origin { margin-top: 28px; padding-left: 16px; border-left: 2px solid var(--teal); max-width: 36ch; color: var(--muted); font-size: 16px; line-height: 1.55; }
+.maker { width: fit-content; justify-self: start; display: inline-flex; align-items: center; gap: 10px; margin-bottom: 28px; padding: 8px 16px 8px 12px; border: 1px solid var(--d-hairline); border-radius: 99px; background: rgba(95,196,180,.08); color: #E8F5F1; font-size: 14px; font-weight: 500; }
+.maker svg { width: 18px; height: 18px; fill: none; stroke: var(--teal-on-dark); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }

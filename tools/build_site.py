@@ -371,6 +371,7 @@ def page() -> str:
   </svg>
   <div class="wrap hero-grid">
     <div class="hero-copy">
+      <p class="maker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 9.5 14.5M20 4c-4 .5-9 3-12 7l-3 7 7-3c4-3 6.5-8 7-12z"/></svg>{L("Od chirurga pro chirurgy", "Made by a surgeon, for surgeons")}</p>
       <h1 id="hero-title"><span class="label hero-kicker">{L("Operační deník a osobní Playbook pro chirurgy", "Surgical logbook and personal Playbook for surgeons")}</span>Every case,<br><em>a little better.</em></h1>
       <p class="lead">{L("<strong>Vaše výkony. Vaše zkušenost.</strong> Zapište si každý výkon a svou roli, připravte se podle vlastních poznámek a hned na úvodní obrazovce uvidíte, kolik toho máte za sebou.", "<strong>Your cases. Your experience.</strong> Log every case and your role, prepare with your own notes and see on the Home screen how much you have done.")}</p>
       <div class="ctas">
@@ -392,7 +393,7 @@ def page() -> str:
     <div class="reveal">
       <p class="label" style="margin-bottom:20px">{L("Co je NextBlade", "What NextBlade is")}</p>
       <h2 class="h2" id="pos-title">{L("Váš osobní deník. Ne nemocniční systém.", "Your personal logbook. Not a hospital system.")}</h2>
-      <p class="origin">{L("NextBlade vytvořil praktikující chirurg MUDr. Lukáš Petružela, nejdřív pro svůj vlastní operační deník.", "NextBlade was built by a practising surgeon, MUDr. Lukáš Petružela, first for his own operative logbook.")}</p>
+      <p class="origin">{L("NextBlade vytvořil chirurg, nejdřív pro svůj vlastní operační deník, potom pro kolegy.", "NextBlade was built by a surgeon, first for his own operative log, then for his colleagues.")}</p>
     </div>
     <ul class="is-not reveal">
       <li class="yes"><span>{L("Je", "It is")}</span><span>{L("Soukromý deník v telefonu: co jste operovali, v jaké roli a co si z toho chcete odnést.", "A private logbook on your phone: what you operated on, in which role and what you want to take from it.")}</span></li>
