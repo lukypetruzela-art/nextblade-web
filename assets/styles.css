@@ -320,7 +320,7 @@ section { padding: var(--section) 0; position: relative; }
 .timeline li::before { content: ''; position: absolute; left: -32px; top: 9px; width: 11px; height: 11px; border-radius: 50%; background: var(--bg); border: 2px solid var(--teal); }
 .timeline li.done::before { background: var(--teal); }
 .timeline strong { font: 500 30px/1 var(--font-display); letter-spacing: -0.03em; }
-.timeline span { color: var(--muted); font-size: 15px; }
+.timeline span { color: var(--muted); font-size: 16px; }
 .timeline span b { display: block; color: var(--ink); font-weight: 500; font-size: 16px; }
 
 /* ------------------------------------------------------------------ Share */
@@ -374,13 +374,13 @@ section { padding: var(--section) 0; position: relative; }
 .platforms { display: grid; border-top: 1px solid var(--ink); }
 .platforms li { display: grid; grid-template-columns: 7em 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--hairline); align-items: baseline; }
 .platforms b { font: 500 18px/1.2 var(--font-display); }
-.platforms span { color: var(--muted); font-size: 15px; }
+.platforms span { color: var(--muted); font-size: 16px; }
 .steps { counter-reset: s; display: grid; gap: 14px; margin-top: 28px; }
 .steps li { counter-increment: s; display: grid; grid-template-columns: 30px 1fr; gap: 12px; font-size: 16px; color: var(--muted); }
 .steps li::before { content: counter(s); font: 500 15px/1.6 var(--font-display); color: var(--teal); }
 .form { background: #fff; border: 1px solid var(--hairline); border-radius: 20px; padding: clamp(22px, 4vw, 40px); display: grid; gap: 18px; align-content: start; }
 .form h3 { font-size: 26px; }
-.form .intro { color: var(--muted); font-size: 15px; margin-top: -8px; }
+.form .intro { color: var(--muted); font-size: 16px; margin-top: -8px; }
 .row-2 { display: grid; gap: 18px; }
 @media (min-width: 560px) { .row-2 { grid-template-columns: 1fr 1fr; } }
 .field { display: grid; gap: 6px; }
@@ -569,3 +569,5 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--t
 .app .link { text-align: center; color: #0F766E; font-weight: 500; font-size: calc(14 * var(--u)); margin-top: calc(10 * var(--u)); }
 .app .sheet .cta { margin: calc(14 * var(--u)) 0 0; justify-content: center; }
 .cycle-index a[aria-current] strong { color: var(--teal); }
+
+.origin { margin-top: 28px; padding-left: 16px; border-left: 2px solid var(--teal); max-width: 36ch; color: var(--muted); font-size: 16px; line-height: 1.55; }

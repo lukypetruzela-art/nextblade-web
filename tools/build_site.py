@@ -392,6 +392,7 @@ def page() -> str:
     <div class="reveal">
       <p class="label" style="margin-bottom:20px">{L("Co je NextBlade", "What NextBlade is")}</p>
       <h2 class="h2" id="pos-title">{L("Váš osobní deník. Ne nemocniční systém.", "Your personal logbook. Not a hospital system.")}</h2>
+      <p class="origin">{L("NextBlade vytvořil praktikující chirurg MUDr. Lukáš Petružela, nejdřív pro svůj vlastní operační deník.", "NextBlade was built by a practising surgeon, MUDr. Lukáš Petružela, first for his own operative logbook.")}</p>
     </div>
     <ul class="is-not reveal">
       <li class="yes"><span>{L("Je", "It is")}</span><span>{L("Soukromý deník v telefonu: co jste operovali, v jaké roli a co si z toho chcete odnést.", "A private logbook on your phone: what you operated on, in which role and what you want to take from it.")}</span></li>
