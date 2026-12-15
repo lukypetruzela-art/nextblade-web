@@ -457,6 +457,8 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--t
 .app .chips span.on { background: #10201D; border-color: #10201D; color: #fff; }
 .app .sl { display: flex; justify-content: space-between; align-items: baseline; font: 600 calc(10.5 * var(--u))/1 var(--font-body); letter-spacing: .12em; text-transform: uppercase; color: #5C6B67; padding: calc(14 * var(--u)) 0 calc(8 * var(--u)); border-bottom: 1px solid #D9DFDC; }
 .app .sl a, .app .sl em { font: 500 calc(12.5 * var(--u))/1 var(--font-body); letter-spacing: 0; text-transform: none; color: #0F766E; font-style: normal; text-decoration: none; }
+.app .more { font: 600 calc(13 * var(--u))/1.2 var(--font-body); color: #0F766E; padding: calc(12 * var(--u)) 0 calc(4 * var(--u)); }
+.app.dk .more { color: #5FC4B4; }
 .app .row { display: grid; grid-template-columns: auto 1fr auto auto; gap: 0 calc(10 * var(--u)); align-items: center; padding: calc(9 * var(--u)) 0; border-bottom: 1px solid #D9DFDC; }
 .app .row b { display: block; font-weight: 500; font-size: calc(15 * var(--u)); line-height: 1.25; }
 .app .row small { display: block; font-size: calc(12 * var(--u)); color: #4B5A56; line-height: 1.3; }
