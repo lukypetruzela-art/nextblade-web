@@ -351,7 +351,6 @@ def page() -> str:
       <ul class="nav-links">
         <li><a href="#produkt">{L("Produkt", "Product")}</a></li>
         <li><a href="#pokrok">{L("Pokrok", "Progress")}</a></li>
-        <li><a href="#kliniky">{L("Pro kliniky", "For clinics")}</a></li>
         <li><a href="#soukromi">{L("Soukromí", "Privacy")}</a></li>
         <li><a class="lang" href="{other}" hreflang="{L('en', 'cs')}" lang="{L('en', 'cs')}">{L('<span aria-hidden="true">EN</span><span class="sr">English</span>', '<span aria-hidden="true">CZ</span><span class="sr">Česky</span>')}</a></li>
         <li><a class="btn btn-mint" href="#pristup">{L("Získat přístup", "Get access")}{ICON_ARROW}</a></li>
@@ -550,26 +549,6 @@ def page() -> str:
   </div>
 </section>
 
-<!-- CLINICS -->
-<section class="dark" id="kliniky" aria-labelledby="cl-title">
-  <div class="wrap clinic-grid">
-    <div class="reveal" style="display:grid;gap:24px;align-content:start">
-      <p class="label">{L("Pro kliniky a nemocnice", "For clinics and hospitals")}</p>
-      <h2 class="h2" id="cl-title">{L("Profesní benefit, který lékaři skutečně používají.", "A professional benefit doctors actually use.")}</h2>
-      <p class="lead">{L("Nabídněte NextBlade svým chirurgům jako podporu profesního rozvoje. Data zůstávají každému lékaři.", "Offer NextBlade to your surgeons to support their professional development. The data stays with each doctor.")}</p>
-      <div class="ctas" style="margin-top:8px"><a class="btn btn-primary" href="mailto:hello@nextblade.app?subject={L('NextBlade%20pro%20kliniky', 'NextBlade%20for%20clinics')}">{L("Domluvit spolupráci", "Talk to us")}{ICON_ARROW}</a></div>
-    </div>
-    <div class="reveal">
-      <ul class="promise">
-        <li><h3>{L("Pro chirurgy v přípravě", "For surgeons in training")}</h3><p>{L("Přehled o vlastních výkonech během celého vzdělávání.", "An overview of their own cases throughout training.")}</p></li>
-        <li><h3>{L("Příprava a reflexe", "Preparation and reflection")}</h3><p>{L("Co se naučí u jednoho výkonu, mají připravené na příště.", "What they learn from one case is ready for the next.")}</p></li>
-        <li><h3>{L("Benefit pro zaměstnance", "A benefit for staff")}</h3><p>{L("Moderní nástroj, který lékaři skutečně používají.", "A modern tool doctors actually use.")}</p></li>
-      </ul>
-      <p class="not-promise"><b>{L("Co nenabízíme:", "What we do not offer:")}</b> {L("přehled pro vedení, přístup k datům lékařů ani napojení na nemocniční systém.", "a management dashboard, access to doctors' data or integration with hospital systems.")}</p>
-    </div>
-  </div>
-</section>
-
 <!-- ACCESS -->
 <section id="pristup" aria-labelledby="ac-title">
   <div class="wrap">
@@ -652,7 +631,7 @@ def page() -> str:
     <div class="foot-grid">
       <div><a href="#top" class="brand"><img src="{ASSET}logo-symbol.svg" alt="" width="36" height="36">NextBlade</a><p>Every case, a little better.</p></div>
       <div><h2 class="foot-h">{L("Produkt", "Product")}</h2><ul><li><a href="#produkt">{L("Jak funguje", "How it works")}</a></li><li><a href="#playbook">Playbook</a></li><li><a href="#pokrok">{L("Pokrok", "Progress")}</a></li><li><a href="#pristup">{L("Přístup", "Access")}</a></li></ul></div>
-      <div><h2 class="foot-h">{L("Společnost", "Company")}</h2><ul><li><a href="#kliniky">{L("Pro kliniky", "For clinics")}</a></li><li><a href="#soukromi">{L("Soukromí", "Privacy")}</a></li><li><a href="mailto:hello@nextblade.app">hello@nextblade.app</a></li><li><a href="{other}" hreflang="{L('en', 'cs')}" lang="{L('en', 'cs')}">{L("English", "Česky")}</a></li></ul></div>
+      <div><h2 class="foot-h">{L("Společnost", "Company")}</h2><ul><li><a href="#soukromi">{L("Soukromí", "Privacy")}</a></li><li><a href="mailto:hello@nextblade.app">hello@nextblade.app</a></li><li><a href="{other}" hreflang="{L('en', 'cs')}" lang="{L('en', 'cs')}">{L("English", "Česky")}</a></li></ul></div>
     </div>
     <div class="foot-bottom"><span>© 2026 MUDr. Lukáš Petružela</span><span>{L("Pro osobní vzdělávání a dokumentaci. Neslouží k rozhodování o péči o pacienty.", "For personal education and documentation only. Not for patient-care decisions.")}</span></div>
   </div>
