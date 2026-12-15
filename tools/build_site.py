@@ -377,7 +377,7 @@ def page() -> str:
         <a class="btn btn-primary" href="#pristup">{L("Získat přístup k betě", "Get beta access")}{ICON_ARROW}</a>
         <a class="btn btn-ghost" href="#produkt">{L("Jak NextBlade funguje", "See how it works")}</a>
       </div>
-      <p class="hero-meta"><span>{L("Beta 0.2.1 pro Android", "Android beta 0.2.1")}</span><span>{L("iPhone připravujeme", "iPhone in preparation")}</span><span>{L("Data zůstávají v telefonu", "Data stays on your phone")}</span></p>
+      <p class="hero-meta"><span>{L("Verze 1.0 pro Android", "Version 1.0 for Android")}</span><span>{L("iPhone připravujeme", "iPhone in preparation")}</span><span>{L("Data zůstávají v telefonu", "Data stays on your phone")}</span></p>
     </div>
     <figure class="hero-shot">
       {phone(screen_today(), L("Úvodní obrazovka Dnes: pozdrav, Váš přehled s 80 výkony letos, 186 celkem a 152 jako hlavní operatér, rok po měsících, další milník a tlačítko Zapsat výkon. Ilustrace, ukázková data.", "Home screen: greeting, Your overview with 80 cases this year, 186 in total and 152 as primary surgeon, your year by month, the next milestone and the Log case button. Illustration, sample data."))}
@@ -407,7 +407,7 @@ def page() -> str:
     <div class="sec-head reveal">
       <p class="label">{L("Produkt", "Product")}</p>
       <h2 class="h2" id="cycle-title">{L("Jak ho používáte během dne.", "How you use it during the day.")}</h2>
-      <p class="lead">{L("Před výkonem se připravíte, po výkonu ho zapíšete, večer vidíte celý den. Vše popsané na této stránce je v Android betě 0.2.1.", "Prepare before the case, log it afterwards, see the whole day in the evening. Everything on this page is in Android beta 0.2.1.")}</p>
+      <p class="lead">{L("Před výkonem se připravíte, po výkonu ho zapíšete, večer vidíte celý den. Vše popsané na této stránce je ve verzi 1.0.", "Prepare before the case, log it afterwards, see the whole day in the evening. Everything on this page is in version 1.0.")}</p>
     </div>
     <nav class="cycle-index" aria-label="{L('Během dne', 'During the day')}">
       <span class="progress" aria-hidden="true"></span>
@@ -538,7 +538,7 @@ def page() -> str:
       <p class="lead">{L("Deník je uložený jen ve vašem telefonu, ne na našem serveru.", "Your logbook is stored only on your phone, not on our server.")}</p>
     </div>
     <ul class="priv-grid reveal">
-      <li><h3>{L("Vše zůstává v telefonu", "Everything stays on your phone")}</h3><p>{L("Beta nemá účet ani synchronizaci a nic neposílá na server. Žádná analytika, reklamy ani externí AI.", "The beta has no account or sync and sends nothing to a server. No analytics, ads or external AI.")}</p></li>
+      <li><h3>{L("Vše zůstává v telefonu", "Everything stays on your phone")}</h3><p>{L("Přihlašujete se e-mailem a heslem. K účtu se ukládá jen profil a nastavení, výkony ani poznámky na server neposíláme. Statistiky používání jen s vaším souhlasem. Žádné reklamy ani externí AI.", "You sign in with e-mail and password. Only your profile and settings are saved to the account; cases and notes are never sent to a server. Usage statistics only with your consent. No ads or external AI.")}</p></li>
       <li><h3>{L("Žádné údaje o pacientech", "No patient details")}</h3><p>{L("Zapíšete jen věkovou skupinu, pohlaví a ASA. Pole pro jméno nebo rodné číslo neexistuje a aplikace upozorní, když poznámka vypadá jako identifikátor.", "You record only age band, sex and ASA. There is no field for a name or ID number, and the app warns you if a note looks like an identifier.")}</p></li>
       <li><h3>{L("Záloha je na vás", "Backups are up to you")}</h3><p>{L("Zálohu vytvoříte sami a sami rozhodnete, kam ji uložíte. Soubor není šifrovaný, nesdílejte ho. Systémová záloha telefonu může databázi aplikace obsahovat podle nastavení telefonu.", "You create backups yourself and choose where they go. The file is not encrypted, so do not share it. Your phone's system backup may include the app's database, depending on your phone settings.")}</p></li>
       <li><h3>{L("Zámek a smazání", "Lock and delete")}</h3><p>{L("Aplikaci zamknete otiskem, obličejem nebo kódem. Jedním krokem v Nastavení smažete celý deník.", "Lock the app with fingerprint, face or passcode. One step in Settings deletes the whole logbook.")}</p></li>
@@ -578,7 +578,7 @@ def page() -> str:
     <div class="access-grid">
       <div class="reveal">
         <ul class="platforms">
-          <li><b>Android</b><span>{L("Uzavřená beta, verze 0.2.1. Stažení je chráněné heslem, které dostanou testeři.", "Closed beta, version 0.2.1. The download is password protected; testers receive the password.")}</span></li>
+          <li><b>Android</b><span>{L("Uzavřené testování, verze 1.0. Stažení je chráněné heslem, které dostanou testeři.", "Closed testing, version 1.0. The download is password protected; testers receive the password.")}</span></li>
           <li><b>iPhone</b><span>{L("Pro testery zatím není k dispozici. Verzi pro iPhone připravujeme; pokud o ni máte zájem, uveďte to ve formuláři.", "Not available to testers yet. The iPhone version is in preparation; if you would like it, say so in the form.")}</span></li>
         </ul>
         <ol class="steps">
@@ -623,11 +623,11 @@ def page() -> str:
   <div class="wrap">
     <div class="sec-head"><p class="label">FAQ</p><h2 class="h2" id="faq-title">{L("Časté otázky", "Frequently asked questions")}</h2></div>
     <div class="faq-list">
-      <details><summary>{L("Potřebuji účet?", "Do I need an account?")}</summary><p>{L("Ne. Záznamy jsou jen ve vašem telefonu. Na nový telefon je přenesete zálohou.", "No. Your records stay only on your phone. Move them to a new phone with a backup.")}</p></details>
+      <details><summary>{L("Potřebuji účet?", "Do I need an account?")}</summary><p>{L("Ano, e-mail a heslo. E-mail jednou ověříte osmimístným kódem. K účtu se ukládá jen profil a nastavení; záznamy zůstávají ve vašem telefonu a na nový telefon je přenesete zálohou.", "Yes, an e-mail and a password. You confirm the e-mail once with an eight-digit code. Only your profile and settings are saved to the account; your records stay on your phone, and you move them to a new phone with a backup.")}</p></details>
       <details><summary>{L("Nahrazuje NextBlade oficiální logbook?", "Does it replace an official logbook?")}</summary><p>{L("Ne. Je to osobní deník vedle oficiálního logbooku. Není zdravotnický prostředek a nedává klinická doporučení.", "No. It is a personal log alongside your official logbook. It is not a medical device and gives no clinical advice.")}</p></details>
       <details><summary>{L("Mám starší výkony v Excelu. Můžu je nahrát?", "I have older cases in Excel. Can I import them?")}</summary><p>{L("Ano. V Nastavení zvolte Nahrát výkony z tabulky a vyberte soubor .xlsx nebo .csv. Před uložením uvidíte přehled a nic se neuloží bez vašeho potvrzení. Soubor se čte jen v telefonu a aplikace použije pouze sloupce s datem, výkonem, rolí, typem výkonu a délkou; ostatní sloupce, například jména pacientů, nečte ani neukládá. Poslední import jde jedním krokem vrátit.", "Yes. In Settings choose Import cases from a table and pick an .xlsx or .csv file. You see a summary first and nothing is saved until you confirm. The file is read on your phone only, and the app uses just the date, procedure, role, urgency and duration columns; it never reads or stores other columns, such as patient names. The last import can be undone in one step.")}</p></details>
       <details><summary>{L("Které obory podporuje?", "Which specialties does it support?")}</summary><p>{L("Katalog výkonů zatím pokrývá hlavně všeobecnou chirurgii, traumatologii a ortopedii. Vlastní výkony si můžete přidat.", "The procedure catalogue mainly covers general surgery, trauma and orthopaedics for now. You can add your own procedures.")}</p></details>
-      <details><summary>{L("Kolik to stojí?", "What does it cost?")}</summary><p>{L("Beta je zdarma. Cenu veřejné verze oznámíme později.", "The beta is free. Pricing for the public version will be announced later.")}</p></details>
+      <details><summary>{L("Kolik to stojí?", "What does it cost?")}</summary><p>{L("Všechny funkce jsou zdarma.", "All features are free.")}</p></details>
     </div>
   </div>
 </section>
