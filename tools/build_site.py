@@ -298,8 +298,8 @@ ICON_ARROW = '<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="n
 
 
 def page() -> str:
-    other = "../" if LANG == "cs" else "cs/"
-    url = "https://nextblade.app/cs/" if LANG == "cs" else "https://nextblade.app/"
+    other = "en/" if LANG == "cs" else "../"
+    url = "https://nextblade.app/" if LANG == "cs" else "https://nextblade.app/en/"
     title = L("NextBlade · operační deník a osobní Playbook pro chirurgy",
               "NextBlade · surgical logbook and personal playbook for surgeons")
     desc = L("Osobní pracovní prostor pro chirurgy: zapisujte výkony a svou roli, připravujte se podle vlastního Playbooku a sledujte svou zaznamenanou zkušenost v čase. Data zůstávají v telefonu.",
@@ -316,8 +316,8 @@ def page() -> str:
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
-<link rel="alternate" hreflang="en" href="https://nextblade.app/">
-<link rel="alternate" hreflang="cs" href="https://nextblade.app/cs/">
+<link rel="alternate" hreflang="en" href="https://nextblade.app/en/">
+<link rel="alternate" hreflang="cs" href="https://nextblade.app/">
 <link rel="alternate" hreflang="x-default" href="https://nextblade.app/">
 <meta name="theme-color" content="#0C3B35">
 <meta property="og:type" content="website">
@@ -628,10 +628,18 @@ def page() -> str:
 
 def build() -> None:
     global LANG, ASSET, LEG
-    for lang, out, asset in (("en", ROOT / "index.html", "assets/"), ("cs", ROOT / "cs" / "index.html", "../assets/")):
+    (ROOT / "en").mkdir(exist_ok=True)
+    for lang, out, asset in (("cs", ROOT / "index.html", "assets/"), ("en", ROOT / "en" / "index.html", "../assets/")):
         LANG, ASSET, LEG = lang, asset, ("/cs/" if lang == "cs" else "/")
         out.write_text(page(), encoding="utf-8")
         print("wrote", out.relative_to(ROOT))
+    # Czech is the primary language at /; /cs/ stays as a redirect for old links.
+    (ROOT / "cs" / "index.html").write_text(
+        '<!doctype html><html lang="cs"><head><meta charset="utf-8"><title>NextBlade</title>'
+        '<link rel="canonical" href="https://nextblade.app/">'
+        '<meta http-equiv="refresh" content="0; url=/"><meta name="robots" content="noindex">'
+        '</head><body><a href="/">NextBlade</a></body></html>\n', encoding="utf-8")
+    print("wrote cs/index.html (redirect)")
 
 
 ASSET = "assets/"
