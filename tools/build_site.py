@@ -16,6 +16,13 @@ LANG = "cs"
 LEG = "/cs/"
 
 
+def mailto() -> str:
+    import urllib.parse as up
+    subj = L("NextBlade 1.0 – žádost o přístup", "NextBlade 1.0 – access request")
+    body = L("Jméno:\nObor:\nFáze kariéry:\nZemě:\nAndroid nebo iPhone:\n\nNevyplňujte údaje o pacientech.", "Name:\nSpecialty:\nCareer stage:\nCountry:\nAndroid or iPhone:\n\nPlease do not include patient information.")
+    return "mailto:hello@nextblade.app?subject=" + up.quote(subj) + "&amp;body=" + up.quote(body)
+
+
 def L(cs: str, en: str) -> str:
     return cs if LANG == "cs" else en
 
@@ -547,7 +554,7 @@ def page() -> str:
       <li><h3>{L("Záloha je na vás", "Backups are up to you")}</h3><p>{L("Zálohu vytvoříte sami a sami rozhodnete, kam ji uložíte. Soubor není šifrovaný, nesdílejte ho. Systémová záloha telefonu může databázi aplikace obsahovat podle nastavení telefonu.", "You create backups yourself and choose where they go. The file is not encrypted, so do not share it. Your phone's system backup may include the app's database, depending on your phone settings.")}</p></li>
       <li><h3>{L("Zámek a smazání", "Lock and delete")}</h3><p>{L("Aplikaci zamknete otiskem, obličejem nebo kódem. Účet smažete v Nastavení → Profil a účet, deník v Nastavení → Záloha a obnova.", "Lock the app with fingerprint, face or passcode. Delete your account in Settings → Profile and account, and the logbook in Settings → Backup and restore.")}</p></li>
     </ul>
-    <p class="fine">{L("Tento web nepoužívá analytiku ani cookies. Údaje z formuláře zpracovává služba Formspree a použijeme je jen ke komunikaci o přístupu k aplikaci. Do zpětné vazby ani snímků obrazovky nepřikládejte údaje o pacientech ani zálohy. NextBlade slouží k osobnímu vzdělávání. Není zdravotnický prostředek a nenahrazuje oficiální logbook.", "This website uses no analytics or cookies. Form details are processed by Formspree and used only to contact you about access to the app. Leave patient details and backups out of feedback and screenshots. NextBlade is for personal education. It is not a medical device and does not replace an official logbook.")}</p>
+    <p class="fine">{L("Tento web nepoužívá analytiku ani cookies. Žádosti o přístup přijímáme e-mailem a použijeme je jen ke komunikaci o přístupu k aplikaci. Do zpětné vazby ani snímků obrazovky nepřikládejte údaje o pacientech ani zálohy. NextBlade slouží k osobnímu vzdělávání. Není zdravotnický prostředek a nenahrazuje oficiální logbook.", "This website uses no analytics or cookies. Access requests are received by e-mail and used only to contact you about access to the app. Leave patient details and backups out of feedback and screenshots. NextBlade is for personal education. It is not a medical device and does not replace an official logbook.")}</p>
   </div>
 </section>
 
@@ -563,42 +570,24 @@ def page() -> str:
       <div class="reveal">
         <ul class="platforms">
           <li><b>Android</b><span>{L("Uzavřené testování, verze 1.0. Stažení je chráněné heslem, které dostanou testeři.", "Closed testing, version 1.0. The download is password protected; testers receive the password.")}</span></li>
-          <li><b>iPhone</b><span>{L("Pro testery zatím není k dispozici. Verzi pro iPhone připravujeme; pokud o ni máte zájem, uveďte to ve formuláři.", "Not available to testers yet. The iPhone version is in preparation; if you would like it, say so in the form.")}</span></li>
+          <li><b>iPhone</b><span>{L("Pro testery zatím není k dispozici. Verzi pro iPhone připravujeme; pokud o ni máte zájem, uveďte to v e-mailu.", "Not available to testers yet. The iPhone version is in preparation; if you would like it, say so in your e-mail.")}</span></li>
         </ul>
         <ol class="steps">
-          <li>{L("Požádejte o přístup formulářem. Heslo ke stažení posíláme testerům e-mailem.", "Request access with the form. We email the download password to testers.")}</li>
+          <li>{L("Požádejte o přístup e-mailem. Heslo ke stažení posíláme testerům e-mailem.", "Request access by e-mail. We email the download password to testers.")}</li>
           <li>{L("V telefonu s Androidem otevřete beta.nextblade.app a zadejte heslo.", "On your Android phone, open beta.nextblade.app and enter the password.")}</li>
           <li>{L("Stáhněte a nainstalujte aplikaci. Android se může zeptat na povolení instalace z tohoto zdroje.", "Download and install the app. Android may ask you to allow installs from this source.")}</li>
           <li>{L("Při prvním spuštění si vytvoříte účet e-mailem a heslem a e-mail jednou potvrdíte kódem.", "On first launch, create an account with your e-mail and a password, and confirm the e-mail once with a code.")}</li>
         </ol>
         <p style="margin-top:28px"><a class="btn btn-ghost" href="https://beta.nextblade.app/">{L("Mám heslo, stáhnout pro Android", "I have the password, download for Android")}{ICON_ARROW}</a></p>
       </div>
-      <form class="form reveal" id="beta-form" novalidate>
+      <div class="form reveal" id="beta-contact">
         <h3>{L("Požádat o přístup", "Request access")}</h3>
-        <p class="intro">{L("Ozveme se vám e-mailem.", "We will get back to you by email.")}</p>
-        <div class="row-2">
-          <div class="field"><label for="f-name">{L("Jméno", "Name")}</label><input id="f-name" name="name" type="text" autocomplete="name" required maxlength="120" aria-describedby="e-name"><p class="err" id="e-name"></p></div>
-          <div class="field"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200" aria-describedby="e-email"><p class="err" id="e-email"></p></div>
-        </div>
-        <div class="row-2">
-          <div class="field"><label for="f-spec">{L("Obor", "Specialty")}</label>
-            <select id="f-spec" name="specialty" required aria-describedby="e-spec"><option value="">{L("Vyberte…", "Choose…")}</option>
-            {L("<option>Všeobecná chirurgie</option><option>Traumatologie / ortopedie</option><option>Cévní chirurgie</option><option>Plastická chirurgie / chirurgie ruky</option><option>Urologie</option><option>Gynekologie</option><option>Jiný chirurgický obor</option>", "<option>General surgery</option><option>Trauma / orthopaedics</option><option>Vascular surgery</option><option>Plastic / hand surgery</option><option>Urology</option><option>Gynaecology</option><option>Other surgical specialty</option>")}
-            </select><p class="err" id="e-spec"></p></div>
-          <div class="field"><label for="f-stage">{L("Fáze kariéry", "Career stage")}</label>
-            <select id="f-stage" name="career_stage" required aria-describedby="e-stage"><option value="">{L("Vyberte…", "Choose…")}</option>
-            {L("<option>Student medicíny</option><option>Rezident / v přípravě</option><option>Fellow</option><option>Atestovaný chirurg</option>", "<option>Medical student</option><option>Resident / trainee</option><option>Fellow</option><option>Consultant / attending</option>")}
-            </select><p class="err" id="e-stage"></p></div>
-        </div>
-        <div class="field"><label for="f-country">{L("Země", "Country")}</label><input id="f-country" name="country" type="text" autocomplete="country-name" required maxlength="80" aria-describedby="e-country"><p class="err" id="e-country"></p></div>
-        <div class="field"><label for="f-feedback">{L("Telefon a poznámka", "Phone and note")} <span class="opt">{L("(nepovinné, např. Android nebo iPhone)", "(optional, e.g. Android or iPhone)")}</span></label><textarea id="f-feedback" name="feedback" maxlength="1000"></textarea></div>
-        <div class="hp" aria-hidden="true"><label for="f-company">{L("Toto pole nechte prázdné", "Leave this field empty")}</label><input id="f-company" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+        <p class="intro">{L("Napište nám e-mail a ozveme se vám.", "Send us an e-mail and we will get back to you.")}</p>
+        <p>{L("Uveďte jméno, obor, fázi kariéry, zemi a zda používáte Android, nebo iPhone. Nevyplňujte prosím žádné údaje o pacientech.", "Please include your name, specialty, career stage, country, and whether you use Android or iPhone. Please do not include any patient information.")}</p>
+        <a class="btn btn-primary" id="beta-mail" href="{mailto()}">{L("Napsat na hello@nextblade.app", "Write to hello@nextblade.app")}{ICON_ARROW}</a>
+        <p class="form-fine">{L("Vaši žádost použijeme jen k přístupu k aplikaci a uchováme ji nejdéle 6 měsíců od vyřízení.", "We use your request only for access to the app and keep it for at most 6 months after it is handled.")}</p>
         <p class="form-fine">{L("MUDr. Lukáš Petružela, podnikající fyzická osoba, IČO 07371322, Zašová 684, 756 51 Zašová, Česká republika; hello@nextblade.app; nextblade.app.", "MUDr. Lukáš Petružela, sole trader, Czech business ID 07371322, Zašová 684, 756 51 Zašová, Czech Republic; hello@nextblade.app; nextblade.app.")}</p><nav class="legalnav" aria-label="{L('Právní informace', 'Legal')}"><a href="{LEG}privacy/">{L("Soukromí v aplikaci", "App privacy")}</a><a href="{LEG}terms/">{L("Podmínky používání", "Terms of Use")}</a><a href="{LEG}delete-account/">{L("Smazání účtu", "Delete account")}</a><a href="{LEG}website-privacy/">{L("Soukromí na webu", "Website privacy")}</a></nav>
-        <div class="field"><label class="check"><input type="checkbox" id="f-consent" name="beta_contact" value="yes" required aria-describedby="e-consent"><span>{L("Žádám o kontakt ohledně přístupu k aplikaci.", "Please contact me about access to the app.")}</span></label><p class="err" id="e-consent"></p></div>
-        <button class="btn btn-primary" type="submit" id="beta-submit">{L("Požádat o pozvánku", "Request an invite")}{ICON_ARROW}</button>
-        <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
-        <p class="form-fine">{L("Nevyplňujte prosím žádné údaje o pacientech. Vaše údaje použijeme jen k přístupu k aplikaci.", "Please do not include any patient information. We use your details only for access to the app.")}</p>
-      </form>
+      </div>
     </div>
   </div>
 </section>

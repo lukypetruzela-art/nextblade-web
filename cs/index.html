@@ -244,7 +244,7 @@
       <li><h3>Záloha je na vás</h3><p>Zálohu vytvoříte sami a sami rozhodnete, kam ji uložíte. Soubor není šifrovaný, nesdílejte ho. Systémová záloha telefonu může databázi aplikace obsahovat podle nastavení telefonu.</p></li>
       <li><h3>Zámek a smazání</h3><p>Aplikaci zamknete otiskem, obličejem nebo kódem. Účet smažete v Nastavení → Profil a účet, deník v Nastavení → Záloha a obnova.</p></li>
     </ul>
-    <p class="fine">Tento web nepoužívá analytiku ani cookies. Údaje z formuláře zpracovává služba Formspree a použijeme je jen ke komunikaci o přístupu k aplikaci. Do zpětné vazby ani snímků obrazovky nepřikládejte údaje o pacientech ani zálohy. NextBlade slouží k osobnímu vzdělávání. Není zdravotnický prostředek a nenahrazuje oficiální logbook.</p>
+    <p class="fine">Tento web nepoužívá analytiku ani cookies. Žádosti o přístup přijímáme e-mailem a použijeme je jen ke komunikaci o přístupu k aplikaci. Do zpětné vazby ani snímků obrazovky nepřikládejte údaje o pacientech ani zálohy. NextBlade slouží k osobnímu vzdělávání. Není zdravotnický prostředek a nenahrazuje oficiální logbook.</p>
   </div>
 </section>
 
@@ -260,42 +260,24 @@
       <div class="reveal">
         <ul class="platforms">
           <li><b>Android</b><span>Uzavřené testování, verze 1.0. Stažení je chráněné heslem, které dostanou testeři.</span></li>
-          <li><b>iPhone</b><span>Pro testery zatím není k dispozici. Verzi pro iPhone připravujeme; pokud o ni máte zájem, uveďte to ve formuláři.</span></li>
+          <li><b>iPhone</b><span>Pro testery zatím není k dispozici. Verzi pro iPhone připravujeme; pokud o ni máte zájem, uveďte to v e-mailu.</span></li>
         </ul>
         <ol class="steps">
-          <li>Požádejte o přístup formulářem. Heslo ke stažení posíláme testerům e-mailem.</li>
+          <li>Požádejte o přístup e-mailem. Heslo ke stažení posíláme testerům e-mailem.</li>
           <li>V telefonu s Androidem otevřete beta.nextblade.app a zadejte heslo.</li>
           <li>Stáhněte a nainstalujte aplikaci. Android se může zeptat na povolení instalace z tohoto zdroje.</li>
           <li>Při prvním spuštění si vytvoříte účet e-mailem a heslem a e-mail jednou potvrdíte kódem.</li>
         </ol>
         <p style="margin-top:28px"><a class="btn btn-ghost" href="https://beta.nextblade.app/">Mám heslo, stáhnout pro Android<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
       </div>
-      <form class="form reveal" id="beta-form" novalidate>
+      <div class="form reveal" id="beta-contact">
         <h3>Požádat o přístup</h3>
-        <p class="intro">Ozveme se vám e-mailem.</p>
-        <div class="row-2">
-          <div class="field"><label for="f-name">Jméno</label><input id="f-name" name="name" type="text" autocomplete="name" required maxlength="120" aria-describedby="e-name"><p class="err" id="e-name"></p></div>
-          <div class="field"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200" aria-describedby="e-email"><p class="err" id="e-email"></p></div>
-        </div>
-        <div class="row-2">
-          <div class="field"><label for="f-spec">Obor</label>
-            <select id="f-spec" name="specialty" required aria-describedby="e-spec"><option value="">Vyberte…</option>
-            <option>Všeobecná chirurgie</option><option>Traumatologie / ortopedie</option><option>Cévní chirurgie</option><option>Plastická chirurgie / chirurgie ruky</option><option>Urologie</option><option>Gynekologie</option><option>Jiný chirurgický obor</option>
-            </select><p class="err" id="e-spec"></p></div>
-          <div class="field"><label for="f-stage">Fáze kariéry</label>
-            <select id="f-stage" name="career_stage" required aria-describedby="e-stage"><option value="">Vyberte…</option>
-            <option>Student medicíny</option><option>Rezident / v přípravě</option><option>Fellow</option><option>Atestovaný chirurg</option>
-            </select><p class="err" id="e-stage"></p></div>
-        </div>
-        <div class="field"><label for="f-country">Země</label><input id="f-country" name="country" type="text" autocomplete="country-name" required maxlength="80" aria-describedby="e-country"><p class="err" id="e-country"></p></div>
-        <div class="field"><label for="f-feedback">Telefon a poznámka <span class="opt">(nepovinné, např. Android nebo iPhone)</span></label><textarea id="f-feedback" name="feedback" maxlength="1000"></textarea></div>
-        <div class="hp" aria-hidden="true"><label for="f-company">Toto pole nechte prázdné</label><input id="f-company" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+        <p class="intro">Napište nám e-mail a ozveme se vám.</p>
+        <p>Uveďte jméno, obor, fázi kariéry, zemi a zda používáte Android, nebo iPhone. Nevyplňujte prosím žádné údaje o pacientech.</p>
+        <a class="btn btn-primary" id="beta-mail" href="mailto:hello@nextblade.app?subject=NextBlade%201.0%20%E2%80%93%20%C5%BE%C3%A1dost%20o%20p%C5%99%C3%ADstup&amp;body=Jm%C3%A9no%3A%0AObor%3A%0AF%C3%A1ze%20kari%C3%A9ry%3A%0AZem%C4%9B%3A%0AAndroid%20nebo%20iPhone%3A%0A%0ANevypl%C5%88ujte%20%C3%BAdaje%20o%20pacientech.">Napsat na hello@nextblade.app<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <p class="form-fine">Vaši žádost použijeme jen k přístupu k aplikaci a uchováme ji nejdéle 6 měsíců od vyřízení.</p>
         <p class="form-fine">MUDr. Lukáš Petružela, podnikající fyzická osoba, IČO 07371322, Zašová 684, 756 51 Zašová, Česká republika; hello@nextblade.app; nextblade.app.</p><nav class="legalnav" aria-label="Právní informace"><a href="/cs/privacy/">Soukromí v aplikaci</a><a href="/cs/terms/">Podmínky používání</a><a href="/cs/delete-account/">Smazání účtu</a><a href="/cs/website-privacy/">Soukromí na webu</a></nav>
-        <div class="field"><label class="check"><input type="checkbox" id="f-consent" name="beta_contact" value="yes" required aria-describedby="e-consent"><span>Žádám o kontakt ohledně přístupu k aplikaci.</span></label><p class="err" id="e-consent"></p></div>
-        <button class="btn btn-primary" type="submit" id="beta-submit">Požádat o pozvánku<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
-        <p class="form-fine">Nevyplňujte prosím žádné údaje o pacientech. Vaše údaje použijeme jen k přístupu k aplikaci.</p>
-      </form>
+      </div>
     </div>
   </div>
 </section>
