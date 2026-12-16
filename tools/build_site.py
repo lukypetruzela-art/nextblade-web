@@ -343,7 +343,7 @@ def page() -> str:
 {{"@context":"https://schema.org","@graph":[
  {{"@type":"Organization","name":"NextBlade","url":"https://nextblade.app/","logo":"https://nextblade.app/assets/icon.png","slogan":"Every case, a little better.","email":"hello@nextblade.app"}},
  {{"@type":"WebSite","name":"NextBlade","url":"{url}","inLanguage":"{LANG}"}},
- {{"@type":"SoftwareApplication","name":"NextBlade","operatingSystem":"Android","applicationCategory":"BusinessApplication","description":"{L('Osobní operační deník a Playbook pro chirurgy. Verze 1.0, zdarma.', 'A personal surgical logbook and Playbook for surgeons. Version 1.0, free.')}","inLanguage":"{LANG}"}}
+ {{"@type":"SoftwareApplication","name":"NextBlade","operatingSystem":"Android","applicationCategory":"BusinessApplication","description":"{L('Osobní operační deník a Playbook pro chirurgy. Zdarma.', 'A personal surgical logbook and Playbook for surgeons. Free.')}","inLanguage":"{LANG}"}}
 ]}}
 </script>
 <link rel="stylesheet" href="/assets/legal.css">
@@ -354,7 +354,7 @@ def page() -> str:
 <header class="site-header dark" id="header">
   <div class="wrap nav">
     <a href="#top" class="brand" aria-label="{L('NextBlade, na začátek stránky', 'NextBlade, back to top')}"><img src="{ASSET}logo-symbol.svg" alt="" width="36" height="36">NextBlade</a>
-    <a class="btn btn-mint mobile-cta" href="#pristup">{L("Získat přístup", "Get access")}</a>
+    <a class="btn btn-mint mobile-cta" href="#pristup">{L("Brzy ke stažení", "Coming soon")}</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="{L('Otevřít menu', 'Open menu')}"><span></span></button>
     <nav class="site-nav" id="site-nav" aria-label="{L('Hlavní', 'Main')}">
       <ul class="nav-links">
@@ -362,7 +362,7 @@ def page() -> str:
         <li><a href="#pokrok">{L("Pokrok", "Progress")}</a></li>
         <li><a href="#soukromi">{L("Soukromí", "Privacy")}</a></li>
         <li><a class="lang" href="{other}" hreflang="{L('en', 'cs')}" lang="{L('en', 'cs')}">{L('<span aria-hidden="true">EN</span><span class="sr">English</span>', '<span aria-hidden="true">CZ</span><span class="sr">Česky</span>')}</a></li>
-        <li><a class="btn btn-mint" href="#pristup">{L("Získat přístup", "Get access")}{ICON_ARROW}</a></li>
+        <li><a class="btn btn-mint" href="#pristup">{L("Brzy ke stažení", "Coming soon")}{ICON_ARROW}</a></li>
       </ul>
     </nav>
   </div>
@@ -383,10 +383,10 @@ def page() -> str:
       <h1 id="hero-title"><span class="label hero-kicker">{L("Operační deník a osobní Playbook pro chirurgy", "Surgical logbook and personal Playbook for surgeons")}</span>Every case,<br><em>a little better.</em></h1>
       <p class="lead">{L("<strong>Vaše výkony. Vaše zkušenost.</strong> Zapište si každý výkon a svou roli, připravte se podle vlastních poznámek a hned na úvodní obrazovce uvidíte, kolik toho máte za sebou.", "<strong>Your cases. Your experience.</strong> Log every case and your role, prepare with your own notes and see on the Home screen how much you have done.")}</p>
       <div class="ctas">
-        <a class="btn btn-primary" href="#pristup">{L("Získat přístup", "Get access")}{ICON_ARROW}</a>
+        <a class="btn btn-primary" href="#pristup">{L("Brzy ke stažení", "Coming soon")}{ICON_ARROW}</a>
         <a class="btn btn-ghost" href="#produkt">{L("Jak NextBlade funguje", "See how it works")}</a>
       </div>
-      <p class="hero-meta"><span>{L("Verze 1.0 pro Android", "Version 1.0 for Android")}</span><span>{L("iPhone připravujeme", "iPhone in preparation")}</span><span>{L("Deník zůstává v telefonu", "Your logbook stays on your phone")}</span></p>
+      <p class="hero-meta"><span>{L("Brzy v App Store a Google Play", "Coming soon to the App Store and Google Play")}</span><span>{L("Deník zůstává v telefonu", "Your logbook stays on your phone")}</span></p>
     </div>
     <figure class="hero-shot">
       {phone(screen_today(), L("Úvodní obrazovka Dnes: pozdrav, nahoře dva dnešní výkony s odkazem Uzavřít den, pod nimi Váš přehled s 80 výkony letos a 186 celkem, rok po měsících a tlačítko Zapsat výkon. Ilustrace, ukázková data.", "Home screen: greeting, two cases today at the top with Close the day, then Your overview with 80 cases this year and 186 in total, the year by month and the Log case button. Illustration, sample data."))}
@@ -417,7 +417,7 @@ def page() -> str:
     <div class="sec-head reveal">
       <p class="label">{L("Produkt", "Product")}</p>
       <h2 class="h2" id="cycle-title">{L("Jak ho používáte během dne.", "How you use it during the day.")}</h2>
-      <p class="lead">{L("Před výkonem se připravíte, po výkonu ho zapíšete, večer vidíte celý den. Vše popsané na této stránce je ve verzi 1.0.", "Prepare before the case, log it afterwards, see the whole day in the evening. Everything on this page is in version 1.0.")}</p>
+      <p class="lead">{L("Před výkonem se připravíte, po výkonu ho zapíšete, večer vidíte celý den. Vše popsané na této stránce najdete v aplikaci.", "Prepare before the case, log it afterwards, see the whole day in the evening. Everything on this page is in the app.")}</p>
     </div>
     <nav class="cycle-index" aria-label="{L('Během dne', 'During the day')}">
       <span class="progress" aria-hidden="true"></span>
@@ -554,7 +554,7 @@ def page() -> str:
       <li><h3>{L("Záloha je na vás", "Backups are up to you")}</h3><p>{L("Zálohu vytvoříte sami a sami rozhodnete, kam ji uložíte. Soubor není šifrovaný, nesdílejte ho. Systémová záloha telefonu může databázi aplikace obsahovat podle nastavení telefonu.", "You create backups yourself and choose where they go. The file is not encrypted, so do not share it. Your phone's system backup may include the app's database, depending on your phone settings.")}</p></li>
       <li><h3>{L("Zámek a smazání", "Lock and delete")}</h3><p>{L("Aplikaci zamknete otiskem, obličejem nebo kódem. Účet smažete v Nastavení → Profil a účet, deník v Nastavení → Záloha a obnova.", "Lock the app with fingerprint, face or passcode. Delete your account in Settings → Profile and account, and the logbook in Settings → Backup and restore.")}</p></li>
     </ul>
-    <p class="fine">{L("Tento web nepoužívá analytiku ani cookies. Žádosti o přístup přijímáme e-mailem a použijeme je jen ke komunikaci o přístupu k aplikaci. Do zpětné vazby ani snímků obrazovky nepřikládejte údaje o pacientech ani zálohy. NextBlade slouží k osobnímu vzdělávání. Není zdravotnický prostředek a nenahrazuje oficiální logbook.", "This website uses no analytics or cookies. Access requests are received by e-mail and used only to contact you about access to the app. Leave patient details and backups out of feedback and screenshots. NextBlade is for personal education. It is not a medical device and does not replace an official logbook.")}</p>
+    <p class="fine">{L("Tento web nepoužívá analytiku ani cookies. E-maily přijímáme na hello@nextblade.app a použijeme je jen k odpovědi. Do zpětné vazby ani snímků obrazovky nepřikládejte údaje o pacientech ani zálohy. NextBlade slouží k osobnímu vzdělávání. Není zdravotnický prostředek a nenahrazuje oficiální logbook.", "This website uses no analytics or cookies. E-mails to hello@nextblade.app are used only to reply to you. Leave patient details and backups out of feedback and screenshots. NextBlade is for personal education. It is not a medical device and does not replace an official logbook.")}</p>
   </div>
 </section>
 
@@ -562,30 +562,22 @@ def page() -> str:
 <section id="pristup" aria-labelledby="ac-title">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="label">{L("Přístup", "Access")}</p>
-      <h2 class="h2" id="ac-title">{L("Vyzkoušejte NextBlade 1.0.", "Try NextBlade 1.0.")}</h2>
-      <p class="lead">{L("NextBlade 1.0 zatím používá uzavřená skupina chirurgů. Všechny funkce jsou zdarma a vaše zpětná vazba rozhodne, co postavíme dál.", "NextBlade 1.0 is used by a closed group of surgeons for now. All features are free, and your feedback decides what we build next.")}</p>
+      <p class="label">{L("Brzy ke stažení", "Coming soon")}</p>
+      <h2 class="h2" id="ac-title">{L("Brzy v App Store a Google Play.", "Coming soon to the App Store and Google Play.")}</h2>
+      <p class="lead">{L("NextBlade je zdarma, bez reklam a se všemi funkcemi. Deník zůstává ve vašem telefonu.", "NextBlade is free, with no ads and every feature included. Your logbook stays on your phone.")}</p>
     </div>
     <div class="access-grid">
       <div class="reveal">
         <ul class="platforms">
-          <li><b>Android</b><span>{L("Uzavřené testování, verze 1.0. Stažení je chráněné heslem, které dostanou testeři.", "Closed testing, version 1.0. The download is password protected; testers receive the password.")}</span></li>
-          <li><b>iPhone</b><span>{L("Pro testery zatím není k dispozici. Verzi pro iPhone připravujeme; pokud o ni máte zájem, uveďte to v e-mailu.", "Not available to testers yet. The iPhone version is in preparation; if you would like it, say so in your e-mail.")}</span></li>
+          <li><b>App Store</b><span>{L("Brzy ke stažení pro iPhone.", "Coming soon for iPhone.")}</span></li>
+          <li><b>Google Play</b><span>{L("Brzy ke stažení pro Android.", "Coming soon for Android.")}</span></li>
         </ul>
-        <ol class="steps">
-          <li>{L("Požádejte o přístup e-mailem. Heslo ke stažení posíláme testerům e-mailem.", "Request access by e-mail. We email the download password to testers.")}</li>
-          <li>{L("V telefonu s Androidem otevřete beta.nextblade.app a zadejte heslo.", "On your Android phone, open beta.nextblade.app and enter the password.")}</li>
-          <li>{L("Stáhněte a nainstalujte aplikaci. Android se může zeptat na povolení instalace z tohoto zdroje.", "Download and install the app. Android may ask you to allow installs from this source.")}</li>
-          <li>{L("Při prvním spuštění si vytvoříte účet e-mailem a heslem a e-mail jednou potvrdíte kódem.", "On first launch, create an account with your e-mail and a password, and confirm the e-mail once with a code.")}</li>
-        </ol>
-        <p style="margin-top:28px"><a class="btn btn-ghost" href="https://beta.nextblade.app/">{L("Mám heslo, stáhnout pro Android", "I have the password, download for Android")}{ICON_ARROW}</a></p>
       </div>
       <div class="form reveal" id="beta-contact">
-        <h3>{L("Požádat o přístup", "Request access")}</h3>
-        <p class="intro">{L("Napište nám e-mail a ozveme se vám.", "Send us an e-mail and we will get back to you.")}</p>
-        <p>{L("Uveďte jméno, obor, fázi kariéry, zemi a zda používáte Android, nebo iPhone. Nevyplňujte prosím žádné údaje o pacientech.", "Please include your name, specialty, career stage, country, and whether you use Android or iPhone. Please do not include any patient information.")}</p>
-        <a class="btn btn-primary" id="beta-mail" href="{mailto()}">{L("Napsat na hello@nextblade.app", "Write to hello@nextblade.app")}{ICON_ARROW}</a>
-        <p class="form-fine">{L("Vaši žádost použijeme jen k přístupu k aplikaci a uchováme ji nejdéle 6 měsíců od vyřízení.", "We use your request only for access to the app and keep it for at most 6 months after it is handled.")}</p>
+        <h3>{L("Kontakt", "Contact")}</h3>
+        <p class="intro">{L("Dotazy nebo zpětná vazba? Napište nám e-mail a ozveme se vám. Nevyplňujte prosím žádné údaje o pacientech.", "Questions or feedback? Send us an e-mail and we will get back to you. Please do not include any patient data.")}</p>
+        <a class="btn btn-primary" id="beta-mail" href="mailto:hello@nextblade.app">{L("Napsat na hello@nextblade.app", "Write to hello@nextblade.app")}{ICON_ARROW}</a>
+        <p class="form-fine">{L("Vaši zprávu použijeme jen k odpovědi a uchováme ji nejdéle 6 měsíců od vyřízení.", "We use your message only to reply and keep it for at most 6 months after we have dealt with it.")}</p>
         <p class="form-fine">{L("MUDr. Lukáš Petružela, podnikající fyzická osoba, IČO 07371322, Zašová 684, 756 51 Zašová, Česká republika; hello@nextblade.app; nextblade.app.", "MUDr. Lukáš Petružela, sole trader, Czech business ID 07371322, Zašová 684, 756 51 Zašová, Czech Republic; hello@nextblade.app; nextblade.app.")}</p><nav class="legalnav" aria-label="{L('Právní informace', 'Legal')}"><a href="{LEG}privacy/">{L("Soukromí v aplikaci", "App privacy")}</a><a href="{LEG}terms/">{L("Podmínky používání", "Terms of Use")}</a><a href="{LEG}delete-account/">{L("Smazání účtu", "Delete account")}</a><a href="{LEG}website-privacy/">{L("Soukromí na webu", "Website privacy")}</a></nav>
       </div>
     </div>
@@ -612,7 +604,7 @@ def page() -> str:
   <div class="wrap">
     <h2 id="fin-title">Every case,<br><em>a little better.</em></h2>
     <p class="lead" style="margin-top:24px">{L("Začněte zaznamenávat svou zkušenost ještě dnes.", "Start recording your experience today.")}</p>
-    <div class="ctas"><a class="btn btn-primary" href="#pristup">{L("Získat přístup", "Get access")}{ICON_ARROW}</a></div>
+    <div class="ctas"><a class="btn btn-primary" href="#pristup">{L("Brzy ke stažení", "Coming soon")}{ICON_ARROW}</a></div>
   </div>
 </section>
 </main>
