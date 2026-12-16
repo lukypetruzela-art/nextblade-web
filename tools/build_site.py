@@ -13,6 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LANG = "cs"
+LEG = "/cs/"
 
 
 def L(cs: str, en: str) -> str:
@@ -338,6 +339,7 @@ def page() -> str:
  {{"@type":"SoftwareApplication","name":"NextBlade","operatingSystem":"Android","applicationCategory":"BusinessApplication","description":"{L('Osobní operační deník a Playbook pro chirurgy. Verze 1.0, zdarma.', 'A personal surgical logbook and Playbook for surgeons. Version 1.0, free.')}","inLanguage":"{LANG}"}}
 ]}}
 </script>
+<link rel="stylesheet" href="/assets/legal.css">
 </head>
 <body>
 <a class="skip" href="#main">{L("Přeskočit na obsah", "Skip to content")}</a>
@@ -518,7 +520,7 @@ def page() -> str:
     <div class="sec-head reveal">
       <p class="label">{L("Sdílení", "Sharing")}</p>
       <h2 class="h2" id="sh-title">{L("Když se chcete pochlubit.", "When you want to share.")}</h2>
-      <p class="lead">{L("Týden, měsíc nebo milník můžete uložit jako obrázek pro sociální sítě. Bez údajů o pacientech. Nic se nesdílí samo.", "Save a week, a month or a milestone as an image for social media. No patient details. Nothing is ever shared automatically.")}</p>
+      <p class="lead">{L("Týden, měsíc nebo milník můžete uložit jako obrázek pro sociální sítě. Bez údajů o pacientech. Nic se nesdílí samo.", "Save a week, a month or a milestone as an image for social media. Do not identify patients. Nothing is ever shared automatically.")}</p>
     </div>
     <div class="share-rail" role="list">
       <figure class="story" role="listitem"><img src="{ASSET}share/week-dark-story-{LANG}.webp" width="640" height="1138" loading="lazy" decoding="async" alt="{L('Karta Můj týden na sále, tmavý styl, formát Stories: 12 zaznamenaných výkonů, 7 jako operatér, 20 h 15 min evidovaný čas. Ukázková data.', 'My week in theatre card, dark style, Stories format: 12 cases recorded, 7 as surgeon, 20 h 15 min recorded time. Sample data.')}"><figcaption><b>{L("Můj týden na sále", "My week in theatre")}</b></figcaption></figure>
@@ -540,8 +542,8 @@ def page() -> str:
       <p class="lead">{L("Deník je uložený jen ve vašem telefonu, ne na našem serveru.", "Your logbook is stored only on your phone, not on our server.")}</p>
     </div>
     <ul class="priv-grid reveal">
-      <li><h3>{L("Deník zůstává v telefonu", "The logbook stays on your phone")}</h3><p>{L("Přihlašujete se e-mailem a heslem. K účtu se ukládá jen profil a nastavení, výkony ani poznámky na server neposíláme. Statistiky používání jen s vaším souhlasem. Žádné reklamy ani externí AI.", "You sign in with e-mail and password. Only your profile and settings are saved to the account; cases and notes are never sent to a server. Usage statistics only with your consent. No ads or external AI.")}</p></li>
-      <li><h3>{L("Žádné údaje o pacientech", "No patient details")}</h3><p>{L("Zapíšete jen věkovou skupinu, pohlaví a ASA. Pole pro jméno nebo rodné číslo neexistuje a aplikace upozorní, když poznámka vypadá jako identifikátor.", "You record only age band, sex and ASA. There is no field for a name or ID number, and the app warns you if a note looks like an identifier.")}</p></li>
+      <li><h3>{L("Deník zůstává v telefonu", "The logbook stays on your phone")}</h3><p>{L("Přihlašujete se e-mailem a heslem. K účtu ukládáme profil, nastavení a technické údaje, výkony ani poznámky na naše servery nesynchronizujeme. Statistiky používání jen s vaším souhlasem. Žádné reklamy ani externí AI.", "You sign in with e-mail and password. We save profile, settings and technical data with your account; cases and notes do not sync to our servers. Usage statistics only with your consent. No ads or external AI.")}</p></li>
+      <li><h3>{L("Bez identifikace pacientů", "No patient details")}</h3><p>{L("Zapíšete jen věkovou skupinu, pohlaví a ASA. Pole pro jméno nebo rodné číslo neexistuje a aplikace upozorní, když poznámka vypadá jako identifikátor.", "You record only age band, sex and ASA. There is no field for a name or ID number, and the app warns you if a note looks like an identifier.")}</p></li>
       <li><h3>{L("Záloha je na vás", "Backups are up to you")}</h3><p>{L("Zálohu vytvoříte sami a sami rozhodnete, kam ji uložíte. Soubor není šifrovaný, nesdílejte ho. Systémová záloha telefonu může databázi aplikace obsahovat podle nastavení telefonu.", "You create backups yourself and choose where they go. The file is not encrypted, so do not share it. Your phone's system backup may include the app's database, depending on your phone settings.")}</p></li>
       <li><h3>{L("Zámek a smazání", "Lock and delete")}</h3><p>{L("Aplikaci zamknete otiskem, obličejem nebo kódem. Účet smažete v Nastavení → Profil a účet, deník v Nastavení → Záloha a obnova.", "Lock the app with fingerprint, face or passcode. Delete your account in Settings → Profile and account, and the logbook in Settings → Backup and restore.")}</p></li>
     </ul>
@@ -591,8 +593,8 @@ def page() -> str:
         <div class="field"><label for="f-country">{L("Země", "Country")}</label><input id="f-country" name="country" type="text" autocomplete="country-name" required maxlength="80" aria-describedby="e-country"><p class="err" id="e-country"></p></div>
         <div class="field"><label for="f-feedback">{L("Telefon a poznámka", "Phone and note")} <span class="opt">{L("(nepovinné, např. Android nebo iPhone)", "(optional, e.g. Android or iPhone)")}</span></label><textarea id="f-feedback" name="feedback" maxlength="1000"></textarea></div>
         <div class="hp" aria-hidden="true"><label for="f-company">{L("Toto pole nechte prázdné", "Leave this field empty")}</label><input id="f-company" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
-        <div class="field"><label class="check"><input type="checkbox" id="f-consent" name="beta_contact" value="yes" required aria-describedby="e-consent"><span>{L("Souhlasím, aby mě NextBlade na těchto údajích kontaktoval ohledně přístupu k aplikaci.", "I agree that NextBlade may contact me at these details about access to the app.")}</span></label><p class="err" id="e-consent"></p></div>
-        <label class="check"><input type="checkbox" name="marketing_consent" value="yes"><span>{L("Nepovinné: občas mi pošlete novinky o produktu. Odhlásit se mohu kdykoli.", "Optional: send me occasional product news. I can unsubscribe at any time.")}</span></label>
+        <p class="form-fine">{L("MUDr. Lukáš Petružela, podnikající fyzická osoba, IČO 07371322, Zašová 684, 756 51 Zašová, Česká republika; hello@nextblade.app; nextblade.app.", "MUDr. Lukáš Petružela, sole trader, Czech business ID 07371322, Zašová 684, 756 51 Zašová, Czech Republic; hello@nextblade.app; nextblade.app.")}</p><nav class="legalnav" aria-label="{L('Právní informace', 'Legal')}"><a href="{LEG}privacy/">{L("Soukromí v aplikaci", "App privacy")}</a><a href="{LEG}terms/">{L("Podmínky používání", "Terms of Use")}</a><a href="{LEG}delete-account/">{L("Smazání účtu", "Delete account")}</a><a href="{LEG}website-privacy/">{L("Soukromí na webu", "Website privacy")}</a></nav>
+        <div class="field"><label class="check"><input type="checkbox" id="f-consent" name="beta_contact" value="yes" required aria-describedby="e-consent"><span>{L("Žádám o kontakt ohledně přístupu k aplikaci.", "Please contact me about access to the app.")}</span></label><p class="err" id="e-consent"></p></div>
         <button class="btn btn-primary" type="submit" id="beta-submit">{L("Požádat o pozvánku", "Request an invite")}{ICON_ARROW}</button>
         <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
         <p class="form-fine">{L("Nevyplňujte prosím žádné údaje o pacientech. Vaše údaje použijeme jen k přístupu k aplikaci.", "Please do not include any patient information. We use your details only for access to the app.")}</p>
@@ -606,7 +608,7 @@ def page() -> str:
   <div class="wrap">
     <div class="sec-head"><p class="label">FAQ</p><h2 class="h2" id="faq-title">{L("Časté otázky", "Frequently asked questions")}</h2></div>
     <div class="faq-list">
-      <details><summary>{L("Potřebuji účet?", "Do I need an account?")}</summary><p>{L("Ano, e-mail a heslo. E-mail jednou ověříte osmimístným kódem. K účtu se ukládá jen profil a nastavení; záznamy zůstávají ve vašem telefonu a na nový telefon je přenesete zálohou.", "Yes, an e-mail and a password. You confirm the e-mail once with an eight-digit code. Only your profile and settings are saved to the account; your records stay on your phone, and you move them to a new phone with a backup.")}</p></details>
+      <details><summary>{L("Potřebuji účet?", "Do I need an account?")}</summary><p>{L("Ano, e-mail a heslo. E-mail jednou ověříte osmimístným kódem. K účtu ukládáme profil, nastavení a technické údaje; záznamy zůstávají ve vašem telefonu a na nový telefon je přenesete zálohou.", "Yes, an e-mail and a password. You confirm the e-mail once with an eight-digit code. We save profile, settings and technical data with your account; your records stay on your phone, and you move them to a new phone with a backup.")}</p></details>
       <details><summary>{L("Nahrazuje NextBlade oficiální logbook?", "Does it replace an official logbook?")}</summary><p>{L("Ne. Je to osobní deník vedle oficiálního logbooku. Není zdravotnický prostředek a nedává klinická doporučení.", "No. It is a personal log alongside your official logbook. It is not a medical device and gives no clinical advice.")}</p></details>
       <details><summary>{L("Mám starší výkony v Excelu. Můžu je nahrát?", "I have older cases in Excel. Can I import them?")}</summary><p>{L("Ano. V Nastavení → Import a export zvolte Nahrát výkony z tabulky a vyberte soubor .xlsx nebo .csv. Před uložením uvidíte přehled a nic se neuloží bez vašeho potvrzení. Soubor se čte jen v telefonu a aplikace použije pouze sloupce s datem, výkonem, rolí, typem výkonu a délkou; ostatní sloupce, například jména pacientů, nečte ani neukládá. Poslední import jde jedním krokem vrátit.", "Yes. In Settings → Import and export choose Import cases from a table and pick an .xlsx or .csv file. You see a summary first and nothing is saved until you confirm. The file is read on your phone only, and the app uses just the date, procedure, role, urgency and duration columns; it never reads or stores other columns, such as patient names. The last import can be undone in one step.")}</p></details>
       <details><summary>{L("Které obory podporuje?", "Which specialties does it support?")}</summary><p>{L("Katalog má přes 150 výkonů, hlavně ze všeobecné chirurgie, traumatologie a ortopedie. Vlastní výkony si můžete přidat.", "The catalog has more than 150 procedures, mainly from general surgery, trauma and orthopaedics. You can add your own procedures.")}</p></details>
@@ -633,6 +635,7 @@ def page() -> str:
       <div><h2 class="foot-h">{L("Produkt", "Product")}</h2><ul><li><a href="#produkt">{L("Jak funguje", "How it works")}</a></li><li><a href="#playbook">Playbook</a></li><li><a href="#pokrok">{L("Pokrok", "Progress")}</a></li><li><a href="#pristup">{L("Přístup", "Access")}</a></li></ul></div>
       <div><h2 class="foot-h">{L("Společnost", "Company")}</h2><ul><li><a href="#soukromi">{L("Soukromí", "Privacy")}</a></li><li><a href="mailto:hello@nextblade.app">hello@nextblade.app</a></li><li><a href="{other}" hreflang="{L('en', 'cs')}" lang="{L('en', 'cs')}">{L("English", "Česky")}</a></li></ul></div>
     </div>
+    <nav class="legalnav" aria-label="{L('Právní informace', 'Legal')}"><a href="{LEG}privacy/">{L("Soukromí v aplikaci", "App privacy")}</a><a href="{LEG}terms/">{L("Podmínky používání", "Terms of Use")}</a><a href="{LEG}delete-account/">{L("Smazání účtu", "Delete account")}</a><a href="{LEG}website-privacy/">{L("Soukromí na webu", "Website privacy")}</a></nav><p>{L("MUDr. Lukáš Petružela, podnikající fyzická osoba, IČO 07371322, Zašová 684, 756 51 Zašová, Česká republika; hello@nextblade.app; nextblade.app.", "MUDr. Lukáš Petružela, sole trader, Czech business ID 07371322, Zašová 684, 756 51 Zašová, Czech Republic; hello@nextblade.app; nextblade.app.")}</p>
     <div class="foot-bottom"><span>© 2026 MUDr. Lukáš Petružela</span><span>{L("Pro osobní vzdělávání a dokumentaci. Neslouží k rozhodování o péči o pacienty.", "For personal education and documentation only. Not for patient-care decisions.")}</span></div>
   </div>
 </footer>
@@ -643,9 +646,9 @@ def page() -> str:
 
 
 def build() -> None:
-    global LANG, ASSET
+    global LANG, ASSET, LEG
     for lang, out, asset in (("en", ROOT / "index.html", "assets/"), ("cs", ROOT / "cs" / "index.html", "../assets/")):
-        LANG, ASSET = lang, asset
+        LANG, ASSET, LEG = lang, asset, ("/cs/" if lang == "cs" else "/")
         out.write_text(page(), encoding="utf-8")
         print("wrote", out.relative_to(ROOT))
 
