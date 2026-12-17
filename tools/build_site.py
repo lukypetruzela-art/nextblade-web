@@ -472,6 +472,30 @@ def page() -> str:
   </div>
 </section>
 
+<!-- NOTIFICATIONS -->
+<section class="notify" id="pripominky" aria-labelledby="nt-title" style="padding-top:0">
+  <div class="wrap notify-grid">
+    <div class="notify-copy reveal">
+      <p class="label">{L("Připomínky", "Reminders")}</p>
+      <h2 class="h2" id="nt-title">{L("Nezapomínejte na to, co vás posouvá.", "Don't forget what moves you forward.")}</h2>
+      <p class="lead">{L("Volitelné připomínky přímo v telefonu. Ve výchozím stavu je vše vypnuté, zapnete si jen to, co vám pomáhá. Texty jsou neutrální, bez údajů o pacientech.", "Optional reminders right on your phone. Everything is off by default, so you turn on only what helps. The wording is neutral and holds no patient data.")}</p>
+      <ul class="facts">
+        <li>{L("Kontroly výsledků operací po 14 a 30 dnech", "Outcome checks 14 and 30 days after a case")}</li>
+        <li>{L("Upozornění na výkon, který jste delší dobu neprováděli; výkony i dobu volíte vy", "A nudge for a procedure you have not done for a while; you choose which and how long")}</li>
+        <li>{L("Denní uzavření, týdenní přehled v pondělí a měsíční přehled prvního dne v měsíci", "Daily closure, a weekly review on Monday and a monthly review on the 1st")}</li>
+        <li>{L("Tichý režim a limit připomínek za týden, nejvýše jedna denně", "Quiet hours and a weekly limit, at most one a day")}</li>
+      </ul>
+    </div>
+    <figure class="notify-stack reveal" role="group" aria-label="{L('Ukázky notifikací NextBlade. Texty jsou skutečné texty z aplikace.', 'Examples of NextBlade notifications. The wording is the real text from the app.')}">
+      <div class="notif"><img src="{ASSET}icon.png" width="40" height="40" alt=""><div><p class="n-app"><span>NEXTBLADE</span><span>{L("teď", "now")}</span></p><p class="n-title">{L("Připomínka kontroly výsledků", "Outcome check reminder")}</p><p class="n-body">{L("Máte naplánovanou kontrolu výsledků. Podrobnosti najdete v aplikaci.", "You have an outcome check scheduled. See the app for details.")}</p></div></div>
+      <div class="notif"><img src="{ASSET}icon.png" width="40" height="40" alt=""><div><p class="n-app"><span>NEXTBLADE</span><span>{L("teď", "now")}</span></p><p class="n-title">NextBlade</p><p class="n-body">{L("Od posledního zaznamenaného výkonu uplynulo nastavené období.", "The set period has passed since the last recorded case.")}</p></div></div>
+      <div class="notif"><img src="{ASSET}icon.png" width="40" height="40" alt=""><div><p class="n-app"><span>NEXTBLADE</span><span>{L("19:00", "7:00 PM")}</span></p><p class="n-title">NextBlade</p><p class="n-body">{L("Dnešní záznamy jsou připravené ke krátkému ohlédnutí.", "Today's records are ready for a short look back.")}</p></div></div>
+      <div class="notif"><img src="{ASSET}icon.png" width="40" height="40" alt=""><div><p class="n-app"><span>NEXTBLADE</span><span>{L("pondělí", "Monday")}</span></p><p class="n-title">NextBlade</p><p class="n-body">{L("Týdenní přehled je připravený.", "Your weekly review is ready.")}</p></div></div>
+      <figcaption class="proto">{L("Skutečné texty notifikací z aplikace", "Real notification wording from the app")}</figcaption>
+    </figure>
+  </div>
+</section>
+
 <!-- PROGRESS -->
 <section class="dark deep" id="pokrok" aria-labelledby="pk-title">
   <div class="wrap">
